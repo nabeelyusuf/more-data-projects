@@ -1,0 +1,8 @@
+fye,survey_year,label,drinks_out,package_abroad,restaurant_meals,total_spend,holiday_per_drinks_pound,drinks_share,package_share,restaurant_share,drinks_recording,package_recording,restaurant_recording,pandemic
+2019,Apr 2018 - Mar 2019,2018/19,8.0,28.4,19.4,592.0,3.55,0.01351,0.04797,0.03277,0.4161,0.1807,0.7391,Normal year
+2020,Apr 2019 - Mar 2020,2019/20,8.3,25.6,20.2,587.9,3.08,0.01412,0.04354,0.03436,0.4173,0.1838,0.7188,Normal year
+2021,Apr 2020 - Mar 2021,2020/21,1.6,5.0,4.2,481.5,3.12,0.00332,0.01038,0.00872,0.1093,0.0463,0.2315,Pandemic year
+2022,Apr 2021 - Mar 2022,2021/22,5.0,8.7,12.6,528.8,1.74,0.00946,0.01645,0.02383,0.2895,0.071,0.5222,Pandemic year
+2023,Apr 2022 - Mar 2023,2022/23,5.6,21.6,14.0,567.7,3.86,0.00986,0.03805,0.02466,0.2982,0.1368,0.5605,Normal year
+2024,Apr 2023 - Mar 2024,2023/24,5.9,27.5,15.7,623.3,4.66,0.00947,0.04412,0.02519,0.2969,0.1734,0.5653,Normal year
+2025,Apr 2024 - Mar 2025,2024/25,6.7,33.3,17.8,676.6,4.97,0.0099,0.04922,0.02631,0.318,0.186,0.588,Normal year

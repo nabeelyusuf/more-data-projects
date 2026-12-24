@@ -1,0 +1,26 @@
+subscription,monthly_price,billing_day,cancelled_at_audit
+Netflix,12.99,4,False
+Disney+,8.99,9,True
+Amazon Prime,8.99,11,False
+Spotify Premium,11.99,6,False
+Apple iCloud+ 2TB,8.99,17,True
+YouTube Premium,12.99,22,True
+NOW Entertainment,9.99,14,True
+Audible,8.99,2,True
+Xbox Game Pass Ultimate,14.99,19,True
+PlayStation Plus,10.99,25,True
+PureGym,24.99,1,False
+ClassPass,29.0,8,True
+Headspace,9.99,13,True
+Duolingo Max,13.99,16,True
+Adobe Photoshop,10.98,21,True
+Microsoft 365 Personal,5.99,10,False
+ChatGPT Plus,16.0,5,False
+Canva Pro,10.99,24,True
+Dropbox Plus,9.99,18,True
+Strava,6.99,27,False
+LinkedIn Premium,29.99,7,False
+Paramount+,6.99,23,True
+Deliveroo Plus,3.49,12,False
+Uber One,5.99,26,False
+The Times Digital,4.0,3,False

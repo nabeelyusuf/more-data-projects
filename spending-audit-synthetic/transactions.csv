@@ -1,0 +1,1617 @@
+txn_id,date,time,merchant,category,subcategory,amount,method,balance,period
+T100001,2025-05-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2375.01,Before audit
+T100002,2025-05-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1400.01,Before audit
+T100003,2025-05-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,1258.01,Before audit
+T100004,2025-05-01,08:22,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1248.21,Before audit
+T100005,2025-05-01,09:24,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),1244.51,Before audit
+T100006,2025-05-01,12:28,Leon,Eating out,Lunch,-10.4,Card (contactless),1234.11,Before audit
+T100007,2025-05-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),1225.12,Before audit
+T100008,2025-05-02,07:26,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),1220.72,Before audit
+T100009,2025-05-02,22:00,Northern Monk Refectory,Drinks out,Bar,-65.99,Card (contactless),1154.73,Before audit
+T100010,2025-05-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),1150.73,Before audit
+T100011,2025-05-03,07:10,Octopus Energy,Bills,Electricity,-61.91,Direct debit,1088.82,Before audit
+T100012,2025-05-03,12:26,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1084.42,Before audit
+T100013,2025-05-03,22:18,Port Street Beer House,Drinks out,Bar,-29.66,Card (contactless),1054.76,Before audit
+T100014,2025-05-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),1041.77,Before audit
+T100015,2025-05-04,10:55,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1037.82,Before audit
+T100016,2025-05-04,18:46,Hawksmoor,Eating out,Restaurant,-48.32,Card,989.5,Before audit
+T100017,2025-05-04,19:48,Deliveroo,Eating out,Takeaway,-17.39,Card (app),972.11,Before audit
+T100018,2025-05-04,20:30,Co-op Food,Groceries,Top-up,-18.53,Card (contactless),953.58,Before audit
+T100019,2025-05-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),937.58,Before audit
+T100020,2025-05-05,10:41,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),933.18,Before audit
+T100021,2025-05-05,13:07,RingGo - City Centre,Transport,Parking,-7.83,Card (app),925.35,Before audit
+T100022,2025-05-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),913.36,Before audit
+T100023,2025-05-06,08:16,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),909.61,Before audit
+T100024,2025-05-06,08:23,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),899.81,Before audit
+T100025,2025-05-06,12:15,Tesco Express,Eating out,Lunch,-4.75,Card (contactless),895.06,Before audit
+T100026,2025-05-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),865.07,Before audit
+T100027,2025-05-07,07:35,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),861.47,Before audit
+T100028,2025-05-07,12:10,BP,Transport,Fuel,-48.27,Card,813.2,Before audit
+T100029,2025-05-07,15:45,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),809.6,Before audit
+T100030,2025-05-07,18:35,Just Eat,Eating out,Takeaway,-32.73,Card (app),776.87,Before audit
+T100031,2025-05-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),747.87,Before audit
+T100032,2025-05-08,07:09,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),743.12,Before audit
+T100033,2025-05-08,08:37,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),733.32,Before audit
+T100034,2025-05-08,12:18,Tesco Express,Eating out,Lunch,-5.32,Card (contactless),728.0,Before audit
+T100035,2025-05-08,19:57,Tesco Express,Groceries,Top-up,-15.37,Card (contactless),712.63,Before audit
+T100036,2025-05-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),703.64,Before audit
+T100037,2025-05-09,07:53,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),699.59,Before audit
+T100038,2025-05-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),693.6,Before audit
+T100039,2025-05-10,10:58,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),689.9,Before audit
+T100040,2025-05-10,11:15,Sainsbury's,Groceries,Big shop,-50.18,Card,639.72,Before audit
+T100041,2025-05-10,14:33,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),636.02,Before audit
+T100042,2025-05-10,19:30,Co-op Food,Groceries,Top-up,-22.85,Card (contactless),613.17,Before audit
+T100043,2025-05-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),604.18,Before audit
+T100044,2025-05-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),600.69,Before audit
+T100045,2025-05-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,575.69,Before audit
+T100046,2025-05-12,07:44,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),571.29,Before audit
+T100047,2025-05-12,08:20,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),561.49,Before audit
+T100048,2025-05-12,12:06,Itsu,Eating out,Lunch,-11.22,Card (contactless),550.27,Before audit
+T100049,2025-05-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),540.28,Before audit
+T100050,2025-05-13,07:19,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),535.88,Before audit
+T100051,2025-05-13,08:36,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),526.08,Before audit
+T100052,2025-05-13,12:13,Greggs,Eating out,Lunch,-5.2,Card (contactless),520.88,Before audit
+T100053,2025-05-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),510.89,Before audit
+T100054,2025-05-14,08:01,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),506.84,Before audit
+T100055,2025-05-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,474.84,Before audit
+T100056,2025-05-15,08:30,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),465.04,Before audit
+T100057,2025-05-15,08:57,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),460.99,Before audit
+T100058,2025-05-15,12:32,Leon,Eating out,Lunch,-11.04,Card (contactless),449.95,Before audit
+T100059,2025-05-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),435.96,Before audit
+T100060,2025-05-16,08:28,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),431.91,Before audit
+T100061,2025-05-16,16:39,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),428.31,Before audit
+T100062,2025-05-16,18:20,Uber Eats,Eating out,Takeaway,-27.3,Card (app),401.01,Before audit
+T100063,2025-05-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),392.02,Before audit
+T100064,2025-05-17,10:39,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),387.47,Before audit
+T100065,2025-05-17,20:28,Sainsbury's Local,Groceries,Top-up,-8.63,Card (contactless),378.84,Before audit
+T100066,2025-05-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),368.85,Before audit
+T100067,2025-05-18,08:25,Esso,Transport,Fuel,-54.93,Card,313.92,Before audit
+T100068,2025-05-18,11:09,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),310.22,Before audit
+T100069,2025-05-18,11:42,RingGo - City Centre,Transport,Parking,-4.29,Card (app),305.93,Before audit
+T100070,2025-05-18,14:27,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),302.23,Before audit
+T100071,2025-05-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),287.24,Before audit
+T100072,2025-05-19,08:29,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),277.44,Before audit
+T100073,2025-05-19,09:14,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),273.49,Before audit
+T100074,2025-05-19,12:07,Pret A Manger,Eating out,Lunch,-7.99,Card (contactless),265.5,Before audit
+T100075,2025-05-19,19:55,Co-op Food,Groceries,Top-up,-21.18,Card (contactless),244.32,Before audit
+T100076,2025-05-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,205.92,Before audit
+T100077,2025-05-20,08:23,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),196.12,Before audit
+T100078,2025-05-20,20:32,Tesco Express,Groceries,Top-up,-21.44,Card (contactless),174.68,Before audit
+T100079,2025-05-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),163.7,Before audit
+T100080,2025-05-21,08:14,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),160.1,Before audit
+T100081,2025-05-21,15:28,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),156.5,Before audit
+T100082,2025-05-21,20:19,Sainsbury's Local,Groceries,Top-up,-18.34,Card (contactless),138.16,Before audit
+T100083,2025-05-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),125.17,Before audit
+T100084,2025-05-22,08:37,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),115.37,Before audit
+T100085,2025-05-22,08:51,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),111.67,Before audit
+T100086,2025-05-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),104.68,Before audit
+T100087,2025-05-23,08:35,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),100.28,Before audit
+T100088,2025-05-23,20:43,Uber Eats,Eating out,Takeaway,-32.91,Card (app),67.37,Before audit
+T100089,2025-05-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),56.38,Before audit
+T100090,2025-05-24,18:31,Sainsbury's Local,Groceries,Top-up,-9.08,Card (contactless),47.3,Before audit
+T100091,2025-05-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),36.31,Before audit
+T100092,2025-05-25,12:45,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),31.76,Before audit
+T100093,2025-05-25,21:43,Deliveroo,Eating out,Takeaway,-28.18,Card (app),3.58,Before audit
+T100094,2025-05-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-2.41,Before audit
+T100095,2025-05-26,12:45,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),-6.56,Before audit
+T100096,2025-05-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-13.55,Before audit
+T100097,2025-05-27,08:43,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-23.35,Before audit
+T100098,2025-05-27,08:56,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-27.9,Before audit
+T100099,2025-05-27,12:37,Leon,Eating out,Lunch,-11.37,Card (contactless),-39.27,Before audit
+T100100,2025-05-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,2892.37,Before audit
+T100101,2025-05-28,09:32,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),2888.77,Before audit
+T100102,2025-05-29,08:06,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),2885.17,Before audit
+T100103,2025-05-29,08:57,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2875.37,Before audit
+T100104,2025-05-29,09:51,Argos,Shopping,General,-32.86,Card,2842.51,Before audit
+T100105,2025-05-29,12:46,Tesco Express,Eating out,Lunch,-4.13,Card (contactless),2838.38,Before audit
+T100106,2025-05-29,20:53,Co-op Food,Groceries,Top-up,-10.33,Card (contactless),2828.05,Before audit
+T100107,2025-05-30,09:02,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),2824.45,Before audit
+T100108,2025-05-30,14:49,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),2820.85,Before audit
+T100109,2025-05-30,20:14,Transfer to Easy Saver,Savings,Manual save,-100.0,Bank transfer,2720.85,Before audit
+T100110,2025-05-30,21:40,Northern Monk Refectory,Drinks out,Bar,-15.6,Card (contactless),2705.25,Before audit
+T100111,2025-05-31,10:07,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),2700.85,Before audit
+T100112,2025-05-31,11:04,Sainsbury's,Groceries,Big shop,-39.19,Card,2661.66,Before audit
+T100113,2025-05-31,21:00,Albert's Schloss,Drinks out,Bar,-19.41,Card (contactless),2642.25,Before audit
+T100114,2025-06-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2617.26,Before audit
+T100115,2025-06-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1642.26,Before audit
+T100116,2025-06-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,1500.26,Before audit
+T100117,2025-06-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),1491.27,Before audit
+T100118,2025-06-02,08:31,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1481.47,Before audit
+T100119,2025-06-02,08:56,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1477.07,Before audit
+T100120,2025-06-02,12:37,Pret A Manger,Eating out,Lunch,-10.26,Card (contactless),1466.81,Before audit
+T100121,2025-06-02,22:08,Uniqlo,Shopping,General,-38.31,Card,1428.5,Before audit
+T100122,2025-06-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),1424.5,Before audit
+T100123,2025-06-03,07:10,Octopus Energy,Bills,Electricity,-57.82,Direct debit,1366.68,Before audit
+T100124,2025-06-03,08:24,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),1362.63,Before audit
+T100125,2025-06-03,08:25,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1352.83,Before audit
+T100126,2025-06-03,12:52,Leon,Eating out,Lunch,-9.77,Card (contactless),1343.06,Before audit
+T100127,2025-06-03,15:17,BP,Transport,Fuel,-51.01,Card,1292.05,Before audit
+T100128,2025-06-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),1279.06,Before audit
+T100129,2025-06-04,08:18,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),1275.46,Before audit
+T100130,2025-06-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),1259.46,Before audit
+T100131,2025-06-05,08:30,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1249.66,Before audit
+T100132,2025-06-05,08:51,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),1245.51,Before audit
+T100133,2025-06-05,12:30,Tesco Express,Eating out,Lunch,-5.33,Card (contactless),1240.18,Before audit
+T100134,2025-06-05,20:18,Tesco Express,Groceries,Top-up,-6.26,Card (contactless),1233.92,Before audit
+T100135,2025-06-05,22:04,Albert's Schloss,Drinks out,Bar,-15.56,Card (contactless),1218.36,Before audit
+T100136,2025-06-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),1206.37,Before audit
+T100137,2025-06-06,08:42,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1202.62,Before audit
+T100138,2025-06-06,20:46,The Briton's Protection,Drinks out,Bar,-41.87,Card (contactless),1160.75,Before audit
+T100139,2025-06-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),1130.76,Before audit
+T100140,2025-06-07,10:45,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1126.36,Before audit
+T100141,2025-06-07,16:09,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1122.41,Before audit
+T100142,2025-06-07,19:26,Co-op Food,Groceries,Top-up,-7.44,Card (contactless),1114.97,Before audit
+T100143,2025-06-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),1085.97,Before audit
+T100144,2025-06-08,11:18,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1082.02,Before audit
+T100145,2025-06-08,14:13,RingGo - City Centre,Transport,Parking,-4.81,Card (app),1077.21,Before audit
+T100146,2025-06-08,20:50,Co-op Food,Groceries,Top-up,-17.68,Card (contactless),1059.53,Before audit
+T100147,2025-06-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),1050.54,Before audit
+T100148,2025-06-09,08:43,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1046.59,Before audit
+T100149,2025-06-09,08:53,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1036.79,Before audit
+T100150,2025-06-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),1030.8,Before audit
+T100151,2025-06-10,08:23,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),1027.1,Before audit
+T100152,2025-06-10,08:52,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1017.3,Before audit
+T100153,2025-06-10,12:06,Leon,Eating out,Lunch,-12.17,Card (contactless),1005.13,Before audit
+T100154,2025-06-10,19:15,Tesco Express,Groceries,Top-up,-22.69,Card (contactless),982.44,Before audit
+T100155,2025-06-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),973.45,Before audit
+T100156,2025-06-11,08:00,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),969.7,Before audit
+T100157,2025-06-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),966.21,Before audit
+T100158,2025-06-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,941.21,Before audit
+T100159,2025-06-12,08:17,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),936.81,Before audit
+T100160,2025-06-12,08:37,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),927.01,Before audit
+T100161,2025-06-12,12:30,Itsu,Eating out,Lunch,-9.66,Card (contactless),917.35,Before audit
+T100162,2025-06-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),907.36,Before audit
+T100163,2025-06-13,08:38,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),903.76,Before audit
+T100164,2025-06-13,14:02,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),900.16,Before audit
+T100165,2025-06-13,20:58,Albert's Schloss,Drinks out,Bar,-27.02,Card (contactless),873.14,Before audit
+T100166,2025-06-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),863.15,Before audit
+T100167,2025-06-14,12:03,BP,Transport,Fuel,-42.93,Card,820.22,Before audit
+T100168,2025-06-14,19:03,Ryanair,Travel,Flights,-189.98,Card,630.24,Before audit
+T100169,2025-06-14,20:54,Tesco Express,Groceries,Top-up,-17.19,Card (contactless),613.05,Before audit
+T100170,2025-06-14,21:46,The Lass O'Gowrie,Drinks out,Bar,-33.97,Card (contactless),579.08,Before audit
+T100171,2025-06-14,22:30,Amazon.co.uk,Shopping,General,-26.65,Card,552.43,Before audit
+T100172,2025-06-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,520.43,Before audit
+T100173,2025-06-15,12:36,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),516.28,Before audit
+T100174,2025-06-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),502.29,Before audit
+T100175,2025-06-16,08:05,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),497.89,Before audit
+T100176,2025-06-16,08:32,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),488.09,Before audit
+T100177,2025-06-16,18:34,Tesco Express,Groceries,Top-up,-18.62,Card (contactless),469.47,Before audit
+T100178,2025-06-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),460.48,Before audit
+T100179,2025-06-17,08:23,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),450.68,Before audit
+T100180,2025-06-17,09:13,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),446.98,Before audit
+T100181,2025-06-17,12:32,Greggs,Eating out,Lunch,-6.05,Card (contactless),440.93,Before audit
+T100182,2025-06-17,14:21,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),437.23,Before audit
+T100183,2025-06-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),427.24,Before audit
+T100184,2025-06-18,07:20,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),422.49,Before audit
+T100185,2025-06-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),407.5,Before audit
+T100186,2025-06-19,08:53,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),397.7,Before audit
+T100187,2025-06-19,09:14,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),393.75,Before audit
+T100188,2025-06-19,12:33,Greggs,Eating out,Lunch,-6.95,Card (contactless),386.8,Before audit
+T100189,2025-06-19,14:20,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),382.85,Before audit
+T100190,2025-06-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,344.45,Before audit
+T100191,2025-06-20,08:47,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),340.75,Before audit
+T100192,2025-06-20,11:56,Uniqlo,Shopping,General,-12.23,Card,328.52,Before audit
+T100193,2025-06-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),317.54,Before audit
+T100194,2025-06-21,11:03,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),312.79,Before audit
+T100195,2025-06-21,11:29,Sainsbury's,Groceries,Big shop,-61.55,Card,251.24,Before audit
+T100196,2025-06-21,13:51,Shell,Transport,Fuel,-49.31,Card,201.93,Before audit
+T100197,2025-06-21,18:30,Tesco Express,Groceries,Top-up,-12.0,Card (contactless),189.93,Before audit
+T100198,2025-06-21,19:17,Dishoom,Eating out,Restaurant,-65.96,Card,123.97,Before audit
+T100199,2025-06-21,22:18,The Briton's Protection,Drinks out,Bar,-19.8,Card (contactless),104.17,Before audit
+T100200,2025-06-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),91.18,Before audit
+T100201,2025-06-22,12:54,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),87.23,Before audit
+T100202,2025-06-22,19:27,Just Eat,Eating out,Takeaway,-19.56,Card (app),67.67,Before audit
+T100203,2025-06-22,20:01,Co-op Food,Groceries,Top-up,-6.17,Card (contactless),61.5,Before audit
+T100204,2025-06-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),54.51,Before audit
+T100205,2025-06-23,08:29,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),44.71,Before audit
+T100206,2025-06-23,08:37,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),40.76,Before audit
+T100207,2025-06-23,12:47,Tesco Express,Eating out,Lunch,-3.81,Card (contactless),36.95,Before audit
+T100208,2025-06-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),25.96,Before audit
+T100209,2025-06-24,08:27,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),21.46,Before audit
+T100210,2025-06-24,08:42,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),11.66,Before audit
+T100211,2025-06-24,12:45,Tesco Express,Eating out,Lunch,-4.79,Card (contactless),6.87,Before audit
+T100212,2025-06-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-4.12,Before audit
+T100213,2025-06-25,08:20,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-8.07,Before audit
+T100214,2025-06-25,14:39,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-12.02,Before audit
+T100215,2025-06-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-18.01,Before audit
+T100216,2025-06-26,08:24,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-27.81,Before audit
+T100217,2025-06-26,08:40,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-32.21,Before audit
+T100218,2025-06-26,12:51,Itsu,Eating out,Lunch,-11.87,Card (contactless),-44.08,Before audit
+T100219,2025-06-26,16:30,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-48.03,Before audit
+T100220,2025-06-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-55.02,Before audit
+T100221,2025-06-27,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,2876.62,Before audit
+T100222,2025-06-27,07:43,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),2872.67,Before audit
+T100223,2025-06-27,19:35,The Lass O'Gowrie,Drinks out,Bar,-14.51,Card (contactless),2858.16,Before audit
+T100224,2025-06-28,10:31,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),2854.11,Before audit
+T100225,2025-06-28,11:21,Sainsbury's,Groceries,Big shop,-43.0,Card,2811.11,Before audit
+T100226,2025-06-28,19:47,The Briton's Protection,Drinks out,Bar,-14.35,Card (contactless),2796.76,Before audit
+T100227,2025-06-28,20:56,Deliveroo,Eating out,Takeaway,-32.12,Card (app),2764.64,Before audit
+T100228,2025-06-29,19:31,Tesco Express,Groceries,Top-up,-19.16,Card (contactless),2745.48,Before audit
+T100229,2025-06-29,20:14,Transfer to Easy Saver,Savings,Manual save,-150.0,Bank transfer,2595.48,Before audit
+T100230,2025-06-30,08:46,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),2590.73,Before audit
+T100231,2025-06-30,08:52,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2580.93,Before audit
+T100232,2025-06-30,10:12,Tesco Petrol,Transport,Fuel,-49.17,Card,2531.76,Before audit
+T100233,2025-06-30,12:05,Tesco Express,Eating out,Lunch,-6.11,Card (contactless),2525.65,Before audit
+T100234,2025-07-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2500.66,Before audit
+T100235,2025-07-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1525.66,Before audit
+T100236,2025-07-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,1383.66,Before audit
+T100237,2025-07-01,08:24,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1379.91,Before audit
+T100238,2025-07-01,08:42,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1370.11,Before audit
+T100239,2025-07-01,12:14,Greggs,Eating out,Lunch,-5.85,Card (contactless),1364.26,Before audit
+T100240,2025-07-01,19:11,Tesco Express,Groceries,Top-up,-19.56,Card (contactless),1344.7,Before audit
+T100241,2025-07-01,19:41,Deliveroo,Eating out,Takeaway,-33.23,Card (app),1311.47,Before audit
+T100242,2025-07-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),1302.48,Before audit
+T100243,2025-07-02,09:11,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1298.53,Before audit
+T100244,2025-07-02,18:15,Tesco Express,Groceries,Top-up,-19.77,Card (contactless),1278.76,Before audit
+T100245,2025-07-02,21:14,Port Street Beer House,Drinks out,Bar,-40.86,Card (contactless),1237.9,Before audit
+T100246,2025-07-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),1233.9,Before audit
+T100247,2025-07-03,07:10,Octopus Energy,Bills,Electricity,-48.09,Direct debit,1185.81,Before audit
+T100248,2025-07-03,08:36,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),1181.31,Before audit
+T100249,2025-07-03,08:42,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1171.51,Before audit
+T100250,2025-07-03,12:52,Greggs,Eating out,Lunch,-6.32,Card (contactless),1165.19,Before audit
+T100251,2025-07-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),1152.2,Before audit
+T100252,2025-07-04,08:06,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),1147.45,Before audit
+T100253,2025-07-04,19:15,Tesco Express,Groceries,Top-up,-9.23,Card (contactless),1138.22,Before audit
+T100254,2025-07-04,19:45,The Lass O'Gowrie,Drinks out,Bar,-25.34,Card (contactless),1112.88,Before audit
+T100255,2025-07-04,21:36,Just Eat,Eating out,Takeaway,-19.05,Card (app),1093.83,Before audit
+T100256,2025-07-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),1077.83,Before audit
+T100257,2025-07-05,11:09,Tesco Extra,Groceries,Big shop,-52.83,Card,1025.0,Before audit
+T100258,2025-07-05,12:52,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1020.6,Before audit
+T100259,2025-07-05,19:14,Deliveroo,Eating out,Takeaway,-32.98,Card (app),987.62,Before audit
+T100260,2025-07-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),975.63,Before audit
+T100261,2025-07-06,11:21,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),971.68,Before audit
+T100262,2025-07-06,20:01,Sainsbury's Local,Groceries,Top-up,-22.5,Card (contactless),949.18,Before audit
+T100263,2025-07-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),919.19,Before audit
+T100264,2025-07-07,07:58,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),915.44,Before audit
+T100265,2025-07-07,08:45,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),905.64,Before audit
+T100266,2025-07-07,18:49,Co-op Food,Groceries,Top-up,-12.14,Card (contactless),893.5,Before audit
+T100267,2025-07-07,22:20,Amazon.co.uk,Shopping,General,-77.15,Card,816.35,Before audit
+T100268,2025-07-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),787.35,Before audit
+T100269,2025-07-08,08:40,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),777.55,Before audit
+T100270,2025-07-08,08:49,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),773.95,Before audit
+T100271,2025-07-08,12:42,Leon,Eating out,Lunch,-12.47,Card (contactless),761.48,Before audit
+T100272,2025-07-08,18:26,Tesco Express,Groceries,Top-up,-17.38,Card (contactless),744.1,Before audit
+T100273,2025-07-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),735.11,Before audit
+T100274,2025-07-09,08:43,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),730.71,Before audit
+T100275,2025-07-09,19:33,Tesco Express,Groceries,Top-up,-18.21,Card (contactless),712.5,Before audit
+T100276,2025-07-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),706.51,Before audit
+T100277,2025-07-10,08:48,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),696.71,Before audit
+T100278,2025-07-10,08:53,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),692.51,Before audit
+T100279,2025-07-10,12:37,Tesco Express,Eating out,Lunch,-4.74,Card (contactless),687.77,Before audit
+T100280,2025-07-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),678.78,Before audit
+T100281,2025-07-11,08:54,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),675.03,Before audit
+T100282,2025-07-11,20:49,The Lass O'Gowrie,Drinks out,Bar,-17.52,Card (contactless),657.51,Before audit
+T100283,2025-07-11,21:19,Argos,Shopping,General,-14.87,Card,642.64,Before audit
+T100284,2025-07-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),639.15,Before audit
+T100285,2025-07-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,614.15,Before audit
+T100286,2025-07-12,19:16,Albert's Schloss,Drinks out,Bar,-17.88,Card (contactless),596.27,Before audit
+T100287,2025-07-12,20:32,Sainsbury's Local,Groceries,Top-up,-23.15,Card (contactless),573.12,Before audit
+T100288,2025-07-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),563.13,Before audit
+T100289,2025-07-13,20:32,Nando's,Eating out,Restaurant,-66.5,Card,496.63,Before audit
+T100290,2025-07-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),486.64,Before audit
+T100291,2025-07-14,08:19,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),482.14,Before audit
+T100292,2025-07-14,08:40,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),472.34,Before audit
+T100293,2025-07-14,12:21,Itsu,Eating out,Lunch,-8.88,Card (contactless),463.46,Before audit
+T100294,2025-07-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,431.46,Before audit
+T100295,2025-07-15,07:28,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),427.41,Before audit
+T100296,2025-07-15,08:37,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),417.61,Before audit
+T100297,2025-07-15,12:19,Tesco Express,Eating out,Lunch,-4.6,Card (contactless),413.01,Before audit
+T100298,2025-07-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),399.02,Before audit
+T100299,2025-07-16,07:20,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),395.07,Before audit
+T100300,2025-07-16,20:09,Tesco Express,Groceries,Top-up,-17.15,Card (contactless),377.92,Before audit
+T100301,2025-07-16,21:06,Uber Eats,Eating out,Takeaway,-33.98,Card (app),343.94,Before audit
+T100302,2025-07-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),334.95,Before audit
+T100303,2025-07-17,08:36,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),325.15,Before audit
+T100304,2025-07-17,12:11,Itsu,Eating out,Lunch,-11.06,Card (contactless),314.09,Before audit
+T100305,2025-07-17,20:49,Sainsbury's Local,Groceries,Top-up,-13.62,Card (contactless),300.47,Before audit
+T100306,2025-07-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),290.48,Before audit
+T100307,2025-07-18,07:47,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),286.43,Before audit
+T100308,2025-07-18,20:43,Deliveroo,Eating out,Takeaway,-22.41,Card (app),264.02,Before audit
+T100309,2025-07-18,22:22,Primark,Shopping,General,-10.4,Card,253.62,Before audit
+T100310,2025-07-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),238.63,Before audit
+T100311,2025-07-19,11:13,Sainsbury's,Groceries,Big shop,-42.03,Card,196.6,Before audit
+T100312,2025-07-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,158.2,Before audit
+T100313,2025-07-20,10:32,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),154.25,Before audit
+T100314,2025-07-20,14:13,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),150.3,Before audit
+T100315,2025-07-20,18:01,Tesco Express,Groceries,Top-up,-21.49,Card (contactless),128.81,Before audit
+T100316,2025-07-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),117.83,Before audit
+T100317,2025-07-21,07:05,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),114.23,Before audit
+T100318,2025-07-21,08:34,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),104.43,Before audit
+T100319,2025-07-21,12:42,Pret A Manger,Eating out,Lunch,-8.52,Card (contactless),95.91,Before audit
+T100320,2025-07-21,19:12,Sainsbury's Local,Groceries,Top-up,-8.14,Card (contactless),87.77,Before audit
+T100321,2025-07-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),74.78,Before audit
+T100322,2025-07-22,08:02,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),70.03,Before audit
+T100323,2025-07-22,08:46,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),60.23,Before audit
+T100324,2025-07-22,12:54,Itsu,Eating out,Lunch,-9.69,Card (contactless),50.54,Before audit
+T100325,2025-07-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),43.55,Before audit
+T100326,2025-07-23,08:56,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),39.95,Before audit
+T100327,2025-07-23,16:02,Uniqlo,Shopping,General,-6.39,Card,33.56,Before audit
+T100328,2025-07-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),22.57,Before audit
+T100329,2025-07-24,08:15,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),18.02,Before audit
+T100330,2025-07-24,08:33,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),8.22,Before audit
+T100331,2025-07-24,12:42,Leon,Eating out,Lunch,-10.59,Card (contactless),-2.37,Before audit
+T100332,2025-07-24,18:21,Tesco Express,Groceries,Top-up,-9.82,Card (contactless),-12.19,Before audit
+T100333,2025-07-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-23.18,Before audit
+T100334,2025-07-25,09:53,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-27.13,Before audit
+T100335,2025-07-25,19:12,Tesco Express,Groceries,Top-up,-9.17,Card (contactless),-36.3,Before audit
+T100336,2025-07-25,20:27,Albert's Schloss,Drinks out,Bar,-30.4,Card (contactless),-66.7,Before audit
+T100337,2025-07-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-72.69,Before audit
+T100338,2025-07-26,11:45,Tesco Extra,Groceries,Big shop,-41.23,Card,-113.92,Before audit
+T100339,2025-07-26,20:55,Port Street Beer House,Drinks out,Bar,-21.41,Card (contactless),-135.33,Before audit
+T100340,2025-07-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-142.32,Before audit
+T100341,2025-07-27,12:45,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-146.02,Before audit
+T100342,2025-07-27,17:12,BP,Transport,Fuel,-48.15,Card,-194.17,Before audit
+T100343,2025-07-27,20:58,Tesco Express,Groceries,Top-up,-14.89,Card (contactless),-209.06,Before audit
+T100344,2025-07-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,2722.58,Before audit
+T100345,2025-07-28,08:28,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2712.78,Before audit
+T100346,2025-07-28,08:47,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),2708.58,Before audit
+T100347,2025-07-28,12:44,Greggs,Eating out,Lunch,-6.41,Card (contactless),2702.17,Before audit
+T100348,2025-07-28,15:19,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),2698.42,Before audit
+T100349,2025-07-29,08:56,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2688.62,Before audit
+T100350,2025-07-29,09:46,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),2684.87,Before audit
+T100351,2025-07-29,12:19,Leon,Eating out,Lunch,-10.72,Card (contactless),2674.15,Before audit
+T100352,2025-07-29,19:18,Tesco Express,Groceries,Top-up,-19.02,Card (contactless),2655.13,Before audit
+T100353,2025-07-30,08:45,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),2650.93,Before audit
+T100354,2025-07-30,18:39,Co-op Food,Groceries,Top-up,-13.06,Card (contactless),2637.87,Before audit
+T100355,2025-07-31,08:02,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),2633.12,Before audit
+T100356,2025-07-31,08:45,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2623.32,Before audit
+T100357,2025-07-31,12:42,Pret A Manger,Eating out,Lunch,-9.91,Card (contactless),2613.41,Before audit
+T100358,2025-07-31,18:51,Sainsbury's Local,Groceries,Top-up,-10.87,Card (contactless),2602.54,Before audit
+T100359,2025-07-31,20:47,Just Eat,Eating out,Takeaway,-31.94,Card (app),2570.6,Before audit
+T100360,2025-08-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2545.61,Before audit
+T100361,2025-08-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1570.61,Before audit
+T100362,2025-08-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,1428.61,Before audit
+T100363,2025-08-01,08:32,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1424.86,Before audit
+T100364,2025-08-01,19:48,Uber Eats,Eating out,Takeaway,-26.59,Card (app),1398.27,Before audit
+T100365,2025-08-01,22:34,The Briton's Protection,Drinks out,Bar,-38.59,Card (contactless),1359.68,Before audit
+T100366,2025-08-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),1350.69,Before audit
+T100367,2025-08-02,11:07,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1346.94,Before audit
+T100368,2025-08-02,11:27,Sainsbury's,Groceries,Big shop,-39.12,Card,1307.82,Before audit
+T100369,2025-08-02,22:31,Port Street Beer House,Drinks out,Bar,-14.67,Card (contactless),1293.15,Before audit
+T100370,2025-08-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),1289.15,Before audit
+T100371,2025-08-03,07:10,Octopus Energy,Bills,Electricity,-51.05,Direct debit,1238.1,Before audit
+T100372,2025-08-03,11:26,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1234.15,Before audit
+T100373,2025-08-03,18:48,Uber Eats,Eating out,Takeaway,-18.37,Card (app),1215.78,Before audit
+T100374,2025-08-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),1202.79,Before audit
+T100375,2025-08-04,08:34,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1192.99,Before audit
+T100376,2025-08-04,09:21,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1189.24,Before audit
+T100377,2025-08-04,19:12,Esso,Transport,Fuel,-47.73,Card,1141.51,Before audit
+T100378,2025-08-04,19:56,Just Eat,Eating out,Takeaway,-19.0,Card (app),1122.51,Before audit
+T100379,2025-08-04,20:00,Co-op Food,Groceries,Top-up,-8.8,Card (contactless),1113.71,Before audit
+T100380,2025-08-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),1097.71,Before audit
+T100381,2025-08-05,08:23,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),1093.16,Before audit
+T100382,2025-08-05,08:56,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1083.36,Before audit
+T100383,2025-08-05,12:14,Tesco Express,Eating out,Lunch,-4.69,Card (contactless),1078.67,Before audit
+T100384,2025-08-05,15:10,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1074.92,Before audit
+T100385,2025-08-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),1062.93,Before audit
+T100386,2025-08-06,21:47,Deliveroo,Eating out,Takeaway,-26.24,Card (app),1036.69,Before audit
+T100387,2025-08-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),1006.7,Before audit
+T100388,2025-08-07,08:27,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),1002.95,Before audit
+T100389,2025-08-07,08:30,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),993.15,Before audit
+T100390,2025-08-07,10:18,Amazon.co.uk,Shopping,General,-6.54,Card,986.61,Before audit
+T100391,2025-08-07,12:10,Pret A Manger,Eating out,Lunch,-6.81,Card (contactless),979.8,Before audit
+T100392,2025-08-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),950.8,Before audit
+T100393,2025-08-08,18:55,Deliveroo,Eating out,Takeaway,-20.32,Card (app),930.48,Before audit
+T100394,2025-08-08,19:14,Port Street Beer House,Drinks out,Bar,-41.36,Card (contactless),889.12,Before audit
+T100395,2025-08-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),880.13,Before audit
+T100396,2025-08-09,18:05,Sainsbury's Local,Groceries,Top-up,-13.88,Card (contactless),866.25,Before audit
+T100397,2025-08-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),860.26,Before audit
+T100398,2025-08-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),851.27,Before audit
+T100399,2025-08-11,12:55,Booking.com,Travel,Hotel,-412.0,Card,439.27,Before audit
+T100400,2025-08-11,18:35,Uber Eats,Eating out,Takeaway,-25.83,Card (app),413.44,Before audit
+T100401,2025-08-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),409.95,Before audit
+T100402,2025-08-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,384.95,Before audit
+T100403,2025-08-12,18:35,Co-op Food,Groceries,Top-up,-14.44,Card (contactless),370.51,Before audit
+T100404,2025-08-12,20:35,Deliveroo,Eating out,Takeaway,-27.84,Card (app),342.67,Before audit
+T100405,2025-08-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),332.68,Before audit
+T100406,2025-08-13,12:49,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),328.28,Before audit
+T100407,2025-08-13,19:26,Sainsbury's Local,Groceries,Top-up,-18.09,Card (contactless),310.19,Before audit
+T100408,2025-08-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),300.2,Before audit
+T100409,2025-08-14,11:48,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),296.45,Before audit
+T100410,2025-08-14,19:22,Sainsbury's Local,Groceries,Top-up,-19.45,Card (contactless),277.0,Before audit
+T100411,2025-08-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,245.0,Before audit
+T100412,2025-08-15,10:57,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),240.25,Before audit
+T100413,2025-08-15,18:45,Sainsbury's Local,Groceries,Top-up,-14.61,Card (contactless),225.64,Before audit
+T100414,2025-08-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),211.65,Before audit
+T100415,2025-08-16,11:07,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),207.25,Before audit
+T100416,2025-08-16,11:20,Tesco Extra,Groceries,Big shop,-44.75,Card,162.5,Before audit
+T100417,2025-08-16,14:25,RingGo - City Centre,Transport,Parking,-7.02,Card (app),155.48,Before audit
+T100418,2025-08-16,19:20,Sainsbury's Local,Groceries,Top-up,-9.17,Card (contactless),146.31,Before audit
+T100419,2025-08-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),137.32,Before audit
+T100420,2025-08-17,11:07,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),133.37,Before audit
+T100421,2025-08-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),123.38,Before audit
+T100422,2025-08-18,08:36,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),113.58,Before audit
+T100423,2025-08-18,12:49,Leon,Eating out,Lunch,-12.13,Card (contactless),101.45,Before audit
+T100424,2025-08-18,20:00,Uber Eats,Eating out,Takeaway,-25.4,Card (app),76.05,Before audit
+T100425,2025-08-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),61.06,Before audit
+T100426,2025-08-19,08:27,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),51.26,Before audit
+T100427,2025-08-19,08:59,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),47.66,Before audit
+T100428,2025-08-19,20:07,Sainsbury's Local,Groceries,Top-up,-10.83,Card (contactless),36.83,Before audit
+T100429,2025-08-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-1.57,Before audit
+T100430,2025-08-20,09:33,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-5.97,Before audit
+T100431,2025-08-20,10:37,Tesco Petrol,Transport,Fuel,-49.65,Card,-55.62,Before audit
+T100432,2025-08-20,14:13,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-59.57,Before audit
+T100433,2025-08-20,20:10,Tesco Express,Groceries,Top-up,-10.76,Card (contactless),-70.33,Before audit
+T100434,2025-08-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-81.31,Before audit
+T100435,2025-08-21,08:56,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-91.11,Before audit
+T100436,2025-08-21,09:59,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-95.51,Before audit
+T100437,2025-08-21,18:46,Co-op Food,Groceries,Top-up,-19.89,Card (contactless),-115.4,Before audit
+T100438,2025-08-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-128.39,Before audit
+T100439,2025-08-22,08:00,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-132.79,Before audit
+T100440,2025-08-22,14:12,Shell,Transport,Fuel,-51.86,Card,-184.65,Before audit
+T100441,2025-08-22,18:23,Uber Eats,Eating out,Takeaway,-23.32,Card (app),-207.97,Before audit
+T100442,2025-08-22,20:33,Sainsbury's Local,Groceries,Top-up,-14.63,Card (contactless),-222.6,Before audit
+T100443,2025-08-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-229.59,Before audit
+T100444,2025-08-23,11:45,Tesco Extra,Groceries,Big shop,-43.19,Card,-272.78,Before audit
+T100445,2025-08-23,20:43,Tesco Express,Groceries,Top-up,-7.76,Card (contactless),-280.54,Before audit
+T100446,2025-08-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-291.53,Before audit
+T100447,2025-08-24,10:12,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-295.93,Before audit
+T100448,2025-08-24,14:05,Amazon.co.uk,Shopping,General,-20.65,Card,-316.58,Before audit
+T100449,2025-08-24,18:56,Uber Eats,Eating out,Takeaway,-20.82,Card (app),-337.4,Before audit
+T100450,2025-08-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-348.39,Before audit
+T100451,2025-08-25,19:03,Co-op Food,Groceries,Top-up,-11.5,Card (contactless),-359.89,Before audit
+T100452,2025-08-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-365.88,Before audit
+T100453,2025-08-26,08:24,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-375.68,Before audit
+T100454,2025-08-26,09:07,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-380.43,Before audit
+T100455,2025-08-26,12:07,Tesco Express,Eating out,Lunch,-5.44,Card (contactless),-385.87,Before audit
+T100456,2025-08-26,20:25,Tesco Express,Groceries,Top-up,-10.29,Card (contactless),-396.16,Before audit
+T100457,2025-08-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-403.15,Before audit
+T100458,2025-08-27,09:23,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-407.7,Before audit
+T100459,2025-08-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,2523.94,Before audit
+T100460,2025-08-28,08:00,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),2519.79,Before audit
+T100461,2025-08-28,08:25,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),2509.99,Before audit
+T100462,2025-08-28,12:22,Itsu,Eating out,Lunch,-9.8,Card (contactless),2500.19,Before audit
+T100463,2025-08-28,21:05,Albert's Schloss,Drinks out,Bar,-38.52,Card (contactless),2461.67,Before audit
+T100464,2025-08-29,08:46,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),2457.72,Before audit
+T100465,2025-08-29,18:21,Co-op Food,Groceries,Top-up,-10.64,Card (contactless),2447.08,Before audit
+T100466,2025-08-29,20:55,Northern Monk Refectory,Drinks out,Bar,-67.11,Card (contactless),2379.97,Before audit
+T100467,2025-08-29,21:51,Just Eat,Eating out,Takeaway,-23.74,Card (app),2356.23,Before audit
+T100468,2025-08-30,01:29,Uber,Transport,Taxi home,-11.72,Card (app),2344.51,Before audit
+T100469,2025-08-30,20:14,Transfer to Easy Saver,Savings,Manual save,-150.0,Bank transfer,2194.51,Before audit
+T100470,2025-08-30,22:13,The Briton's Protection,Drinks out,Bar,-20.88,Card (contactless),2173.63,Before audit
+T100471,2025-08-31,10:03,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),2169.43,Before audit
+T100472,2025-09-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2144.44,Before audit
+T100473,2025-09-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1169.44,Before audit
+T100474,2025-09-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,1027.44,Before audit
+T100475,2025-09-01,08:24,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1017.64,Before audit
+T100476,2025-09-01,09:10,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1013.69,Before audit
+T100477,2025-09-01,12:54,Greggs,Eating out,Lunch,-5.05,Card (contactless),1008.64,Before audit
+T100478,2025-09-01,14:11,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1004.69,Before audit
+T100479,2025-09-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),995.7,Before audit
+T100480,2025-09-02,08:31,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),991.3,Before audit
+T100481,2025-09-02,08:47,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),981.5,Before audit
+T100482,2025-09-02,12:28,Greggs,Eating out,Lunch,-5.3,Card (contactless),976.2,Before audit
+T100483,2025-09-02,14:26,Admiral Insurance,Transport,Car insurance,-486.2,Card,490.0,Before audit
+T100484,2025-09-02,21:14,Just Eat,Eating out,Takeaway,-22.61,Card (app),467.39,Before audit
+T100485,2025-09-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),463.39,Before audit
+T100486,2025-09-03,07:10,Octopus Energy,Bills,Electricity,-60.64,Direct debit,402.75,Before audit
+T100487,2025-09-03,09:12,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),399.15,Before audit
+T100488,2025-09-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),386.16,Before audit
+T100489,2025-09-04,08:36,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),382.56,Before audit
+T100490,2025-09-04,08:46,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),372.76,Before audit
+T100491,2025-09-04,12:39,Leon,Eating out,Lunch,-8.8,Card (contactless),363.96,Before audit
+T100492,2025-09-04,15:19,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),360.36,Before audit
+T100493,2025-09-04,19:50,Co-op Food,Groceries,Top-up,-15.82,Card (contactless),344.54,Before audit
+T100494,2025-09-04,21:13,Deliveroo,Eating out,Takeaway,-29.63,Card (app),314.91,Before audit
+T100495,2025-09-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),298.91,Before audit
+T100496,2025-09-05,07:37,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),294.71,Before audit
+T100497,2025-09-05,22:24,Port Street Beer House,Drinks out,Bar,-16.01,Card (contactless),278.7,Before audit
+T100498,2025-09-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),266.71,Before audit
+T100499,2025-09-06,11:19,Tesco Extra,Groceries,Big shop,-44.46,Card,222.25,Before audit
+T100500,2025-09-06,19:37,Tesco Express,Groceries,Top-up,-17.55,Card (contactless),204.7,Before audit
+T100501,2025-09-06,21:12,Uber Eats,Eating out,Takeaway,-19.62,Card (app),185.08,Before audit
+T100502,2025-09-06,21:25,The Briton's Protection,Drinks out,Bar,-55.03,Card (contactless),130.05,Before audit
+T100503,2025-09-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),100.06,Before audit
+T100504,2025-09-07,12:29,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),95.66,Before audit
+T100505,2025-09-07,20:34,Just Eat,Eating out,Takeaway,-33.83,Card (app),61.83,Before audit
+T100506,2025-09-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),32.83,Before audit
+T100507,2025-09-08,08:28,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),23.03,Before audit
+T100508,2025-09-08,09:22,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),18.63,Before audit
+T100509,2025-09-08,12:17,Pret A Manger,Eating out,Lunch,-10.44,Card (contactless),8.19,Before audit
+T100510,2025-09-08,20:38,Sainsbury's Local,Groceries,Top-up,-16.09,Card (contactless),-7.9,Before audit
+T100511,2025-09-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),-16.89,Before audit
+T100512,2025-09-09,08:32,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-26.69,Before audit
+T100513,2025-09-09,08:44,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-31.24,Before audit
+T100514,2025-09-09,12:14,Leon,Eating out,Lunch,-11.9,Card (contactless),-43.14,Before audit
+T100515,2025-09-09,22:18,Amazon.co.uk,Shopping,General,-23.08,Card,-66.22,Before audit
+T100516,2025-09-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-72.21,Before audit
+T100517,2025-09-10,07:00,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-76.16,Before audit
+T100518,2025-09-10,08:50,Shell,Transport,Fuel,-53.52,Card,-129.68,Before audit
+T100519,2025-09-10,16:10,Primark,Shopping,General,-16.08,Card,-145.76,Before audit
+T100520,2025-09-10,18:27,Co-op Food,Groceries,Top-up,-22.07,Card (contactless),-167.83,Before audit
+T100521,2025-09-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-176.82,Before audit
+T100522,2025-09-11,08:27,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-186.62,Before audit
+T100523,2025-09-11,09:48,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-191.02,Before audit
+T100524,2025-09-11,19:44,Tesco Express,Groceries,Top-up,-6.83,Card (contactless),-197.85,Before audit
+T100525,2025-09-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-201.34,Before audit
+T100526,2025-09-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-226.34,Before audit
+T100527,2025-09-12,08:26,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-230.74,Before audit
+T100528,2025-09-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),-240.73,Before audit
+T100529,2025-09-13,11:18,Sainsbury's,Groceries,Big shop,-64.65,Card,-305.38,Before audit
+T100530,2025-09-13,11:51,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-309.33,Before audit
+T100531,2025-09-13,21:45,Argos,Shopping,General,-26.08,Card,-335.41,Before audit
+T100532,2025-09-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),-345.4,Before audit
+T100533,2025-09-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-377.4,Before audit
+T100534,2025-09-15,08:26,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-387.2,Before audit
+T100535,2025-09-15,09:42,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-390.8,Before audit
+T100536,2025-09-15,12:41,Itsu,Eating out,Lunch,-9.15,Card (contactless),-399.95,Before audit
+T100537,2025-09-15,19:22,Tesco Express,Groceries,Top-up,-14.35,Card (contactless),-414.3,Before audit
+T100538,2025-09-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),-428.29,Before audit
+T100539,2025-09-16,08:34,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-438.09,Before audit
+T100540,2025-09-16,09:51,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-442.49,Before audit
+T100541,2025-09-16,12:35,Leon,Eating out,Lunch,-12.21,Card (contactless),-454.7,Before audit
+T100542,2025-09-16,18:24,Boots,Shopping,General,-20.78,Card,-475.48,Before audit
+T100543,2025-09-16,19:05,Co-op Food,Groceries,Top-up,-12.12,Card (contactless),-487.6,Before audit
+T100544,2025-09-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),-496.59,Before audit
+T100545,2025-09-17,07:50,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-500.99,Before audit
+T100546,2025-09-17,19:21,Co-op Food,Groceries,Top-up,-14.81,Card (contactless),-515.8,Before audit
+T100547,2025-09-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),-525.79,Before audit
+T100548,2025-09-18,07:02,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-529.84,Before audit
+T100549,2025-09-18,08:36,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-539.64,Before audit
+T100550,2025-09-18,12:31,Leon,Eating out,Lunch,-9.62,Card (contactless),-549.26,Before audit
+T100551,2025-09-18,14:12,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-552.86,Before audit
+T100552,2025-09-18,16:36,BP,Transport,Fuel,-54.38,Card,-607.24,Before audit
+T100553,2025-09-18,19:27,Deliveroo,Eating out,Takeaway,-24.76,Card (app),-632.0,Before audit
+T100554,2025-09-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),-646.99,Before audit
+T100555,2025-09-19,08:35,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-650.74,Before audit
+T100556,2025-09-19,18:05,Just Eat,Eating out,Takeaway,-33.02,Card (app),-683.76,Before audit
+T100557,2025-09-19,20:36,Rudy's Pizza,Eating out,Restaurant,-40.53,Card,-724.29,Before audit
+T100558,2025-09-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-762.69,Before audit
+T100559,2025-09-20,17:21,BP,Transport,Fuel,-52.39,Card,-815.08,Before audit
+T100560,2025-09-20,19:00,The Lass O'Gowrie,Drinks out,Bar,-41.65,Card (contactless),-856.73,Before audit
+T100561,2025-09-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-867.71,Before audit
+T100562,2025-09-21,11:43,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-872.46,Before audit
+T100563,2025-09-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-885.45,Before audit
+T100564,2025-09-22,07:26,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-889.15,Before audit
+T100565,2025-09-22,08:30,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-898.95,Before audit
+T100566,2025-09-22,12:31,Pret A Manger,Eating out,Lunch,-10.41,Card (contactless),-909.36,Before audit
+T100567,2025-09-22,18:30,Co-op Food,Groceries,Top-up,-10.74,Card (contactless),-920.1,Before audit
+T100568,2025-09-22,19:23,Uber Eats,Eating out,Takeaway,-28.56,Card (app),-948.66,Before audit
+T100569,2025-09-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-955.65,Before audit
+T100570,2025-09-23,08:27,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-959.7,Before audit
+T100571,2025-09-23,08:33,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-969.5,Before audit
+T100572,2025-09-23,12:15,Pret A Manger,Eating out,Lunch,-10.1,Card (contactless),-979.6,Before audit
+T100573,2025-09-23,20:14,Co-op Food,Groceries,Top-up,-8.35,Card (contactless),-987.95,Before audit
+T100574,2025-09-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-998.94,Before audit
+T100575,2025-09-24,08:09,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-1002.99,Before audit
+T100576,2025-09-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-1013.98,Before audit
+T100577,2025-09-25,08:00,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1017.58,Before audit
+T100578,2025-09-25,08:55,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1027.38,Before audit
+T100579,2025-09-25,12:10,Itsu,Eating out,Lunch,-8.86,Card (contactless),-1036.24,Before audit
+T100580,2025-09-25,19:19,Tesco Express,Groceries,Top-up,-6.45,Card (contactless),-1042.69,Before audit
+T100581,2025-09-25,22:22,The Briton's Protection,Drinks out,Bar,-19.4,Card (contactless),-1062.09,Before audit
+T100582,2025-09-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1068.08,Before audit
+T100583,2025-09-26,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,1863.56,Before audit
+T100584,2025-09-26,08:55,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),1859.86,Before audit
+T100585,2025-09-26,21:28,Cask Ancoats,Drinks out,Bar,-37.64,Card (contactless),1822.22,Before audit
+T100586,2025-09-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),1815.23,Before audit
+T100587,2025-09-27,16:59,RingGo - City Centre,Transport,Parking,-6.97,Card (app),1808.26,Before audit
+T100588,2025-09-27,19:26,Nando's,Eating out,Restaurant,-45.28,Card,1762.98,Before audit
+T100589,2025-09-27,20:45,Deliveroo,Eating out,Takeaway,-24.04,Card (app),1738.94,Before audit
+T100590,2025-09-27,21:47,Northern Monk Refectory,Drinks out,Bar,-97.36,Card (contactless),1641.58,Before audit
+T100591,2025-09-28,19:28,Deliveroo,Eating out,Takeaway,-25.55,Card (app),1616.03,Before audit
+T100592,2025-09-28,19:33,Sainsbury's Local,Groceries,Top-up,-20.83,Card (contactless),1595.2,Before audit
+T100593,2025-09-29,08:26,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1585.4,Before audit
+T100594,2025-09-29,08:29,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),1581.0,Before audit
+T100595,2025-09-29,12:32,Greggs,Eating out,Lunch,-7.02,Card (contactless),1573.98,Before audit
+T100596,2025-09-29,13:35,Amazon.co.uk,Shopping,General,-16.14,Card,1557.84,Before audit
+T100597,2025-09-29,18:21,Sainsbury's Local,Groceries,Top-up,-18.98,Card (contactless),1538.86,Before audit
+T100598,2025-09-30,08:29,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1529.06,Before audit
+T100599,2025-09-30,09:04,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1524.66,Before audit
+T100600,2025-09-30,12:18,Itsu,Eating out,Lunch,-10.25,Card (contactless),1514.41,Before audit
+T100601,2025-09-30,15:56,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1510.46,Before audit
+T100602,2025-09-30,19:42,Deliveroo,Eating out,Takeaway,-34.0,Card (app),1476.46,Before audit
+T100603,2025-10-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1451.47,Before audit
+T100604,2025-10-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,476.47,Before audit
+T100605,2025-10-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,334.47,Before audit
+T100606,2025-10-01,09:05,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),329.97,Before audit
+T100607,2025-10-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),320.98,Before audit
+T100608,2025-10-02,07:51,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),317.28,Before audit
+T100609,2025-10-02,08:43,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),307.48,Before audit
+T100610,2025-10-02,12:10,Greggs,Eating out,Lunch,-5.75,Card (contactless),301.73,Before audit
+T100611,2025-10-02,19:50,Tesco Express,Groceries,Top-up,-12.64,Card (contactless),289.09,Before audit
+T100612,2025-10-02,21:19,Just Eat,Eating out,Takeaway,-26.13,Card (app),262.96,Before audit
+T100613,2025-10-02,21:24,Cask Ancoats,Drinks out,Bar,-34.96,Card (contactless),228.0,Before audit
+T100614,2025-10-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),224.0,Before audit
+T100615,2025-10-03,07:10,Octopus Energy,Bills,Electricity,-71.2,Direct debit,152.8,Before audit
+T100616,2025-10-03,08:15,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),148.85,Before audit
+T100617,2025-10-03,21:17,Port Street Beer House,Drinks out,Bar,-24.61,Card (contactless),124.24,Before audit
+T100618,2025-10-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),111.25,Before audit
+T100619,2025-10-04,12:41,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),107.05,Before audit
+T100620,2025-10-04,16:26,RingGo - City Centre,Transport,Parking,-4.07,Card (app),102.98,Before audit
+T100621,2025-10-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),86.98,Before audit
+T100622,2025-10-05,14:05,Esso,Transport,Fuel,-46.11,Card,40.87,Before audit
+T100623,2025-10-05,18:29,Uniqlo,Shopping,General,-19.03,Card,21.84,Before audit
+T100624,2025-10-05,20:20,Co-op Food,Groceries,Top-up,-9.68,Card (contactless),12.16,Before audit
+T100625,2025-10-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),0.17,Before audit
+T100626,2025-10-06,07:58,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-3.78,Before audit
+T100627,2025-10-06,08:46,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-13.58,Before audit
+T100628,2025-10-06,12:19,Tesco Express,Eating out,Lunch,-3.92,Card (contactless),-17.5,Before audit
+T100629,2025-10-06,22:56,Albert's Schloss,Drinks out,Bar,-95.12,Card (contactless),-112.62,Before audit
+T100630,2025-10-07,02:14,Uber,Transport,Taxi home,-16.67,Card (app),-129.29,Before audit
+T100631,2025-10-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-159.28,Before audit
+T100632,2025-10-07,08:20,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-169.08,Before audit
+T100633,2025-10-07,08:37,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-173.58,Before audit
+T100634,2025-10-07,12:12,Greggs,Eating out,Lunch,-5.31,Card (contactless),-178.89,Before audit
+T100635,2025-10-07,13:15,ASOS,Shopping,General,-9.33,Card,-188.22,Before audit
+T100636,2025-10-07,15:23,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-191.92,Before audit
+T100637,2025-10-07,18:57,Tesco Express,Groceries,Top-up,-13.26,Card (contactless),-205.18,Before audit
+T100638,2025-10-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),-234.18,Before audit
+T100639,2025-10-08,09:25,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-237.93,Before audit
+T100640,2025-10-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),-246.92,Before audit
+T100641,2025-10-09,08:22,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-256.72,Before audit
+T100642,2025-10-09,08:34,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),-260.92,Before audit
+T100643,2025-10-09,14:41,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-264.67,Before audit
+T100644,2025-10-09,20:53,Tesco Express,Groceries,Top-up,-21.37,Card (contactless),-286.04,Before audit
+T100645,2025-10-09,21:51,Just Eat,Eating out,Takeaway,-18.51,Card (app),-304.55,Before audit
+T100646,2025-10-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-310.54,Before audit
+T100647,2025-10-10,08:47,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-315.09,Before audit
+T100648,2025-10-10,20:17,The Briton's Protection,Drinks out,Bar,-15.45,Card (contactless),-330.54,Before audit
+T100649,2025-10-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-339.53,Before audit
+T100650,2025-10-11,11:00,Tesco Extra,Groceries,Big shop,-40.01,Card,-379.54,Before audit
+T100651,2025-10-11,11:31,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-383.29,Before audit
+T100652,2025-10-11,19:09,Uber Eats,Eating out,Takeaway,-17.8,Card (app),-401.09,Before audit
+T100653,2025-10-11,20:12,Port Street Beer House,Drinks out,Bar,-102.97,Card (contactless),-504.06,Before audit
+T100654,2025-10-12,01:41,Uber,Transport,Taxi home,-22.02,Card (app),-526.08,Before audit
+T100655,2025-10-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-529.57,Before audit
+T100656,2025-10-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-554.57,Before audit
+T100657,2025-10-12,16:18,Esso,Transport,Fuel,-60.83,Card,-615.4,Before audit
+T100658,2025-10-12,20:07,Uber Eats,Eating out,Takeaway,-27.14,Card (app),-642.54,Before audit
+T100659,2025-10-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),-652.53,Before audit
+T100660,2025-10-13,08:31,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-656.93,Before audit
+T100661,2025-10-13,08:53,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-666.73,Before audit
+T100662,2025-10-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),-676.72,Before audit
+T100663,2025-10-14,08:48,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-686.52,Before audit
+T100664,2025-10-14,08:58,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-690.92,Before audit
+T100665,2025-10-14,12:42,Greggs,Eating out,Lunch,-5.11,Card (contactless),-696.03,Before audit
+T100666,2025-10-14,16:55,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-699.98,Before audit
+T100667,2025-10-14,21:03,Just Eat,Eating out,Takeaway,-27.74,Card (app),-727.72,Before audit
+T100668,2025-10-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-759.72,Before audit
+T100669,2025-10-15,08:19,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-764.27,Before audit
+T100670,2025-10-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),-778.26,Before audit
+T100671,2025-10-16,08:41,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-782.66,Before audit
+T100672,2025-10-16,08:51,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-792.46,Before audit
+T100673,2025-10-16,12:29,Leon,Eating out,Lunch,-10.83,Card (contactless),-803.29,Before audit
+T100674,2025-10-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),-812.28,Before audit
+T100675,2025-10-17,08:01,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),-816.48,Before audit
+T100676,2025-10-17,14:16,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-820.23,Before audit
+T100677,2025-10-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),-830.22,Before audit
+T100678,2025-10-18,12:15,Kwik Fit,Transport,MOT & service,-214.5,Card,-1044.72,Before audit
+T100679,2025-10-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),-1059.71,Before audit
+T100680,2025-10-19,12:08,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1063.66,Before audit
+T100681,2025-10-19,18:13,Uber Eats,Eating out,Takeaway,-30.87,Card (app),-1094.53,Before audit
+T100682,2025-10-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-1132.93,Before audit
+T100683,2025-10-20,08:55,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1142.73,Before audit
+T100684,2025-10-20,09:57,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1146.33,Before audit
+T100685,2025-10-20,15:57,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1149.93,Before audit
+T100686,2025-10-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-1160.91,Before audit
+T100687,2025-10-21,08:51,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1170.71,Before audit
+T100688,2025-10-21,08:57,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1174.31,Before audit
+T100689,2025-10-21,12:52,Leon,Eating out,Lunch,-12.25,Card (contactless),-1186.56,Before audit
+T100690,2025-10-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-1199.55,Before audit
+T100691,2025-10-22,08:50,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1203.5,Before audit
+T100692,2025-10-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-1210.49,Before audit
+T100693,2025-10-23,07:26,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-1214.19,Before audit
+T100694,2025-10-23,08:21,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1223.99,Before audit
+T100695,2025-10-23,21:02,Uniqlo,Shopping,General,-11.84,Card,-1235.83,Before audit
+T100696,2025-10-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-1246.82,Before audit
+T100697,2025-10-24,08:00,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-1251.37,Before audit
+T100698,2025-10-24,20:17,Sainsbury's Local,Groceries,Top-up,-14.99,Card (contactless),-1266.36,Before audit
+T100699,2025-10-24,21:53,The Briton's Protection,Drinks out,Bar,-28.77,Card (contactless),-1295.13,Before audit
+T100700,2025-10-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-1306.12,Before audit
+T100701,2025-10-25,11:40,Sainsbury's,Groceries,Big shop,-49.09,Card,-1355.21,Before audit
+T100702,2025-10-25,19:05,Boots,Shopping,General,-32.55,Card,-1387.76,Before audit
+T100703,2025-10-25,21:52,The Lass O'Gowrie,Drinks out,Bar,-26.98,Card (contactless),-1414.74,Before audit
+T100704,2025-10-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1420.73,Before audit
+T100705,2025-10-26,11:38,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-1425.28,Before audit
+T100706,2025-10-26,13:50,ASOS,Shopping,General,-30.25,Card,-1455.53,Before audit
+T100707,2025-10-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-1462.52,Before audit
+T100708,2025-10-27,07:52,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1466.27,Before audit
+T100709,2025-10-27,08:23,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1476.07,Before audit
+T100710,2025-10-27,14:27,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1479.82,Before audit
+T100711,2025-10-27,19:43,Co-op Food,Groceries,Top-up,-7.6,Card (contactless),-1487.42,Before audit
+T100712,2025-10-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,1444.22,Before audit
+T100713,2025-10-28,08:24,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),1439.72,Before audit
+T100714,2025-10-28,08:45,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1429.92,Before audit
+T100715,2025-10-28,09:08,BP,Transport,Fuel,-46.42,Card,1383.5,Before audit
+T100716,2025-10-29,08:05,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),1379.9,Before audit
+T100717,2025-10-30,08:41,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),1370.1,Before audit
+T100718,2025-10-30,08:55,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),1365.35,Before audit
+T100719,2025-10-30,12:22,Pret A Manger,Eating out,Lunch,-7.65,Card (contactless),1357.7,Before audit
+T100720,2025-10-30,21:37,Northern Monk Refectory,Drinks out,Bar,-38.86,Card (contactless),1318.84,Before audit
+T100721,2025-10-31,08:42,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),1314.44,Before audit
+T100722,2025-10-31,20:43,Cask Ancoats,Drinks out,Bar,-38.69,Card (contactless),1275.75,Before audit
+T100723,2025-11-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1250.76,Before audit
+T100724,2025-11-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,275.76,Before audit
+T100725,2025-11-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,133.76,Before audit
+T100726,2025-11-01,11:54,Tesco Extra,Groceries,Big shop,-44.89,Card,88.87,Before audit
+T100727,2025-11-01,21:24,Uber Eats,Eating out,Takeaway,-18.8,Card (app),70.07,Before audit
+T100728,2025-11-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),61.08,Before audit
+T100729,2025-11-02,16:34,BP,Transport,Fuel,-53.67,Card,7.41,Before audit
+T100730,2025-11-02,19:29,Uber Eats,Eating out,Takeaway,-26.89,Card (app),-19.48,Before audit
+T100731,2025-11-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-23.48,Before audit
+T100732,2025-11-03,07:10,Octopus Energy,Bills,Electricity,-85.4,Direct debit,-108.88,Before audit
+T100733,2025-11-03,08:42,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-118.68,Before audit
+T100734,2025-11-03,08:48,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-123.08,Before audit
+T100735,2025-11-03,12:41,Tesco Express,Eating out,Lunch,-4.54,Card (contactless),-127.62,Before audit
+T100736,2025-11-03,16:05,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-131.57,Before audit
+T100737,2025-11-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-144.56,Before audit
+T100738,2025-11-04,08:26,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-154.36,Before audit
+T100739,2025-11-04,08:52,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-158.06,Before audit
+T100740,2025-11-04,12:24,Itsu,Eating out,Lunch,-11.38,Card (contactless),-169.44,Before audit
+T100741,2025-11-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-185.44,Before audit
+T100742,2025-11-05,08:13,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-189.14,Before audit
+T100743,2025-11-05,18:01,Co-op Food,Groceries,Top-up,-10.08,Card (contactless),-199.22,Before audit
+T100744,2025-11-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-211.21,Before audit
+T100745,2025-11-06,08:35,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-221.01,Before audit
+T100746,2025-11-06,12:30,Greggs,Eating out,Lunch,-6.99,Card (contactless),-228.0,Before audit
+T100747,2025-11-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-257.99,Before audit
+T100748,2025-11-07,08:31,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-262.54,Before audit
+T100749,2025-11-07,16:17,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-266.29,Before audit
+T100750,2025-11-07,19:18,Co-op Food,Groceries,Top-up,-9.15,Card (contactless),-275.44,Before audit
+T100751,2025-11-07,22:10,The Lass O'Gowrie,Drinks out,Bar,-26.88,Card (contactless),-302.32,Before audit
+T100752,2025-11-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),-331.32,Before audit
+T100753,2025-11-08,10:12,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-335.72,Before audit
+T100754,2025-11-08,12:56,RingGo - City Centre,Transport,Parking,-6.76,Card (app),-342.48,Before audit
+T100755,2025-11-08,19:54,Cask Ancoats,Drinks out,Bar,-36.33,Card (contactless),-378.81,Before audit
+T100756,2025-11-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),-387.8,Before audit
+T100757,2025-11-09,10:04,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-392.2,Before audit
+T100758,2025-11-09,18:45,Wagamama,Eating out,Restaurant,-56.54,Card,-448.74,Before audit
+T100759,2025-11-09,21:17,Just Eat,Eating out,Takeaway,-32.09,Card (app),-480.83,Before audit
+T100760,2025-11-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-486.82,Before audit
+T100761,2025-11-10,08:28,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-496.62,Before audit
+T100762,2025-11-10,08:47,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-500.57,Before audit
+T100763,2025-11-10,12:43,Pret A Manger,Eating out,Lunch,-9.25,Card (contactless),-509.82,Before audit
+T100764,2025-11-10,18:27,Argos,Shopping,General,-9.2,Card,-519.02,Before audit
+T100765,2025-11-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-528.01,Before audit
+T100766,2025-11-11,08:33,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-537.81,Before audit
+T100767,2025-11-11,08:37,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-542.36,Before audit
+T100768,2025-11-11,18:34,Co-op Food,Groceries,Top-up,-9.31,Card (contactless),-551.67,Before audit
+T100769,2025-11-11,19:35,Uber Eats,Eating out,Takeaway,-21.16,Card (app),-572.83,Before audit
+T100770,2025-11-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-576.32,Before audit
+T100771,2025-11-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-601.32,Before audit
+T100772,2025-11-12,08:41,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-605.02,Before audit
+T100773,2025-11-12,14:28,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-608.72,Before audit
+T100774,2025-11-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),-618.71,Before audit
+T100775,2025-11-13,08:52,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-623.46,Before audit
+T100776,2025-11-13,08:55,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-633.26,Before audit
+T100777,2025-11-13,12:17,Tesco Express,Eating out,Lunch,-6.32,Card (contactless),-639.58,Before audit
+T100778,2025-11-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),-649.57,Before audit
+T100779,2025-11-14,08:57,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-653.62,Before audit
+T100780,2025-11-14,18:22,Uber Eats,Eating out,Takeaway,-20.95,Card (app),-674.57,Before audit
+T100781,2025-11-14,18:46,Hawksmoor,Eating out,Restaurant,-44.73,Card,-719.3,Before audit
+T100782,2025-11-14,21:26,Northern Monk Refectory,Drinks out,Bar,-26.12,Card (contactless),-745.42,Before audit
+T100783,2025-11-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-777.42,Before audit
+T100784,2025-11-15,11:16,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-781.82,Before audit
+T100785,2025-11-15,11:24,Sainsbury's,Groceries,Big shop,-64.06,Card,-845.88,Before audit
+T100786,2025-11-15,16:45,Primark,Shopping,General,-6.36,Card,-852.24,Before audit
+T100787,2025-11-15,19:06,Sainsbury's Local,Groceries,Top-up,-8.23,Card (contactless),-860.47,Before audit
+T100788,2025-11-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),-874.46,Before audit
+T100789,2025-11-16,12:07,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-879.21,Before audit
+T100790,2025-11-16,19:01,Sainsbury's Local,Groceries,Top-up,-7.95,Card (contactless),-887.16,Before audit
+T100791,2025-11-16,19:18,Port Street Beer House,Drinks out,Bar,-16.62,Card (contactless),-903.78,Before audit
+T100792,2025-11-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),-912.77,Before audit
+T100793,2025-11-17,08:40,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-922.57,Before audit
+T100794,2025-11-17,09:34,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),-926.72,Before audit
+T100795,2025-11-17,12:24,Itsu,Eating out,Lunch,-8.72,Card (contactless),-935.44,Before audit
+T100796,2025-11-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),-945.43,Before audit
+T100797,2025-11-18,08:57,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-955.23,Before audit
+T100798,2025-11-18,12:37,Tesco Express,Eating out,Lunch,-6.8,Card (contactless),-962.03,Before audit
+T100799,2025-11-18,12:55,BP,Transport,Fuel,-55.38,Card,-1017.41,Before audit
+T100800,2025-11-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),-1032.4,Before audit
+T100801,2025-11-19,08:15,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-1037.15,Before audit
+T100802,2025-11-19,14:42,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1041.1,Before audit
+T100803,2025-11-19,21:03,Albert's Schloss,Drinks out,Bar,-32.88,Card (contactless),-1073.98,Before audit
+T100804,2025-11-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-1112.38,Before audit
+T100805,2025-11-20,08:34,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1116.13,Before audit
+T100806,2025-11-20,08:47,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1125.93,Before audit
+T100807,2025-11-20,12:44,Itsu,Eating out,Lunch,-9.19,Card (contactless),-1135.12,Before audit
+T100808,2025-11-20,19:09,Just Eat,Eating out,Takeaway,-20.78,Card (app),-1155.9,Before audit
+T100809,2025-11-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-1166.88,Before audit
+T100810,2025-11-21,07:19,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),-1171.08,Before audit
+T100811,2025-11-21,19:00,Tesco Express,Groceries,Top-up,-22.45,Card (contactless),-1193.53,Before audit
+T100812,2025-11-21,22:28,Cask Ancoats,Drinks out,Bar,-18.14,Card (contactless),-1211.67,Before audit
+T100813,2025-11-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-1224.66,Before audit
+T100814,2025-11-22,19:50,Albert's Schloss,Drinks out,Bar,-22.97,Card (contactless),-1247.63,Before audit
+T100815,2025-11-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-1254.62,Before audit
+T100816,2025-11-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-1265.61,Before audit
+T100817,2025-11-24,08:22,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1275.41,Before audit
+T100818,2025-11-24,08:36,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1279.36,Before audit
+T100819,2025-11-24,12:32,Itsu,Eating out,Lunch,-8.54,Card (contactless),-1287.9,Before audit
+T100820,2025-11-24,20:32,Co-op Food,Groceries,Top-up,-14.51,Card (contactless),-1302.41,Before audit
+T100821,2025-11-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-1313.4,Before audit
+T100822,2025-11-25,08:44,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1323.2,Before audit
+T100823,2025-11-25,08:45,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-1326.9,Before audit
+T100824,2025-11-25,12:19,Leon,Eating out,Lunch,-8.84,Card (contactless),-1335.74,Before audit
+T100825,2025-11-25,20:45,Co-op Food,Groceries,Top-up,-11.27,Card (contactless),-1347.01,Before audit
+T100826,2025-11-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1353.0,Before audit
+T100827,2025-11-26,08:16,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-1357.4,Before audit
+T100828,2025-11-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-1364.39,Before audit
+T100829,2025-11-27,08:10,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1368.14,Before audit
+T100830,2025-11-27,08:52,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1377.94,Before audit
+T100831,2025-11-27,12:22,BP,Transport,Fuel,-46.37,Card,-1424.31,Before audit
+T100832,2025-11-27,12:37,Itsu,Eating out,Lunch,-11.06,Card (contactless),-1435.37,Before audit
+T100833,2025-11-27,13:11,Primark,Shopping,General,-19.72,Card,-1455.09,Before audit
+T100834,2025-11-27,15:16,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1458.84,Before audit
+T100835,2025-11-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,1472.8,Before audit
+T100836,2025-11-28,08:26,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),1469.2,Before audit
+T100837,2025-11-28,17:59,Amazon.co.uk,Shopping,Black Friday,-264.97,Card,1204.23,Before audit
+T100838,2025-11-28,21:49,Uber Eats,Eating out,Takeaway,-30.31,Card (app),1173.92,Before audit
+T100839,2025-11-28,22:14,Albert's Schloss,Drinks out,Bar,-39.72,Card (contactless),1134.2,Before audit
+T100840,2025-11-29,11:16,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1130.25,Before audit
+T100841,2025-11-29,19:57,Tesco Express,Groceries,Top-up,-19.02,Card (contactless),1111.23,Before audit
+T100842,2025-11-29,21:39,Albert's Schloss,Drinks out,Bar,-25.47,Card (contactless),1085.76,Before audit
+T100843,2025-11-30,12:05,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),1081.71,Before audit
+T100844,2025-11-30,20:12,Sainsbury's Local,Groceries,Top-up,-15.84,Card (contactless),1065.87,Before audit
+T100845,2025-11-30,20:14,Transfer to Easy Saver,Savings,Manual save,-100.0,Bank transfer,965.87,Before audit
+T100846,2025-12-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),940.88,Before audit
+T100847,2025-12-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,-34.12,Before audit
+T100848,2025-12-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,-176.12,Before audit
+T100849,2025-12-01,08:10,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-180.62,Before audit
+T100850,2025-12-01,08:24,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-190.42,Before audit
+T100851,2025-12-01,12:18,Leon,Eating out,Lunch,-10.06,Card (contactless),-200.48,Before audit
+T100852,2025-12-01,18:03,Co-op Food,Groceries,Top-up,-19.7,Card (contactless),-220.18,Before audit
+T100853,2025-12-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),-229.17,Before audit
+T100854,2025-12-02,08:27,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-238.97,Before audit
+T100855,2025-12-02,08:38,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-242.92,Before audit
+T100856,2025-12-02,12:17,Tesco Express,Eating out,Lunch,-6.0,Card (contactless),-248.92,Before audit
+T100857,2025-12-02,20:40,Co-op Food,Groceries,Top-up,-10.91,Card (contactless),-259.83,Before audit
+T100858,2025-12-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-263.83,Before audit
+T100859,2025-12-03,07:10,Octopus Energy,Bills,Electricity,-95.11,Direct debit,-358.94,Before audit
+T100860,2025-12-03,08:47,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-362.89,Before audit
+T100861,2025-12-03,20:41,Just Eat,Eating out,Takeaway,-24.26,Card (app),-387.15,Before audit
+T100862,2025-12-03,22:41,Amazon.co.uk,Shopping,General,-40.73,Card,-427.88,Before audit
+T100863,2025-12-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-440.87,Before audit
+T100864,2025-12-04,08:03,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-444.47,Before audit
+T100865,2025-12-04,08:49,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-454.27,Before audit
+T100866,2025-12-04,11:49,BP,Transport,Fuel,-55.97,Card,-510.24,Before audit
+T100867,2025-12-04,12:13,Leon,Eating out,Lunch,-12.48,Card (contactless),-522.72,Before audit
+T100868,2025-12-04,19:20,Tesco Express,Groceries,Top-up,-16.77,Card (contactless),-539.49,Before audit
+T100869,2025-12-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-555.49,Before audit
+T100870,2025-12-05,08:19,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-559.44,Before audit
+T100871,2025-12-05,14:46,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-563.39,Before audit
+T100872,2025-12-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-575.38,Before audit
+T100873,2025-12-06,11:07,Uniqlo,Shopping,General,-37.77,Card,-613.15,Before audit
+T100874,2025-12-06,16:03,RingGo - City Centre,Transport,Parking,-3.84,Card (app),-616.99,Before audit
+T100875,2025-12-06,17:44,John Lewis,Shopping,Christmas gifts,-318.4,Card,-935.39,Before audit
+T100876,2025-12-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-965.38,Before audit
+T100877,2025-12-07,11:56,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-969.93,Before audit
+T100878,2025-12-07,11:59,Shell,Transport,Fuel,-55.81,Card,-1025.74,Before audit
+T100879,2025-12-07,20:17,Deliveroo,Eating out,Takeaway,-17.46,Card (app),-1043.2,Before audit
+T100880,2025-12-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),-1072.2,Before audit
+T100881,2025-12-08,07:34,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1075.95,Before audit
+T100882,2025-12-08,08:40,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1085.75,Before audit
+T100883,2025-12-08,15:55,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1089.5,Before audit
+T100884,2025-12-08,19:14,Amazon.co.uk,Shopping,General,-14.64,Card,-1104.14,Before audit
+T100885,2025-12-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),-1113.13,Before audit
+T100886,2025-12-09,07:42,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-1117.68,Before audit
+T100887,2025-12-09,08:50,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1127.48,Before audit
+T100888,2025-12-09,12:42,Itsu,Eating out,Lunch,-9.32,Card (contactless),-1136.8,Before audit
+T100889,2025-12-09,17:16,Shell,Transport,Fuel,-47.21,Card,-1184.01,Before audit
+T100890,2025-12-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-1190.0,Before audit
+T100891,2025-12-10,08:27,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1193.6,Before audit
+T100892,2025-12-10,18:26,Co-op Food,Groceries,Top-up,-11.13,Card (contactless),-1204.73,Before audit
+T100893,2025-12-10,18:31,Uber Eats,Eating out,Takeaway,-19.79,Card (app),-1224.52,Before audit
+T100894,2025-12-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-1233.51,Before audit
+T100895,2025-12-11,08:54,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1243.31,Before audit
+T100896,2025-12-11,09:33,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),-1247.46,Before audit
+T100897,2025-12-11,12:32,Itsu,Eating out,Lunch,-9.28,Card (contactless),-1256.74,Before audit
+T100898,2025-12-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-1260.23,Before audit
+T100899,2025-12-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-1285.23,Before audit
+T100900,2025-12-12,08:02,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1288.98,Before audit
+T100901,2025-12-12,16:48,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1292.73,Before audit
+T100902,2025-12-12,20:17,The Lass O'Gowrie,Drinks out,Bar,-93.29,Card (contactless),-1386.02,Before audit
+T100903,2025-12-12,21:45,Uber Eats,Eating out,Takeaway,-19.38,Card (app),-1405.4,Before audit
+T100904,2025-12-13,02:20,Uber,Transport,Taxi home,-13.97,Card (app),-1419.37,Before audit
+T100905,2025-12-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),-1429.36,Before audit
+T100906,2025-12-13,11:06,Tesco Extra,Groceries,Big shop,-43.34,Card,-1472.7,Before audit
+T100907,2025-12-13,14:05,Selfridges,Shopping,Christmas gifts,-176.0,Card,-1648.7,Before audit
+T100908,2025-12-13,20:38,Sainsbury's Local,Groceries,Top-up,-6.6,Card (contactless),-1655.3,Before audit
+T100909,2025-12-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),-1665.29,Before audit
+T100910,2025-12-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-1697.29,Before audit
+T100911,2025-12-15,08:38,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1707.09,Before audit
+T100912,2025-12-15,08:45,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-1711.59,Before audit
+T100913,2025-12-15,09:06,Uniqlo,Shopping,General,-15.02,Card,-1726.61,Before audit
+T100914,2025-12-15,12:52,Greggs,Eating out,Lunch,-5.7,Card (contactless),-1732.31,Before audit
+T100915,2025-12-15,20:03,Tesco Express,Groceries,Top-up,-16.79,Card (contactless),-1749.1,Before audit
+T100916,2025-12-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),-1763.09,Before audit
+T100917,2025-12-16,08:17,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1766.69,Before audit
+T100918,2025-12-16,08:22,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1776.49,Before audit
+T100919,2025-12-16,12:09,Greggs,Eating out,Lunch,-5.67,Card (contactless),-1782.16,Before audit
+T100920,2025-12-16,19:26,Tesco Petrol,Transport,Fuel,-57.23,Card,-1839.39,Before audit
+T100921,2025-12-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),-1848.38,Before audit
+T100922,2025-12-17,08:04,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-1853.13,Before audit
+T100923,2025-12-17,08:14,BP,Transport,Fuel,-48.68,Card,-1901.81,Before audit
+T100924,2025-12-17,19:54,Sainsbury's Local,Groceries,Top-up,-12.12,Card (contactless),-1913.93,Before audit
+T100925,2025-12-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),-1923.92,Before audit
+T100926,2025-12-18,08:30,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1927.87,Before audit
+T100927,2025-12-18,08:45,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1937.67,Before audit
+T100928,2025-12-18,12:43,Itsu,Eating out,Lunch,-9.47,Card (contactless),-1947.14,Before audit
+T100929,2025-12-18,14:06,Tesco Petrol,Transport,Fuel,-48.25,Card,-1995.39,Before audit
+T100930,2025-12-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),-2010.38,Before audit
+T100931,2025-12-19,07:51,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-2013.98,Before audit
+T100932,2025-12-19,17:48,Albert's Schloss,Drinks out,Work Christmas do,-96.4,Card,-2110.38,Before audit
+T100933,2025-12-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-2148.78,Before audit
+T100934,2025-12-20,10:53,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),-2152.98,Before audit
+T100935,2025-12-20,11:55,Sainsbury's,Groceries,Big shop,-53.37,Card,-2206.35,Before audit
+T100936,2025-12-20,18:39,Just Eat,Eating out,Takeaway,-24.73,Card (app),-2231.08,Before audit
+T100937,2025-12-20,18:51,Sainsbury's Local,Groceries,Top-up,-16.02,Card (contactless),-2247.1,Before audit
+T100938,2025-12-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-2258.08,Before audit
+T100939,2025-12-21,10:44,Tesco Petrol,Transport,Fuel,-43.42,Card,-2301.5,Before audit
+T100940,2025-12-21,12:52,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-2305.45,Before audit
+T100941,2025-12-21,20:31,Co-op Food,Groceries,Top-up,-15.42,Card (contactless),-2320.87,Before audit
+T100942,2025-12-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-2333.86,Before audit
+T100943,2025-12-22,10:28,ASOS,Shopping,General,-10.51,Card,-2344.37,Before audit
+T100944,2025-12-22,20:39,Co-op Food,Groceries,Top-up,-15.2,Card (contactless),-2359.57,Before audit
+T100945,2025-12-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-2366.56,Before audit
+T100946,2025-12-23,08:51,BP,Transport,Fuel,-48.5,Card,-2415.06,Before audit
+T100947,2025-12-23,20:21,Sainsbury's Local,Groceries,Top-up,-7.55,Card (contactless),-2422.61,Before audit
+T100948,2025-12-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-2433.6,Before audit
+T100949,2025-12-24,20:04,Tesco Express,Groceries,Top-up,-11.92,Card (contactless),-2445.52,Before audit
+T100950,2025-12-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-2456.51,Before audit
+T100951,2025-12-25,11:18,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-2460.26,Before audit
+T100952,2025-12-25,16:21,RingGo - City Centre,Transport,Parking,-7.46,Card (app),-2467.72,Before audit
+T100953,2025-12-25,18:01,Amazon.co.uk,Shopping,General,-29.23,Card,-2496.95,Before audit
+T100954,2025-12-25,20:49,Tesco Express,Groceries,Top-up,-16.07,Card (contactless),-2513.02,Before audit
+T100955,2025-12-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-2519.01,Before audit
+T100956,2025-12-26,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,412.63,Before audit
+T100957,2025-12-26,18:43,Just Eat,Eating out,Takeaway,-30.48,Card (app),382.15,Before audit
+T100958,2025-12-26,19:18,Co-op Food,Groceries,Top-up,-13.91,Card (contactless),368.24,Before audit
+T100959,2025-12-26,20:47,The Briton's Protection,Drinks out,Bar,-26.63,Card (contactless),341.61,Before audit
+T100960,2025-12-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),334.62,Before audit
+T100961,2025-12-27,22:10,Cask Ancoats,Drinks out,Bar,-39.45,Card (contactless),295.17,Before audit
+T100962,2025-12-28,17:34,Argos,Shopping,General,-10.34,Card,284.83,Before audit
+T100963,2025-12-28,20:14,Transfer to Easy Saver,Savings,Manual save,-150.0,Bank transfer,134.83,Before audit
+T100964,2025-12-28,20:29,Deliveroo,Eating out,Takeaway,-17.04,Card (app),117.79,Before audit
+T100965,2025-12-29,19:38,Co-op Food,Groceries,Top-up,-16.21,Card (contactless),101.58,Before audit
+T100966,2025-12-31,16:55,Amazon.co.uk,Shopping,General,-15.6,Card,85.98,Before audit
+T100967,2025-12-31,19:22,Co-op Food,Groceries,Top-up,-13.78,Card (contactless),72.2,Before audit
+T100968,2025-12-31,21:31,Port Street Beer House,Drinks out,Bar,-35.43,Card (contactless),36.77,Before audit
+T100969,2026-01-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),11.78,Before audit
+T100970,2026-01-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,-963.22,Before audit
+T100971,2026-01-01,07:05,Manchester City Council,Housing,Council tax,-142.0,Direct debit,-1105.22,Before audit
+T100972,2026-01-01,12:00,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1109.17,Before audit
+T100973,2026-01-01,15:37,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1113.12,Before audit
+T100974,2026-01-01,20:13,Deliveroo,Eating out,Takeaway,-32.11,Card (app),-1145.23,Before audit
+T100975,2026-01-02,03:00,AUDIBLE,Subscriptions,Audible,-8.99,Card (recurring),-1154.22,Before audit
+T100976,2026-01-02,11:28,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1158.17,Before audit
+T100977,2026-01-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-1162.17,Before audit
+T100978,2026-01-03,07:10,Octopus Energy,Bills,Electricity,-95.85,Direct debit,-1258.02,Before audit
+T100979,2026-01-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-1271.01,Before audit
+T100980,2026-01-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-1287.01,Before audit
+T100981,2026-01-05,08:16,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1290.76,Before audit
+T100982,2026-01-05,08:25,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1300.56,Before audit
+T100983,2026-01-05,12:41,Itsu,Eating out,Lunch,-8.19,Card (contactless),-1308.75,Before audit
+T100984,2026-01-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-1320.74,Before audit
+T100985,2026-01-06,08:06,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1324.49,Before audit
+T100986,2026-01-06,08:34,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1334.29,Before audit
+T100987,2026-01-06,19:15,Deliveroo,Eating out,Takeaway,-33.96,Card (app),-1368.25,Before audit
+T100988,2026-01-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-1398.24,Before audit
+T100989,2026-01-07,08:17,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1401.99,Before audit
+T100990,2026-01-07,18:13,Sainsbury's Local,Groceries,Top-up,-11.9,Card (contactless),-1413.89,Before audit
+T100991,2026-01-07,18:30,Deliveroo,Eating out,Takeaway,-21.19,Card (app),-1435.08,Before audit
+T100992,2026-01-08,03:00,CLASSPASS,Subscriptions,ClassPass,-29.0,Card (recurring),-1464.08,Before audit
+T100993,2026-01-08,08:33,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1473.88,Before audit
+T100994,2026-01-08,08:34,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-1477.93,Before audit
+T100995,2026-01-08,12:19,Greggs,Eating out,Lunch,-6.5,Card (contactless),-1484.43,Before audit
+T100996,2026-01-09,03:00,DISNEY+,Subscriptions,Disney+,-8.99,Card (recurring),-1493.42,Before audit
+T100997,2026-01-09,09:54,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-1497.47,Before audit
+T100998,2026-01-09,15:05,Klarna,Shopping,Buy now pay later,-88.32,Card,-1585.79,Before audit
+T100999,2026-01-09,16:49,Amazon.co.uk,Shopping,General,-35.03,Card,-1620.82,Before audit
+T101000,2026-01-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-1626.81,Before audit
+T101001,2026-01-10,10:42,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1630.76,Before audit
+T101002,2026-01-10,11:13,Amazon.co.uk,Shopping,General,-24.63,Card,-1655.39,Before audit
+T101003,2026-01-10,16:45,BP,Transport,Fuel,-49.4,Card,-1704.79,Before audit
+T101004,2026-01-10,20:04,Sainsbury's Local,Groceries,Top-up,-13.51,Card (contactless),-1718.3,Before audit
+T101005,2026-01-10,20:56,Albert's Schloss,Drinks out,Bar,-22.33,Card (contactless),-1740.63,Before audit
+T101006,2026-01-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-1749.62,Before audit
+T101007,2026-01-11,19:07,Just Eat,Eating out,Takeaway,-26.79,Card (app),-1776.41,Before audit
+T101008,2026-01-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-1779.9,Before audit
+T101009,2026-01-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-1804.9,Before audit
+T101010,2026-01-12,08:47,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-1809.3,Before audit
+T101011,2026-01-12,08:55,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1819.1,Before audit
+T101012,2026-01-12,12:48,Leon,Eating out,Lunch,-11.45,Card (contactless),-1830.55,Before audit
+T101013,2026-01-12,18:45,Tesco Express,Groceries,Top-up,-12.26,Card (contactless),-1842.81,Before audit
+T101014,2026-01-13,03:00,HEADSPACE,Subscriptions,Headspace,-9.99,Card (recurring),-1852.8,Before audit
+T101015,2026-01-13,08:02,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1856.55,Before audit
+T101016,2026-01-13,08:40,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-1866.35,Before audit
+T101017,2026-01-13,10:09,Primark,Shopping,General,-24.46,Card,-1890.81,Before audit
+T101018,2026-01-13,15:47,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1894.56,Before audit
+T101019,2026-01-13,19:01,Deliveroo,Eating out,Takeaway,-32.02,Card (app),-1926.58,Before audit
+T101020,2026-01-13,19:25,Sainsbury's Local,Groceries,Top-up,-18.32,Card (contactless),-1944.9,Before audit
+T101021,2026-01-14,03:00,NOW ENTERTAINMENT,Subscriptions,NOW Entertainment,-9.99,Card (recurring),-1954.89,Before audit
+T101022,2026-01-14,08:42,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-1959.29,Before audit
+T101023,2026-01-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-1991.29,Before audit
+T101024,2026-01-15,08:28,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-1994.99,Before audit
+T101025,2026-01-15,08:44,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2004.79,Before audit
+T101026,2026-01-16,03:00,DUOLINGO MAX,Subscriptions,Duolingo Max,-13.99,Card (recurring),-2018.78,Before audit
+T101027,2026-01-16,08:56,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-2022.38,Before audit
+T101028,2026-01-16,19:11,Tesco Express,Groceries,Top-up,-15.19,Card (contactless),-2037.57,Before audit
+T101029,2026-01-16,22:28,Northern Monk Refectory,Drinks out,Bar,-21.14,Card (contactless),-2058.71,Before audit
+T101030,2026-01-17,03:00,APPLE ICLOUD+ 2TB,Subscriptions,Apple iCloud+ 2TB,-8.99,Card (recurring),-2067.7,Before audit
+T101031,2026-01-17,11:51,Tesco Extra,Groceries,Big shop,-51.01,Card,-2118.71,Before audit
+T101032,2026-01-18,03:00,DROPBOX PLUS,Subscriptions,Dropbox Plus,-9.99,Card (recurring),-2128.7,Before audit
+T101033,2026-01-18,12:00,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-2133.45,Before audit
+T101034,2026-01-18,14:59,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-2137.4,Before audit
+T101035,2026-01-18,19:47,Just Eat,Eating out,Takeaway,-22.73,Card (app),-2160.13,Before audit
+T101036,2026-01-19,03:00,XBOX GAME PASS ULTIMATE,Subscriptions,Xbox Game Pass Ultimate,-14.99,Card (recurring),-2175.12,Before audit
+T101037,2026-01-19,08:33,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2184.92,Before audit
+T101038,2026-01-19,08:39,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-2189.32,Before audit
+T101039,2026-01-19,12:35,Leon,Eating out,Lunch,-11.53,Card (contactless),-2200.85,Before audit
+T101040,2026-01-20,07:11,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-2205.35,Before audit
+T101041,2026-01-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-2243.75,Before audit
+T101042,2026-01-20,08:43,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2253.55,Before audit
+T101043,2026-01-20,12:39,Tesco Express,Eating out,Lunch,-3.87,Card (contactless),-2257.42,Before audit
+T101044,2026-01-20,16:20,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-2261.12,Before audit
+T101045,2026-01-21,03:00,ADOBE PHOTOSHOP,Subscriptions,Adobe Photoshop,-10.98,Card (recurring),-2272.1,Before audit
+T101046,2026-01-21,08:07,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-2276.05,Before audit
+T101047,2026-01-21,18:09,Uber Eats,Eating out,Takeaway,-27.7,Card (app),-2303.75,Before audit
+T101048,2026-01-22,03:00,YOUTUBE PREMIUM,Subscriptions,YouTube Premium,-12.99,Card (recurring),-2316.74,Before audit
+T101049,2026-01-22,08:31,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2326.54,Before audit
+T101050,2026-01-22,08:52,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-2330.94,Before audit
+T101051,2026-01-22,12:08,Pret A Manger,Eating out,Lunch,-9.24,Card (contactless),-2340.18,Before audit
+T101052,2026-01-22,12:32,Argos,Shopping,General,-13.41,Card,-2353.59,Before audit
+T101053,2026-01-22,16:25,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-2357.54,Before audit
+T101054,2026-01-23,03:00,PARAMOUNT+,Subscriptions,Paramount+,-6.99,Card (recurring),-2364.53,Before audit
+T101055,2026-01-23,09:56,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-2368.93,Before audit
+T101056,2026-01-24,03:00,CANVA PRO,Subscriptions,Canva Pro,-10.99,Card (recurring),-2379.92,Before audit
+T101057,2026-01-24,11:26,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-2383.52,Before audit
+T101058,2026-01-24,17:55,Klarna,Shopping,Buy now pay later,-88.32,Card,-2471.84,Before audit
+T101059,2026-01-25,03:00,PLAYSTATION PLUS,Subscriptions,PlayStation Plus,-10.99,Card (recurring),-2482.83,Before audit
+T101060,2026-01-25,11:16,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-2487.38,Before audit
+T101061,2026-01-25,19:00,Sainsbury's Local,Groceries,Top-up,-6.51,Card (contactless),-2493.89,Before audit
+T101062,2026-01-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-2499.88,Before audit
+T101063,2026-01-26,08:19,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-2503.58,Before audit
+T101064,2026-01-26,08:41,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2513.38,Before audit
+T101065,2026-01-26,12:28,Tesco Express,Eating out,Lunch,-4.95,Card (contactless),-2518.33,Before audit
+T101066,2026-01-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-2525.32,Before audit
+T101067,2026-01-27,07:01,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-2529.82,Before audit
+T101068,2026-01-27,08:35,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),-2539.62,Before audit
+T101069,2026-01-27,19:59,Tesco Express,Groceries,Top-up,-22.72,Card (contactless),-2562.34,Before audit
+T101070,2026-01-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,369.3,Before audit
+T101071,2026-01-28,09:28,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),365.25,Before audit
+T101072,2026-01-28,16:11,Boots,Shopping,General,-16.73,Card,348.52,Before audit
+T101073,2026-01-29,07:06,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),344.77,Before audit
+T101074,2026-01-29,08:23,RingGo - NCP Piccadilly,Transport,Parking,-9.8,Card (app),334.97,Before audit
+T101075,2026-01-30,09:10,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),331.22,Before audit
+T101076,2026-01-30,22:52,Albert's Schloss,Drinks out,Bar,-20.1,Card (contactless),311.12,Before audit
+T101077,2026-01-31,11:29,Sainsbury's,Groceries,Big shop,-43.34,Card,267.78,Before audit
+T101078,2026-01-31,18:38,Sainsbury's Local,Groceries,Top-up,-7.68,Card (contactless),260.1,Before audit
+T101079,2026-01-31,20:42,The Lass O'Gowrie,Drinks out,Bar,-28.28,Card (contactless),231.82,Before audit
+T101080,2026-02-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),206.83,After audit
+T101081,2026-02-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,-768.17,After audit
+T101082,2026-02-01,10:11,Aldi,Groceries,Big shop,-61.36,Card,-829.53,After audit
+T101083,2026-02-02,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-835.73,After audit
+T101084,2026-02-02,12:07,Tesco Express,Eating out,Lunch,-6.87,Card (contactless),-842.6,After audit
+T101085,2026-02-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-846.6,After audit
+T101086,2026-02-03,07:10,Octopus Energy,Bills,Electricity,-89.96,Direct debit,-936.56,After audit
+T101087,2026-02-03,08:42,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-942.76,After audit
+T101088,2026-02-03,11:09,Amazon.co.uk,Shopping,Coffee machine,-149.0,Card,-1091.76,After audit
+T101089,2026-02-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-1104.75,After audit
+T101090,2026-02-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-1120.75,After audit
+T101091,2026-02-05,08:08,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-1125.15,After audit
+T101092,2026-02-05,08:38,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1131.35,After audit
+T101093,2026-02-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-1143.34,After audit
+T101094,2026-02-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-1173.33,After audit
+T101095,2026-02-07,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-1181.83,After audit
+T101096,2026-02-07,17:19,Amazon.co.uk,Shopping,Meal-prep containers,-21.99,Card,-1203.82,After audit
+T101097,2026-02-07,21:20,The Lass O'Gowrie,Drinks out,Bar,-26.69,Card (contactless),-1230.51,After audit
+T101098,2026-02-08,10:10,Aldi,Groceries,Big shop,-57.8,Card,-1288.31,After audit
+T101099,2026-02-09,08:40,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1294.51,After audit
+T101100,2026-02-09,17:42,Klarna,Shopping,Buy now pay later,-88.32,Card,-1382.83,After audit
+T101101,2026-02-09,18:02,Co-op Food,Groceries,Top-up,-6.22,Card (contactless),-1389.05,After audit
+T101102,2026-02-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-1395.04,After audit
+T101103,2026-02-10,08:47,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1401.24,After audit
+T101104,2026-02-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-1410.23,After audit
+T101105,2026-02-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-1413.72,After audit
+T101106,2026-02-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-1438.72,After audit
+T101107,2026-02-12,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1444.92,After audit
+T101108,2026-02-13,20:20,The Briton's Protection,Drinks out,Bar,-21.42,Card (contactless),-1466.34,After audit
+T101109,2026-02-15,07:14,EE Limited,Bills,Phone,-32.0,Direct debit,-1498.34,After audit
+T101110,2026-02-15,10:44,Aldi,Groceries,Big shop,-72.02,Card,-1570.36,After audit
+T101111,2026-02-16,08:46,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1576.56,After audit
+T101112,2026-02-16,21:24,Uber Eats,Eating out,Takeaway,-26.76,Card (app),-1603.32,After audit
+T101113,2026-02-17,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1609.52,After audit
+T101114,2026-02-19,08:19,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1613.47,After audit
+T101115,2026-02-19,08:42,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1619.67,After audit
+T101116,2026-02-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-1658.07,After audit
+T101117,2026-02-20,21:54,The Briton's Protection,Drinks out,Bar,-34.38,Card (contactless),-1692.45,After audit
+T101118,2026-02-21,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-1700.95,After audit
+T101119,2026-02-22,10:31,Aldi,Groceries,Big shop,-69.57,Card,-1770.52,After audit
+T101120,2026-02-23,08:49,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1776.72,After audit
+T101121,2026-02-23,20:07,Uber Eats,Eating out,Takeaway,-31.55,Card (app),-1808.27,After audit
+T101122,2026-02-24,08:20,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1814.47,After audit
+T101123,2026-02-24,12:07,Leon,Eating out,Lunch,-10.4,Card (contactless),-1824.87,After audit
+T101124,2026-02-25,14:24,Uniqlo,Shopping,General,-38.02,Card,-1862.89,After audit
+T101125,2026-02-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1868.88,After audit
+T101126,2026-02-26,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1875.08,After audit
+T101127,2026-02-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-1882.07,After audit
+T101128,2026-02-27,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,1049.57,After audit
+T101129,2026-02-27,06:05,Transfer to Easy Saver,Savings,Auto-save,-450.0,Bank transfer,599.57,After audit
+T101130,2026-02-27,08:23,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),595.37,After audit
+T101131,2026-02-28,18:52,Tesco Express,Groceries,Top-up,-8.84,Card (contactless),586.53,After audit
+T101132,2026-03-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),561.54,After audit
+T101133,2026-03-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,-413.46,After audit
+T101134,2026-03-01,10:24,Aldi,Groceries,Big shop,-64.15,Card,-477.61,After audit
+T101135,2026-03-02,08:23,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-483.81,After audit
+T101136,2026-03-02,08:55,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-487.56,After audit
+T101137,2026-03-02,12:49,Itsu,Eating out,Lunch,-8.72,Card (contactless),-496.28,After audit
+T101138,2026-03-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-500.28,After audit
+T101139,2026-03-03,07:10,Octopus Energy,Bills,Electricity,-87.67,Direct debit,-587.95,After audit
+T101140,2026-03-03,07:32,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-591.9,After audit
+T101141,2026-03-03,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-598.1,After audit
+T101142,2026-03-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-611.09,After audit
+T101143,2026-03-04,11:44,ASOS,Shopping,General,-16.73,Card,-627.82,After audit
+T101144,2026-03-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-643.82,After audit
+T101145,2026-03-05,08:26,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-650.02,After audit
+T101146,2026-03-05,08:36,Caffe Nero,Coffee,Coffee out,-4.5,Card (contactless),-654.52,After audit
+T101147,2026-03-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-666.51,After audit
+T101148,2026-03-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-696.5,After audit
+T101149,2026-03-07,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-705.0,After audit
+T101150,2026-03-07,18:58,Co-op Food,Groceries,Top-up,-12.0,Card (contactless),-717.0,After audit
+T101151,2026-03-08,10:57,Aldi,Groceries,Big shop,-73.1,Card,-790.1,After audit
+T101152,2026-03-08,19:27,Wagamama,Eating out,Restaurant,-40.28,Card,-830.38,After audit
+T101153,2026-03-09,08:39,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-836.58,After audit
+T101154,2026-03-09,09:41,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-840.63,After audit
+T101155,2026-03-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-846.62,After audit
+T101156,2026-03-10,08:46,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-852.82,After audit
+T101157,2026-03-10,18:30,BP,Transport,Fuel,-58.28,Card,-911.1,After audit
+T101158,2026-03-10,18:58,Co-op Food,Groceries,Top-up,-10.16,Card (contactless),-921.26,After audit
+T101159,2026-03-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-930.25,After audit
+T101160,2026-03-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-933.74,After audit
+T101161,2026-03-12,07:04,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-938.49,After audit
+T101162,2026-03-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-963.49,After audit
+T101163,2026-03-12,08:42,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-969.69,After audit
+T101164,2026-03-13,18:07,Nando's,Eating out,Restaurant,-43.15,Card,-1012.84,After audit
+T101165,2026-03-14,20:26,Uber Eats,Eating out,Takeaway,-32.89,Card (app),-1045.73,After audit
+T101166,2026-03-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,-1059.73,After audit
+T101167,2026-03-15,10:19,Aldi,Groceries,Big shop,-68.31,Card,-1128.04,After audit
+T101168,2026-03-16,08:22,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1134.24,After audit
+T101169,2026-03-16,12:51,Tesco Express,Eating out,Lunch,-4.01,Card (contactless),-1138.25,After audit
+T101170,2026-03-16,18:57,Co-op Food,Groceries,Top-up,-9.11,Card (contactless),-1147.36,After audit
+T101171,2026-03-17,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1153.56,After audit
+T101172,2026-03-17,08:34,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-1157.51,After audit
+T101173,2026-03-19,08:39,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1163.71,After audit
+T101174,2026-03-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-1202.11,After audit
+T101175,2026-03-21,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-1210.61,After audit
+T101176,2026-03-22,10:30,Aldi,Groceries,Big shop,-67.84,Card,-1278.45,After audit
+T101177,2026-03-22,10:46,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-1282.2,After audit
+T101178,2026-03-23,07:15,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),-1286.25,After audit
+T101179,2026-03-23,08:29,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1292.45,After audit
+T101180,2026-03-24,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1298.65,After audit
+T101181,2026-03-24,15:16,Tesco Petrol,Transport,Fuel,-53.32,Card,-1351.97,After audit
+T101182,2026-03-25,13:00,Primark,Shopping,General,-29.02,Card,-1380.99,After audit
+T101183,2026-03-25,13:42,Esso,Transport,Fuel,-44.86,Card,-1425.85,After audit
+T101184,2026-03-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1431.84,After audit
+T101185,2026-03-26,08:14,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-1435.44,After audit
+T101186,2026-03-26,08:33,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1441.64,After audit
+T101187,2026-03-26,18:35,Tesco Express,Groceries,Top-up,-13.02,Card (contactless),-1454.66,After audit
+T101188,2026-03-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-1461.65,After audit
+T101189,2026-03-27,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,2931.64,Bank transfer,1469.99,After audit
+T101190,2026-03-27,06:05,Transfer to Easy Saver,Savings,Auto-save,-450.0,Bank transfer,1019.99,After audit
+T101191,2026-03-28,10:09,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),1015.24,After audit
+T101192,2026-03-28,10:50,Boots,Shopping,General,-25.64,Card,989.6,After audit
+T101193,2026-03-29,10:39,Aldi,Groceries,Big shop,-59.2,Card,930.4,After audit
+T101194,2026-03-29,20:42,Federal Cafe,Eating out,Restaurant,-46.52,Card,883.88,After audit
+T101195,2026-03-30,08:33,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),877.68,After audit
+T101196,2026-03-30,08:35,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),873.73,After audit
+T101197,2026-03-30,18:56,Boots,Shopping,General,-14.1,Card,859.63,After audit
+T101198,2026-03-31,08:54,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),853.43,After audit
+T101199,2026-04-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),828.44,After audit
+T101200,2026-04-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,-146.56,After audit
+T101201,2026-04-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,-295.56,After audit
+T101202,2026-04-02,08:29,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-301.76,After audit
+T101203,2026-04-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),-305.76,After audit
+T101204,2026-04-03,07:10,Octopus Energy,Bills,Electricity,-71.54,Direct debit,-377.3,After audit
+T101205,2026-04-03,22:27,The Lass O'Gowrie,Drinks out,Bar,-31.31,Card (contactless),-408.61,After audit
+T101206,2026-04-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),-421.6,After audit
+T101207,2026-04-04,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-430.1,After audit
+T101208,2026-04-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-446.1,After audit
+T101209,2026-04-05,10:07,Aldi,Groceries,Big shop,-70.71,Card,-516.81,After audit
+T101210,2026-04-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-528.8,After audit
+T101211,2026-04-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-558.79,After audit
+T101212,2026-04-08,12:01,RingGo - City Centre,Transport,Parking,-7.95,Card (app),-566.74,After audit
+T101213,2026-04-09,19:40,Uber Eats,Eating out,Takeaway,-29.68,Card (app),-596.42,After audit
+T101214,2026-04-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-602.41,After audit
+T101215,2026-04-10,10:38,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-606.81,After audit
+T101216,2026-04-10,17:33,Uniqlo,Shopping,General,-27.75,Card,-634.56,After audit
+T101217,2026-04-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-643.55,After audit
+T101218,2026-04-11,18:34,Tesco Express,Groceries,Top-up,-4.75,Card (contactless),-648.3,After audit
+T101219,2026-04-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-651.79,After audit
+T101220,2026-04-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-676.79,After audit
+T101221,2026-04-12,10:29,Aldi,Groceries,Big shop,-72.08,Card,-748.87,After audit
+T101222,2026-04-13,08:52,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-755.07,After audit
+T101223,2026-04-14,08:00,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-759.02,After audit
+T101224,2026-04-14,08:37,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-765.22,After audit
+T101225,2026-04-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,-779.22,After audit
+T101226,2026-04-16,08:43,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-785.42,After audit
+T101227,2026-04-18,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-793.92,After audit
+T101228,2026-04-19,10:11,Aldi,Groceries,Big shop,-58.82,Card,-852.74,After audit
+T101229,2026-04-19,10:41,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-856.69,After audit
+T101230,2026-04-19,19:20,Albert's Schloss,Drinks out,Bar,-15.09,Card (contactless),-871.78,After audit
+T101231,2026-04-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-910.18,After audit
+T101232,2026-04-20,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-916.38,After audit
+T101233,2026-04-21,08:09,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-920.13,After audit
+T101234,2026-04-21,08:46,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-926.33,After audit
+T101235,2026-04-22,20:16,Amazon.co.uk,Shopping,General,-21.56,Card,-947.89,After audit
+T101236,2026-04-23,08:42,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-951.84,After audit
+T101237,2026-04-23,08:49,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-958.04,After audit
+T101238,2026-04-23,18:20,Tesco Petrol,Transport,Fuel,-56.01,Card,-1014.05,After audit
+T101239,2026-04-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-1020.04,After audit
+T101240,2026-04-26,10:04,Aldi,Groceries,Big shop,-69.46,Card,-1089.5,After audit
+T101241,2026-04-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-1096.49,After audit
+T101242,2026-04-27,08:33,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1102.69,After audit
+T101243,2026-04-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,1943.49,After audit
+T101244,2026-04-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,1343.49,After audit
+T101245,2026-04-28,07:32,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),1339.29,After audit
+T101246,2026-04-28,08:30,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1333.09,After audit
+T101247,2026-04-30,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1326.89,After audit
+T101248,2026-04-30,12:22,Tesco Express,Eating out,Lunch,-5.78,Card (contactless),1321.11,After audit
+T101249,2026-05-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1296.12,After audit
+T101250,2026-05-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,321.12,After audit
+T101251,2026-05-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,172.12,After audit
+T101252,2026-05-01,07:34,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),167.92,After audit
+T101253,2026-05-01,19:21,Albert's Schloss,Drinks out,Bar,-28.83,Card (contactless),139.09,After audit
+T101254,2026-05-02,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,130.59,After audit
+T101255,2026-05-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),126.59,After audit
+T101256,2026-05-03,07:10,Octopus Energy,Bills,Electricity,-59.72,Direct debit,66.87,After audit
+T101257,2026-05-03,10:28,Aldi,Groceries,Big shop,-52.1,Card,14.77,After audit
+T101258,2026-05-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),1.78,After audit
+T101259,2026-05-04,11:25,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-2.17,After audit
+T101260,2026-05-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),-18.17,After audit
+T101261,2026-05-05,08:23,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-24.37,After audit
+T101262,2026-05-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),-36.36,After audit
+T101263,2026-05-06,09:57,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-40.76,After audit
+T101264,2026-05-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-70.75,After audit
+T101265,2026-05-07,08:32,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-76.95,After audit
+T101266,2026-05-07,11:27,BP,Transport,Fuel,-55.86,Card,-132.81,After audit
+T101267,2026-05-08,18:48,Co-op Food,Groceries,Top-up,-9.01,Card (contactless),-141.82,After audit
+T101268,2026-05-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-147.81,After audit
+T101269,2026-05-10,10:14,Aldi,Groceries,Big shop,-68.28,Card,-216.09,After audit
+T101270,2026-05-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-225.08,After audit
+T101271,2026-05-11,08:53,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-231.28,After audit
+T101272,2026-05-11,12:45,Greggs,Eating out,Lunch,-5.26,Card (contactless),-236.54,After audit
+T101273,2026-05-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-240.03,After audit
+T101274,2026-05-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-265.03,After audit
+T101275,2026-05-12,08:24,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-271.23,After audit
+T101276,2026-05-12,12:37,Greggs,Eating out,Lunch,-5.21,Card (contactless),-276.44,After audit
+T101277,2026-05-13,18:33,Co-op Food,Groceries,Top-up,-9.05,Card (contactless),-285.49,After audit
+T101278,2026-05-14,08:24,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-291.69,After audit
+T101279,2026-05-14,09:39,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),-296.09,After audit
+T101280,2026-05-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,-310.09,After audit
+T101281,2026-05-16,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-318.59,After audit
+T101282,2026-05-17,10:31,Aldi,Groceries,Big shop,-67.22,Card,-385.81,After audit
+T101283,2026-05-18,08:37,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),-390.36,After audit
+T101284,2026-05-18,08:47,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-396.56,After audit
+T101285,2026-05-19,08:50,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-402.76,After audit
+T101286,2026-05-19,12:39,Pret A Manger,Eating out,Lunch,-7.37,Card (contactless),-410.13,After audit
+T101287,2026-05-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-448.53,After audit
+T101288,2026-05-21,08:38,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-454.73,After audit
+T101289,2026-05-21,08:52,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-459.13,After audit
+T101290,2026-05-22,19:14,Primark,Shopping,General,-48.51,Card,-507.64,After audit
+T101291,2026-05-22,22:21,Cask Ancoats,Drinks out,Bar,-18.3,Card (contactless),-525.94,After audit
+T101292,2026-05-23,12:02,easyJet,Travel,Flights,-142.36,Card,-668.3,After audit
+T101293,2026-05-24,10:04,Aldi,Groceries,Big shop,-67.72,Card,-736.02,After audit
+T101294,2026-05-25,18:37,Tesco Express,Groceries,Top-up,-10.27,Card (contactless),-746.29,After audit
+T101295,2026-05-25,19:00,Uber Eats,Eating out,Takeaway,-22.41,Card (app),-768.7,After audit
+T101296,2026-05-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-774.69,After audit
+T101297,2026-05-26,08:46,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-780.89,After audit
+T101298,2026-05-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-787.88,After audit
+T101299,2026-05-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,2258.3,After audit
+T101300,2026-05-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,1658.3,After audit
+T101301,2026-05-28,08:53,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1652.1,After audit
+T101302,2026-05-28,12:50,Pret A Manger,Eating out,Lunch,-6.91,Card (contactless),1645.19,After audit
+T101303,2026-05-28,12:51,BP,Transport,Fuel,-48.75,Card,1596.44,After audit
+T101304,2026-05-29,20:26,Uber Eats,Eating out,Takeaway,-28.06,Card (app),1568.38,After audit
+T101305,2026-05-29,21:38,The Lass O'Gowrie,Drinks out,Bar,-35.47,Card (contactless),1532.91,After audit
+T101306,2026-05-30,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,1524.41,After audit
+T101307,2026-05-31,10:46,Aldi,Groceries,Big shop,-65.4,Card,1459.01,After audit
+T101308,2026-06-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1434.02,After audit
+T101309,2026-06-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,459.02,After audit
+T101310,2026-06-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,310.02,After audit
+T101311,2026-06-01,08:46,Esso,Transport,Fuel,-53.68,Card,256.34,After audit
+T101312,2026-06-01,08:47,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),250.14,After audit
+T101313,2026-06-01,12:10,Leon,Eating out,Lunch,-11.91,Card (contactless),238.23,After audit
+T101314,2026-06-02,08:24,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),232.03,After audit
+T101315,2026-06-02,12:13,Pret A Manger,Eating out,Lunch,-8.09,Card (contactless),223.94,After audit
+T101316,2026-06-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),219.94,After audit
+T101317,2026-06-03,07:10,Octopus Energy,Bills,Electricity,-53.94,Direct debit,166.0,After audit
+T101318,2026-06-03,18:18,Tesco Express,Groceries,Top-up,-6.75,Card (contactless),159.25,After audit
+T101319,2026-06-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),146.26,After audit
+T101320,2026-06-04,08:51,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),140.06,After audit
+T101321,2026-06-04,14:10,Esso,Transport,Fuel,-47.74,Card,92.32,After audit
+T101322,2026-06-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),76.32,After audit
+T101323,2026-06-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),64.33,After audit
+T101324,2026-06-06,18:51,Tesco Express,Groceries,Top-up,-8.14,Card (contactless),56.19,After audit
+T101325,2026-06-06,19:50,Albert's Schloss,Drinks out,Bar,-34.08,Card (contactless),22.11,After audit
+T101326,2026-06-07,03:00,LINKEDIN PREMIUM,Subscriptions,LinkedIn Premium,-29.99,Card (recurring),-7.88,After audit
+T101327,2026-06-07,10:27,Aldi,Groceries,Big shop,-73.89,Card,-81.77,After audit
+T101328,2026-06-08,08:33,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-87.97,After audit
+T101329,2026-06-08,21:36,Argos,Shopping,General,-8.47,Card,-96.44,After audit
+T101330,2026-06-09,08:46,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-102.64,After audit
+T101331,2026-06-09,09:34,Pret A Manger,Coffee,Coffee out,-4.4,Card (contactless),-107.04,After audit
+T101332,2026-06-09,12:26,Itsu,Eating out,Lunch,-10.91,Card (contactless),-117.95,After audit
+T101333,2026-06-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),-123.94,After audit
+T101334,2026-06-10,08:41,Costa Coffee,Coffee,Coffee out,-4.2,Card (contactless),-128.14,After audit
+T101335,2026-06-10,18:26,Amazon.co.uk,Shopping,General,-25.91,Card,-154.05,After audit
+T101336,2026-06-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),-163.04,After audit
+T101337,2026-06-11,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-169.24,After audit
+T101338,2026-06-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),-172.73,After audit
+T101339,2026-06-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,-197.73,After audit
+T101340,2026-06-12,09:13,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-201.68,After audit
+T101341,2026-06-13,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-210.18,After audit
+T101342,2026-06-14,10:19,Aldi,Groceries,Big shop,-54.76,Card,-264.94,After audit
+T101343,2026-06-14,16:25,RingGo - City Centre,Transport,Parking,-6.15,Card (app),-271.09,After audit
+T101344,2026-06-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,-285.09,After audit
+T101345,2026-06-15,08:31,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-291.29,After audit
+T101346,2026-06-16,08:47,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-297.49,After audit
+T101347,2026-06-16,12:13,Tesco Express,Eating out,Lunch,-3.95,Card (contactless),-301.44,After audit
+T101348,2026-06-16,19:14,Just Eat,Eating out,Takeaway,-17.92,Card (app),-319.36,After audit
+T101349,2026-06-16,19:31,Boots,Shopping,General,-5.63,Card,-324.99,After audit
+T101350,2026-06-16,20:39,Port Street Beer House,Drinks out,Bar,-28.79,Card (contactless),-353.78,After audit
+T101351,2026-06-18,08:54,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-359.98,After audit
+T101352,2026-06-19,19:04,Northern Monk Refectory,Drinks out,Bar,-106.14,Card (contactless),-466.12,After audit
+T101353,2026-06-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-504.52,After audit
+T101354,2026-06-20,18:25,Co-op Food,Groceries,Top-up,-8.42,Card (contactless),-512.94,After audit
+T101355,2026-06-20,19:29,The Lass O'Gowrie,Drinks out,Bar,-17.43,Card (contactless),-530.37,After audit
+T101356,2026-06-21,10:14,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),-535.12,After audit
+T101357,2026-06-21,10:48,Aldi,Groceries,Big shop,-56.05,Card,-591.17,After audit
+T101358,2026-06-22,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-597.37,After audit
+T101359,2026-06-22,12:53,Leon,Eating out,Lunch,-9.72,Card (contactless),-607.09,After audit
+T101360,2026-06-23,08:05,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),-610.69,After audit
+T101361,2026-06-23,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-616.89,After audit
+T101362,2026-06-25,08:22,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-623.09,After audit
+T101363,2026-06-25,12:21,Tesco Express,Eating out,Lunch,-6.5,Card (contactless),-629.59,After audit
+T101364,2026-06-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-635.58,After audit
+T101365,2026-06-26,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,2410.6,After audit
+T101366,2026-06-26,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,1810.6,After audit
+T101367,2026-06-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),1803.61,After audit
+T101368,2026-06-27,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,1795.11,After audit
+T101369,2026-06-28,10:56,Aldi,Groceries,Big shop,-64.84,Card,1730.27,After audit
+T101370,2026-06-29,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1724.07,After audit
+T101371,2026-06-29,08:50,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),1720.12,After audit
+T101372,2026-06-29,20:21,Uber Eats,Eating out,Takeaway,-33.98,Card (app),1686.14,After audit
+T101373,2026-06-30,08:33,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1679.94,After audit
+T101374,2026-06-30,09:15,Costa Coffee,Coffee,Coffee out,-4.55,Card (contactless),1675.39,After audit
+T101375,2026-07-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1650.4,After audit
+T101376,2026-07-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,675.4,After audit
+T101377,2026-07-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,526.4,After audit
+T101378,2026-07-01,18:20,Co-op Food,Groceries,Top-up,-5.46,Card (contactless),520.94,After audit
+T101379,2026-07-02,08:49,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),514.74,After audit
+T101380,2026-07-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),510.74,After audit
+T101381,2026-07-03,07:10,Octopus Energy,Bills,Electricity,-53.6,Direct debit,457.14,After audit
+T101382,2026-07-03,15:36,Uniqlo,Shopping,General,-34.14,Card,423.0,After audit
+T101383,2026-07-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),410.01,After audit
+T101384,2026-07-04,15:43,RingGo - City Centre,Transport,Parking,-6.87,Card (app),403.14,After audit
+T101385,2026-07-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),387.14,After audit
+T101386,2026-07-05,10:24,Aldi,Groceries,Big shop,-53.7,Card,333.44,After audit
+T101387,2026-07-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),321.45,After audit
+T101388,2026-07-06,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),315.25,After audit
+T101389,2026-07-07,08:42,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),309.05,After audit
+T101390,2026-07-07,09:01,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),304.9,After audit
+T101391,2026-07-09,08:27,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),300.95,After audit
+T101392,2026-07-09,08:55,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),294.75,After audit
+T101393,2026-07-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),288.76,After audit
+T101394,2026-07-10,20:40,Deliveroo,Eating out,Takeaway,-23.53,Card (app),265.23,After audit
+T101395,2026-07-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),256.24,After audit
+T101396,2026-07-11,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,247.74,After audit
+T101397,2026-07-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),244.25,After audit
+T101398,2026-07-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,219.25,After audit
+T101399,2026-07-12,10:07,Tesco Petrol,Transport,Fuel,-44.81,Card,174.44,After audit
+T101400,2026-07-12,10:45,Aldi,Groceries,Big shop,-52.13,Card,122.31,After audit
+T101401,2026-07-13,08:49,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),116.11,After audit
+T101402,2026-07-14,08:32,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),109.91,After audit
+T101403,2026-07-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,95.91,After audit
+T101404,2026-07-16,08:36,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),89.71,After audit
+T101405,2026-07-16,18:34,Uber Eats,Eating out,Takeaway,-19.97,Card (app),69.74,After audit
+T101406,2026-07-17,18:19,Tesco Express,Groceries,Top-up,-11.96,Card (contactless),57.78,After audit
+T101407,2026-07-17,21:37,The Lass O'Gowrie,Drinks out,Bar,-92.69,Card (contactless),-34.91,After audit
+T101408,2026-07-18,13:37,RingGo - City Centre,Transport,Parking,-3.78,Card (app),-38.69,After audit
+T101409,2026-07-19,09:00,BP,Transport,Fuel,-48.96,Card,-87.65,After audit
+T101410,2026-07-19,10:21,Aldi,Groceries,Big shop,-55.15,Card,-142.8,After audit
+T101411,2026-07-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-181.2,After audit
+T101412,2026-07-20,08:39,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-187.4,After audit
+T101413,2026-07-21,08:31,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-193.6,After audit
+T101414,2026-07-21,12:17,Leon,Eating out,Lunch,-9.18,Card (contactless),-202.78,After audit
+T101415,2026-07-22,18:39,Tesco Express,Groceries,Top-up,-8.68,Card (contactless),-211.46,After audit
+T101416,2026-07-23,08:10,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),-215.16,After audit
+T101417,2026-07-23,08:27,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-221.36,After audit
+T101418,2026-07-23,12:33,Tesco Express,Eating out,Lunch,-5.18,Card (contactless),-226.54,After audit
+T101419,2026-07-25,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-235.04,After audit
+T101420,2026-07-25,18:05,Tesco Express,Groceries,Top-up,-9.5,Card (contactless),-244.54,After audit
+T101421,2026-07-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-250.53,After audit
+T101422,2026-07-26,10:08,Aldi,Groceries,Big shop,-58.33,Card,-308.86,After audit
+T101423,2026-07-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-315.85,After audit
+T101424,2026-07-27,08:37,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-322.05,After audit
+T101425,2026-07-27,12:38,Pret A Manger,Eating out,Lunch,-10.02,Card (contactless),-332.07,After audit
+T101426,2026-07-27,18:15,Tesco Express,Groceries,Top-up,-7.64,Card (contactless),-339.71,After audit
+T101427,2026-07-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,2706.47,After audit
+T101428,2026-07-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,2106.47,After audit
+T101429,2026-07-28,08:14,Caffe Nero,Coffee,Coffee out,-4.15,Card (contactless),2102.32,After audit
+T101430,2026-07-28,08:45,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),2096.12,After audit
+T101431,2026-07-28,12:14,Tesco Express,Eating out,Lunch,-6.53,Card (contactless),2089.59,After audit
+T101432,2026-07-28,22:19,The Lass O'Gowrie,Drinks out,Bar,-38.16,Card (contactless),2051.43,After audit
+T101433,2026-07-30,08:24,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),2045.23,After audit
+T101434,2026-07-31,18:34,Shell,Transport,Fuel,-59.39,Card,1985.84,After audit
+T101435,2026-08-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1960.85,After audit
+T101436,2026-08-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,985.85,After audit
+T101437,2026-08-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,836.85,After audit
+T101438,2026-08-01,18:27,Tesco Express,Groceries,Top-up,-6.87,Card (contactless),829.98,After audit
+T101439,2026-08-01,20:28,Uber Eats,Eating out,Takeaway,-24.3,Card (app),805.68,After audit
+T101440,2026-08-02,10:37,Aldi,Groceries,Big shop,-58.86,Card,746.82,After audit
+T101441,2026-08-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),742.82,After audit
+T101442,2026-08-03,07:10,Octopus Energy,Bills,Electricity,-53.1,Direct debit,689.72,After audit
+T101443,2026-08-03,08:36,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),683.52,After audit
+T101444,2026-08-03,12:35,Itsu,Eating out,Lunch,-10.84,Card (contactless),672.68,After audit
+T101445,2026-08-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),659.69,After audit
+T101446,2026-08-04,08:25,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),653.49,After audit
+T101447,2026-08-04,12:25,Greggs,Eating out,Lunch,-5.55,Card (contactless),647.94,After audit
+T101448,2026-08-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),631.94,After audit
+T101449,2026-08-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),619.95,After audit
+T101450,2026-08-06,08:45,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),613.75,After audit
+T101451,2026-08-06,12:49,Itsu,Eating out,Lunch,-9.68,Card (contactless),604.07,After audit
+T101452,2026-08-07,18:31,Rudy's Pizza,Eating out,Restaurant,-37.24,Card,566.83,After audit
+T101453,2026-08-08,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,558.33,After audit
+T101454,2026-08-09,10:07,Aldi,Groceries,Big shop,-60.21,Card,498.12,After audit
+T101455,2026-08-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),492.13,After audit
+T101456,2026-08-10,08:52,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),485.93,After audit
+T101457,2026-08-10,12:42,Leon,Eating out,Lunch,-9.28,Card (contactless),476.65,After audit
+T101458,2026-08-10,18:04,Co-op Food,Groceries,Top-up,-12.56,Card (contactless),464.09,After audit
+T101459,2026-08-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),455.1,After audit
+T101460,2026-08-11,08:35,Pret A Manger,Coffee,Coffee out,-4.75,Card (contactless),450.35,After audit
+T101461,2026-08-11,08:45,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),444.15,After audit
+T101462,2026-08-11,12:22,Itsu,Eating out,Lunch,-8.29,Card (contactless),435.86,After audit
+T101463,2026-08-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),432.37,After audit
+T101464,2026-08-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,407.37,After audit
+T101465,2026-08-12,17:37,Esso,Transport,Fuel,-56.67,Card,350.7,After audit
+T101466,2026-08-13,08:23,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),344.5,After audit
+T101467,2026-08-13,08:59,Grindsmith Coffee,Coffee,Coffee out,-3.6,Card (contactless),340.9,After audit
+T101468,2026-08-13,12:43,Tesco Express,Eating out,Lunch,-4.0,Card (contactless),336.9,After audit
+T101469,2026-08-14,10:01,From Easy Saver,Income,Savings withdrawal,368.0,Bank transfer,704.9,After audit
+T101470,2026-08-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,690.9,After audit
+T101471,2026-08-16,10:24,Aldi,Groceries,Big shop,-73.28,Card,617.62,After audit
+T101472,2026-08-16,22:45,ASOS,Shopping,General,-18.89,Card,598.73,After audit
+T101473,2026-08-17,12:36,RingGo - City Centre,Transport,Parking,-4.14,Card (app),594.59,After audit
+T101474,2026-08-17,15:24,Airbnb,Travel,Lisbon trip,-368.0,Card,226.59,After audit
+T101475,2026-08-17,18:14,Tesco Express,Groceries,Top-up,-11.45,Card (contactless),215.14,After audit
+T101476,2026-08-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,176.74,After audit
+T101477,2026-08-20,13:59,RingGo - City Centre,Transport,Parking,-7.97,Card (app),168.77,After audit
+T101478,2026-08-21,18:53,Tesco Express,Groceries,Top-up,-10.25,Card (contactless),158.52,After audit
+T101479,2026-08-22,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,150.02,After audit
+T101480,2026-08-23,10:46,Aldi,Groceries,Big shop,-66.94,Card,83.08,After audit
+T101481,2026-08-24,08:22,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),76.88,After audit
+T101482,2026-08-25,08:38,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),70.68,After audit
+T101483,2026-08-25,12:27,Tesco Express,Eating out,Lunch,-4.29,Card (contactless),66.39,After audit
+T101484,2026-08-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),60.4,After audit
+T101485,2026-08-26,18:21,Tesco Express,Groceries,Top-up,-9.13,Card (contactless),51.27,After audit
+T101486,2026-08-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),44.28,After audit
+T101487,2026-08-27,08:43,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),38.08,After audit
+T101488,2026-08-27,09:56,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),34.33,After audit
+T101489,2026-08-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,3080.51,After audit
+T101490,2026-08-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,2480.51,After audit
+T101491,2026-08-28,19:57,Deliveroo,Eating out,Takeaway,-17.74,Card (app),2462.77,After audit
+T101492,2026-08-29,18:19,Co-op Food,Groceries,Top-up,-10.37,Card (contactless),2452.4,After audit
+T101493,2026-08-29,22:40,Port Street Beer House,Drinks out,Bar,-34.56,Card (contactless),2417.84,After audit
+T101494,2026-08-30,10:11,Aldi,Groceries,Big shop,-67.67,Card,2350.17,After audit
+T101495,2026-08-31,18:23,Co-op Food,Groceries,Top-up,-5.58,Card (contactless),2344.59,After audit
+T101496,2026-09-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),2319.6,After audit
+T101497,2026-09-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,1344.6,After audit
+T101498,2026-09-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,1195.6,After audit
+T101499,2026-09-01,08:39,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1189.4,After audit
+T101500,2026-09-01,09:35,Caffe Nero,Coffee,Coffee out,-3.7,Card (contactless),1185.7,After audit
+T101501,2026-09-01,10:42,Amazon.co.uk,Shopping,General,-15.0,Card,1170.7,After audit
+T101502,2026-09-01,16:46,BP,Transport,Fuel,-57.97,Card,1112.73,After audit
+T101503,2026-09-02,19:21,Admiral Insurance,Transport,Car insurance,-431.75,Card,680.98,After audit
+T101504,2026-09-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),676.98,After audit
+T101505,2026-09-03,07:10,Octopus Energy,Bills,Electricity,-59.24,Direct debit,617.74,After audit
+T101506,2026-09-03,08:41,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),611.54,After audit
+T101507,2026-09-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),598.55,After audit
+T101508,2026-09-04,18:08,Just Eat,Eating out,Takeaway,-22.14,Card (app),576.41,After audit
+T101509,2026-09-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),560.41,After audit
+T101510,2026-09-05,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,551.91,After audit
+T101511,2026-09-05,09:59,Esso,Transport,Fuel,-47.88,Card,504.03,After audit
+T101512,2026-09-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),492.04,After audit
+T101513,2026-09-06,10:14,Aldi,Groceries,Big shop,-52.82,Card,439.22,After audit
+T101514,2026-09-07,08:22,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),434.82,After audit
+T101515,2026-09-07,08:44,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),428.62,After audit
+T101516,2026-09-08,08:23,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),422.42,After audit
+T101517,2026-09-08,19:09,Albert's Schloss,Drinks out,Bar,-27.93,Card (contactless),394.49,After audit
+T101518,2026-09-09,18:44,Tesco Express,Groceries,Top-up,-13.95,Card (contactless),380.54,After audit
+T101519,2026-09-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),374.55,After audit
+T101520,2026-09-10,08:20,Grindsmith Coffee,Coffee,Coffee out,-4.4,Card (contactless),370.15,After audit
+T101521,2026-09-10,08:26,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),363.95,After audit
+T101522,2026-09-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),354.96,After audit
+T101523,2026-09-11,12:22,Esso,Transport,Fuel,-51.18,Card,303.78,After audit
+T101524,2026-09-11,22:27,Cask Ancoats,Drinks out,Bar,-40.97,Card (contactless),262.81,After audit
+T101525,2026-09-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),259.32,After audit
+T101526,2026-09-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,234.32,After audit
+T101527,2026-09-12,21:03,The Lass O'Gowrie,Drinks out,Bar,-18.38,Card (contactless),215.94,After audit
+T101528,2026-09-13,10:30,Aldi,Groceries,Big shop,-72.87,Card,143.07,After audit
+T101529,2026-09-13,13:10,Esso,Transport,Fuel,-44.29,Card,98.78,After audit
+T101530,2026-09-14,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),92.58,After audit
+T101531,2026-09-14,12:48,Tesco Express,Eating out,Lunch,-6.4,Card (contactless),86.18,After audit
+T101532,2026-09-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,72.18,After audit
+T101533,2026-09-15,08:21,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),65.98,After audit
+T101534,2026-09-15,12:18,Leon,Eating out,Lunch,-12.48,Card (contactless),53.5,After audit
+T101535,2026-09-16,08:45,Tesco Petrol,Transport,Fuel,-60.94,Card,-7.44,After audit
+T101536,2026-09-17,08:25,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),-11.19,After audit
+T101537,2026-09-17,08:40,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-17.39,After audit
+T101538,2026-09-17,21:34,Albert's Schloss,Drinks out,Bar,-62.38,Card (contactless),-79.77,After audit
+T101539,2026-09-19,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,-88.27,After audit
+T101540,2026-09-19,17:25,Shell,Transport,Fuel,-45.48,Card,-133.75,After audit
+T101541,2026-09-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,-172.15,After audit
+T101542,2026-09-20,09:34,Esso,Transport,Fuel,-43.82,Card,-215.97,After audit
+T101543,2026-09-20,10:04,Aldi,Groceries,Big shop,-59.67,Card,-275.64,After audit
+T101544,2026-09-21,07:36,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),-279.59,After audit
+T101545,2026-09-21,08:43,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-285.79,After audit
+T101546,2026-09-22,08:48,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-291.99,After audit
+T101547,2026-09-24,08:27,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-298.19,After audit
+T101548,2026-09-24,18:13,Co-op Food,Groceries,Top-up,-7.64,Card (contactless),-305.83,After audit
+T101549,2026-09-25,20:32,Dishoom,Eating out,Restaurant,-40.65,Card,-346.48,After audit
+T101550,2026-09-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-352.47,After audit
+T101551,2026-09-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-359.46,After audit
+T101552,2026-09-27,10:38,Aldi,Groceries,Big shop,-68.13,Card,-427.59,After audit
+T101553,2026-09-27,11:27,RingGo - City Centre,Transport,Parking,-6.25,Card (app),-433.84,After audit
+T101554,2026-09-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,2612.34,After audit
+T101555,2026-09-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,2012.34,After audit
+T101556,2026-09-28,08:27,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),2006.14,After audit
+T101557,2026-09-28,18:21,Co-op Food,Groceries,Top-up,-13.31,Card (contactless),1992.83,After audit
+T101558,2026-09-29,08:20,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),1986.63,After audit
+T101559,2026-10-01,03:00,PUREGYM,Subscriptions,PureGym,-24.99,Card (recurring),1961.64,After audit
+T101560,2026-10-01,07:00,Northfield Lettings (rent),Housing,Rent,-975.0,Standing order,986.64,After audit
+T101561,2026-10-01,07:05,Manchester City Council,Housing,Council tax,-149.0,Direct debit,837.64,After audit
+T101562,2026-10-01,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),831.44,After audit
+T101563,2026-10-01,18:59,Tesco Express,Groceries,Top-up,-12.11,Card (contactless),819.33,After audit
+T101564,2026-10-03,03:00,THE TIMES DIGITAL,Subscriptions,The Times Digital,-4.0,Card (recurring),815.33,After audit
+T101565,2026-10-03,07:10,Octopus Energy,Bills,Electricity,-72.29,Direct debit,743.04,After audit
+T101566,2026-10-03,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,734.54,After audit
+T101567,2026-10-03,21:36,The Lass O'Gowrie,Drinks out,Bar,-36.07,Card (contactless),698.47,After audit
+T101568,2026-10-04,03:00,NETFLIX,Subscriptions,Netflix,-12.99,Card (recurring),685.48,After audit
+T101569,2026-10-04,09:29,Argos,Shopping,General,-21.2,Card,664.28,After audit
+T101570,2026-10-04,10:55,Aldi,Groceries,Big shop,-70.61,Card,593.67,After audit
+T101571,2026-10-05,03:00,CHATGPT PLUS,Subscriptions,ChatGPT Plus,-16.0,Card (recurring),577.67,After audit
+T101572,2026-10-05,08:54,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),571.47,After audit
+T101573,2026-10-05,12:38,Pret A Manger,Eating out,Lunch,-9.28,Card (contactless),562.19,After audit
+T101574,2026-10-06,03:00,SPOTIFY PREMIUM,Subscriptions,Spotify Premium,-11.99,Card (recurring),550.2,After audit
+T101575,2026-10-06,08:39,Costa Coffee,Coffee,Coffee out,-3.75,Card (contactless),546.45,After audit
+T101576,2026-10-06,08:52,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),540.25,After audit
+T101577,2026-10-08,08:38,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),534.05,After audit
+T101578,2026-10-08,21:05,Albert's Schloss,Drinks out,Bar,-18.68,Card (contactless),515.37,After audit
+T101579,2026-10-10,03:00,MICROSOFT 365 PERSONAL,Subscriptions,Microsoft 365 Personal,-5.99,Card (recurring),509.38,After audit
+T101580,2026-10-11,03:00,AMAZON PRIME,Subscriptions,Amazon Prime,-8.99,Card (recurring),500.39,After audit
+T101581,2026-10-11,10:43,Aldi,Groceries,Big shop,-68.5,Card,431.89,After audit
+T101582,2026-10-11,14:46,Primark,Shopping,General,-22.24,Card,409.65,After audit
+T101583,2026-10-11,16:09,RingGo - City Centre,Transport,Parking,-3.67,Card (app),405.98,After audit
+T101584,2026-10-11,17:48,BP,Transport,Fuel,-46.2,Card,359.78,After audit
+T101585,2026-10-11,18:02,Uber Eats,Eating out,Takeaway,-20.57,Card (app),339.21,After audit
+T101586,2026-10-12,03:00,DELIVEROO PLUS,Subscriptions,Deliveroo Plus,-3.49,Card (recurring),335.72,After audit
+T101587,2026-10-12,07:12,Community Fibre,Bills,Broadband,-25.0,Direct debit,310.72,After audit
+T101588,2026-10-12,08:11,Grindsmith Coffee,Coffee,Coffee out,-4.05,Card (contactless),306.67,After audit
+T101589,2026-10-12,08:49,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),300.47,After audit
+T101590,2026-10-12,11:51,Kwik Fit,Transport,MOT & service,-96.0,Card,204.47,After audit
+T101591,2026-10-13,08:39,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),198.27,After audit
+T101592,2026-10-13,12:44,Greggs,Eating out,Lunch,-6.98,Card (contactless),191.29,After audit
+T101593,2026-10-15,07:14,EE Limited,Bills,Phone,-14.0,Direct debit,177.29,After audit
+T101594,2026-10-15,08:21,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),171.09,After audit
+T101595,2026-10-15,12:21,Tesco Express,Eating out,Lunch,-6.75,Card (contactless),164.34,After audit
+T101596,2026-10-16,22:16,The Lass O'Gowrie,Drinks out,Bar,-38.23,Card (contactless),126.11,After audit
+T101597,2026-10-17,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,117.61,After audit
+T101598,2026-10-18,10:05,Aldi,Groceries,Big shop,-61.94,Card,55.67,After audit
+T101599,2026-10-19,08:53,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),49.47,After audit
+T101600,2026-10-20,07:16,United Utilities,Bills,Water,-38.4,Direct debit,11.07,After audit
+T101601,2026-10-20,08:34,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),4.87,After audit
+T101602,2026-10-22,08:36,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-1.33,After audit
+T101603,2026-10-22,18:18,Tesco Express,Groceries,Top-up,-11.04,Card (contactless),-12.37,After audit
+T101604,2026-10-25,10:27,Aldi,Groceries,Big shop,-55.42,Card,-67.79,After audit
+T101605,2026-10-26,03:00,UBER ONE,Subscriptions,Uber One,-5.99,Card (recurring),-73.78,After audit
+T101606,2026-10-26,08:50,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-79.98,After audit
+T101607,2026-10-26,12:15,Pret A Manger,Eating out,Lunch,-6.51,Card (contactless),-86.49,After audit
+T101608,2026-10-27,03:00,STRAVA,Subscriptions,Strava,-6.99,Card (recurring),-93.48,After audit
+T101609,2026-10-27,08:24,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),-99.68,After audit
+T101610,2026-10-27,12:24,Pret A Manger,Eating out,Lunch,-8.24,Card (contactless),-107.92,After audit
+T101611,2026-10-28,06:01,ACME LOGISTICS LTD SALARY,Income,Salary,3046.18,Bank transfer,2938.26,After audit
+T101612,2026-10-28,06:05,Transfer to Easy Saver,Savings,Auto-save,-600.0,Bank transfer,2338.26,After audit
+T101613,2026-10-29,08:17,Pret A Manger,Coffee,Coffee out,-3.95,Card (contactless),2334.31,After audit
+T101614,2026-10-29,08:28,RingGo - Early Bird Car Park,Transport,Parking,-6.2,Card (app),2328.11,After audit
+T101615,2026-10-29,18:23,Tesco Express,Groceries,Top-up,-9.99,Card (contactless),2318.12,After audit
+T101616,2026-10-31,09:30,Grindsmith Coffee (beans),Coffee,Beans at home,-8.5,Card,2309.62,After audit

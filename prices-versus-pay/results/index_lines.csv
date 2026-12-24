@@ -1,0 +1,484 @@
+month,series,index
+2021-01,Pay,100.0
+2021-02,Pay,100.09
+2021-03,Pay,100.5
+2021-04,Pay,100.94
+2021-05,Pay,101.0
+2021-06,Pay,101.22
+2021-07,Pay,101.52
+2021-08,Pay,101.84
+2021-09,Pay,102.12
+2021-10,Pay,102.62
+2021-11,Pay,103.13
+2021-12,Pay,103.72
+2022-01,Pay,104.59
+2022-02,Pay,104.62
+2022-03,Pay,105.11
+2022-04,Pay,105.35
+2022-05,Pay,106.12
+2022-06,Pay,106.47
+2022-07,Pay,107.16
+2022-08,Pay,107.82
+2022-09,Pay,108.33
+2022-10,Pay,109.38
+2022-11,Pay,110.33
+2022-12,Pay,110.59
+2023-01,Pay,111.27
+2023-02,Pay,112.05
+2023-03,Pay,112.64
+2023-04,Pay,113.46
+2023-05,Pay,114.34
+2023-06,Pay,114.94
+2023-07,Pay,115.54
+2023-08,Pay,116.26
+2023-09,Pay,116.6
+2023-10,Pay,116.05
+2023-11,Pay,117.18
+2023-12,Pay,117.4
+2024-01,Pay,117.88
+2024-02,Pay,118.58
+2024-03,Pay,119.43
+2024-04,Pay,120.06
+2024-05,Pay,120.59
+2024-06,Pay,121.09
+2024-07,Pay,121.58
+2024-08,Pay,121.93
+2024-09,Pay,122.59
+2024-10,Pay,123.14
+2024-11,Pay,123.69
+2024-12,Pay,124.42
+2025-01,Pay,124.81
+2025-02,Pay,125.46
+2025-03,Pay,125.42
+2025-04,Pay,126.08
+2025-05,Pay,126.63
+2025-06,Pay,126.9
+2025-07,Pay,127.23
+2025-08,Pay,127.63
+2025-09,Pay,128.3
+2025-10,Pay,128.66
+2025-11,Pay,128.74
+2025-12,Pay,129.23
+2026-01,Pay,129.29
+2026-02,Pay,129.55
+2026-03,Pay,129.64
+2026-04,Pay,130.51
+2026-05,Pay,130.86
+2026-06,Pay,131.56
+2026-07,Pay,132.01
+2026-08,Pay,132.32
+2026-09,Pay,132.41
+2021-01,All prices (CPIH),100.0
+2021-02,All prices (CPIH),100.09
+2021-03,All prices (CPIH),100.37
+2021-04,All prices (CPIH),101.01
+2021-05,All prices (CPIH),101.56
+2021-06,All prices (CPIH),101.92
+2021-07,All prices (CPIH),101.92
+2021-08,All prices (CPIH),102.56
+2021-09,All prices (CPIH),102.84
+2021-10,All prices (CPIH),103.75
+2021-11,All prices (CPIH),104.39
+2021-12,All prices (CPIH),104.94
+2022-01,All prices (CPIH),104.85
+2022-02,All prices (CPIH),105.58
+2022-03,All prices (CPIH),106.59
+2022-04,All prices (CPIH),108.87
+2022-05,All prices (CPIH),109.52
+2022-06,All prices (CPIH),110.25
+2022-07,All prices (CPIH),110.89
+2022-08,All prices (CPIH),111.44
+2022-09,All prices (CPIH),111.89
+2022-10,All prices (CPIH),113.72
+2022-11,All prices (CPIH),114.18
+2022-12,All prices (CPIH),114.64
+2023-01,All prices (CPIH),114.18
+2023-02,All prices (CPIH),115.28
+2023-03,All prices (CPIH),116.01
+2023-04,All prices (CPIH),117.38
+2023-05,All prices (CPIH),118.12
+2023-06,All prices (CPIH),118.39
+2023-07,All prices (CPIH),118.02
+2023-08,All prices (CPIH),118.39
+2023-09,All prices (CPIH),119.03
+2023-10,All prices (CPIH),119.12
+2023-11,All prices (CPIH),118.94
+2023-12,All prices (CPIH),119.4
+2024-01,All prices (CPIH),118.94
+2024-02,All prices (CPIH),119.67
+2024-03,All prices (CPIH),120.4
+2024-04,All prices (CPIH),120.95
+2024-05,All prices (CPIH),121.41
+2024-06,All prices (CPIH),121.68
+2024-07,All prices (CPIH),121.59
+2024-08,All prices (CPIH),122.05
+2024-09,All prices (CPIH),122.14
+2024-10,All prices (CPIH),122.87
+2024-11,All prices (CPIH),123.15
+2024-12,All prices (CPIH),123.6
+2025-01,All prices (CPIH),123.6
+2025-02,All prices (CPIH),124.06
+2025-03,All prices (CPIH),124.52
+2025-04,All prices (CPIH),125.98
+2025-05,All prices (CPIH),126.26
+2025-06,All prices (CPIH),126.62
+2025-07,All prices (CPIH),126.72
+2025-08,All prices (CPIH),127.08
+2025-09,All prices (CPIH),127.08
+2025-10,All prices (CPIH),127.63
+2025-11,All prices (CPIH),127.54
+2025-12,All prices (CPIH),128.0
+2026-01,All prices (CPIH),127.54
+2026-02,All prices (CPIH),128.09
+2026-03,All prices (CPIH),128.82
+2026-04,All prices (CPIH),129.73
+2026-05,All prices (CPIH),130.01
+2026-06,All prices (CPIH),130.19
+2026-07,All prices (CPIH),130.56
+2026-08,All prices (CPIH),131.2
+2026-09,All prices (CPIH),131.75
+2021-01,Food & soft drinks,100.0
+2021-02,Food & soft drinks,100.19
+2021-03,Food & soft drinks,99.61
+2021-04,Food & soft drinks,100.39
+2021-05,Food & soft drinks,100.1
+2021-06,Food & soft drinks,100.19
+2021-07,Food & soft drinks,99.9
+2021-08,Food & soft drinks,100.97
+2021-09,Food & soft drinks,100.77
+2021-10,Food & soft drinks,101.26
+2021-11,Food & soft drinks,102.22
+2021-12,Food & soft drinks,103.58
+2022-01,Food & soft drinks,104.26
+2022-02,Food & soft drinks,105.32
+2022-03,Food & soft drinks,105.42
+2022-04,Food & soft drinks,107.06
+2022-05,Food & soft drinks,108.7
+2022-06,Food & soft drinks,109.96
+2022-07,Food & soft drinks,112.48
+2022-08,Food & soft drinks,114.12
+2022-09,Food & soft drinks,115.38
+2022-10,Food & soft drinks,117.7
+2022-11,Food & soft drinks,119.05
+2022-12,Food & soft drinks,120.99
+2023-01,Food & soft drinks,121.66
+2023-02,Food & soft drinks,124.27
+2023-03,Food & soft drinks,125.63
+2023-04,Food & soft drinks,127.37
+2023-05,Food & soft drinks,128.53
+2023-06,Food & soft drinks,129.01
+2023-07,Food & soft drinks,129.11
+2023-08,Food & soft drinks,129.59
+2023-09,Food & soft drinks,129.4
+2023-10,Food & soft drinks,129.59
+2023-11,Food & soft drinks,129.98
+2023-12,Food & soft drinks,130.66
+2024-01,Food & soft drinks,130.17
+2024-02,Food & soft drinks,130.46
+2024-03,Food & soft drinks,130.66
+2024-04,Food & soft drinks,131.14
+2024-05,Food & soft drinks,130.75
+2024-06,Food & soft drinks,131.04
+2024-07,Food & soft drinks,131.04
+2024-08,Food & soft drinks,131.33
+2024-09,Food & soft drinks,131.82
+2024-10,Food & soft drinks,132.01
+2024-11,Food & soft drinks,132.59
+2024-12,Food & soft drinks,133.27
+2025-01,Food & soft drinks,134.43
+2025-02,Food & soft drinks,134.72
+2025-03,Food & soft drinks,134.62
+2025-04,Food & soft drinks,135.59
+2025-05,Food & soft drinks,136.56
+2025-06,Food & soft drinks,136.94
+2025-07,Food & soft drinks,137.52
+2025-08,Food & soft drinks,138.1
+2025-09,Food & soft drinks,137.81
+2025-10,Food & soft drinks,138.49
+2025-11,Food & soft drinks,138.2
+2025-12,Food & soft drinks,139.36
+2026-01,Food & soft drinks,139.17
+2026-02,Food & soft drinks,139.17
+2026-03,Food & soft drinks,139.65
+2026-04,Food & soft drinks,139.75
+2026-05,Food & soft drinks,139.56
+2026-06,Food & soft drinks,139.26
+2026-07,Food & soft drinks,139.26
+2026-08,Food & soft drinks,139.85
+2026-09,Food & soft drinks,139.56
+2021-01,Household energy,100.0
+2021-02,Household energy,100.3
+2021-03,Household energy,100.4
+2021-04,Household energy,108.9
+2021-05,Household energy,109.0
+2021-06,Household energy,109.1
+2021-07,Household energy,109.3
+2021-08,Household energy,109.2
+2021-09,Household energy,109.4
+2021-10,Household energy,122.35
+2021-11,Household energy,122.55
+2021-12,Household energy,122.45
+2022-01,Household energy,122.95
+2022-02,Household energy,123.44
+2022-03,Household energy,125.22
+2022-04,Household energy,184.67
+2022-05,Household energy,185.26
+2022-06,Household energy,185.76
+2022-07,Household energy,186.05
+2022-08,Household energy,185.36
+2022-09,Household energy,186.15
+2022-10,Household energy,232.05
+2022-11,Household energy,231.65
+2022-12,Household energy,231.16
+2023-01,Household energy,232.94
+2023-02,Household energy,232.74
+2023-03,Household energy,232.34
+2023-04,Household energy,229.57
+2023-05,Household energy,229.18
+2023-06,Household energy,229.08
+2023-07,Household energy,194.56
+2023-08,Household energy,195.15
+2023-09,Household energy,195.45
+2023-10,Household energy,181.9
+2023-11,Household energy,181.6
+2023-12,Household energy,181.4
+2024-01,Household energy,190.21
+2024-02,Household energy,190.5
+2024-03,Household energy,190.21
+2024-04,Household energy,167.36
+2024-05,Household energy,167.06
+2024-06,Household energy,166.77
+2024-07,Household energy,155.49
+2024-08,Household energy,155.09
+2024-09,Household energy,155.0
+2024-10,Household energy,168.94
+2024-11,Household energy,168.84
+2024-12,Household energy,168.94
+2025-01,Household energy,171.41
+2025-02,Household energy,171.32
+2025-03,Household energy,171.02
+2025-04,Household energy,178.44
+2025-05,Household energy,178.24
+2025-06,Household energy,178.14
+2025-07,Household energy,169.63
+2025-08,Household energy,169.63
+2025-09,Household energy,169.44
+2025-10,Household energy,172.7
+2025-11,Household energy,173.1
+2025-12,Household energy,173.1
+2026-01,Household energy,174.98
+2026-02,Household energy,174.88
+2026-03,Household energy,179.53
+2026-04,Household energy,168.25
+2026-05,Household energy,167.26
+2026-06,Household energy,166.47
+2026-07,Household energy,178.14
+2026-08,Household energy,179.82
+2026-09,Household energy,182.59
+2021-01,Rent,100.0
+2021-02,Rent,100.09
+2021-03,Rent,100.09
+2021-04,Rent,100.38
+2021-05,Rent,100.47
+2021-06,Rent,100.66
+2021-07,Rent,100.85
+2021-08,Rent,101.03
+2021-09,Rent,101.22
+2021-10,Rent,101.51
+2021-11,Rent,101.69
+2021-12,Rent,101.88
+2022-01,Rent,102.26
+2022-02,Rent,102.45
+2022-03,Rent,102.54
+2022-04,Rent,103.2
+2022-05,Rent,103.48
+2022-06,Rent,103.86
+2022-07,Rent,104.7
+2022-08,Rent,105.08
+2022-09,Rent,105.46
+2022-10,Rent,105.93
+2022-11,Rent,106.3
+2022-12,Rent,106.68
+2023-01,Rent,107.06
+2023-02,Rent,107.24
+2023-03,Rent,107.53
+2023-04,Rent,108.94
+2023-05,Rent,109.31
+2023-06,Rent,109.6
+2023-07,Rent,111.48
+2023-08,Rent,111.76
+2023-09,Rent,112.23
+2023-10,Rent,112.61
+2023-11,Rent,112.98
+2023-12,Rent,113.36
+2024-01,Rent,114.02
+2024-02,Rent,114.68
+2024-03,Rent,115.15
+2024-04,Rent,116.56
+2024-05,Rent,116.93
+2024-06,Rent,117.5
+2024-07,Rent,119.47
+2024-08,Rent,119.85
+2024-09,Rent,120.32
+2024-10,Rent,120.88
+2024-11,Rent,121.64
+2024-12,Rent,122.01
+2025-01,Rent,122.86
+2025-02,Rent,123.24
+2025-03,Rent,123.52
+2025-04,Rent,123.89
+2025-05,Rent,124.08
+2025-06,Rent,124.37
+2025-07,Rent,124.84
+2025-08,Rent,125.12
+2025-09,Rent,125.49
+2025-10,Rent,125.87
+2025-11,Rent,126.25
+2025-12,Rent,126.34
+2026-01,Rent,126.72
+2026-02,Rent,127.09
+2026-03,Rent,127.38
+2026-04,Rent,128.22
+2026-05,Rent,128.32
+2026-06,Rent,128.6
+2026-07,Rent,129.92
+2026-08,Rent,130.39
+2026-09,Rent,130.76
+2021-01,Takeaways,100.0
+2021-02,Takeaways,100.25
+2021-03,Takeaways,100.34
+2021-04,Takeaways,100.59
+2021-05,Takeaways,100.42
+2021-06,Takeaways,100.67
+2021-07,Takeaways,100.84
+2021-08,Takeaways,101.01
+2021-09,Takeaways,101.26
+2021-10,Takeaways,102.1
+2021-11,Takeaways,102.68
+2021-12,Takeaways,103.35
+2022-01,Takeaways,104.36
+2022-02,Takeaways,104.78
+2022-03,Takeaways,105.36
+2022-04,Takeaways,107.29
+2022-05,Takeaways,108.72
+2022-06,Takeaways,110.23
+2022-07,Takeaways,111.15
+2022-08,Takeaways,112.15
+2022-09,Takeaways,112.91
+2022-10,Takeaways,114.5
+2022-11,Takeaways,115.26
+2022-12,Takeaways,116.09
+2023-01,Takeaways,117.02
+2023-02,Takeaways,117.85
+2023-03,Takeaways,118.78
+2023-04,Takeaways,119.95
+2023-05,Takeaways,120.62
+2023-06,Takeaways,121.54
+2023-07,Takeaways,122.3
+2023-08,Takeaways,123.05
+2023-09,Takeaways,123.47
+2023-10,Takeaways,123.97
+2023-11,Takeaways,124.81
+2023-12,Takeaways,125.23
+2024-01,Takeaways,125.23
+2024-02,Takeaways,125.57
+2024-03,Takeaways,125.98
+2024-04,Takeaways,126.91
+2024-05,Takeaways,127.33
+2024-06,Takeaways,127.91
+2024-07,Takeaways,128.33
+2024-08,Takeaways,128.75
+2024-09,Takeaways,128.92
+2024-10,Takeaways,129.42
+2024-11,Takeaways,129.67
+2024-12,Takeaways,130.01
+2025-01,Takeaways,130.09
+2025-02,Takeaways,130.93
+2025-03,Takeaways,131.52
+2025-04,Takeaways,132.27
+2025-05,Takeaways,133.19
+2025-06,Takeaways,133.78
+2025-07,Takeaways,134.28
+2025-08,Takeaways,134.79
+2025-09,Takeaways,135.04
+2025-10,Takeaways,135.46
+2025-11,Takeaways,136.13
+2025-12,Takeaways,136.46
+2026-01,Takeaways,137.22
+2026-02,Takeaways,137.05
+2026-03,Takeaways,137.89
+2026-04,Takeaways,138.56
+2026-05,Takeaways,138.98
+2026-06,Takeaways,139.23
+2026-07,Takeaways,139.73
+2026-08,Takeaways,140.23
+2026-09,Takeaways,140.32
+2021-01,Petrol & diesel,100.0
+2021-02,Petrol & diesel,102.84
+2021-03,Petrol & diesel,105.78
+2021-04,Petrol & diesel,107.11
+2021-05,Petrol & diesel,108.53
+2021-06,Petrol & diesel,110.71
+2021-07,Petrol & diesel,112.89
+2021-08,Petrol & diesel,114.41
+2021-09,Petrol & diesel,114.6
+2021-10,Petrol & diesel,118.1
+2021-11,Petrol & diesel,124.17
+2021-12,Petrol & diesel,124.17
+2022-01,Petrol & diesel,123.6
+2022-02,Petrol & diesel,125.78
+2022-03,Petrol & diesel,138.29
+2022-04,Petrol & diesel,140.85
+2022-05,Petrol & diesel,144.08
+2022-06,Petrol & diesel,157.54
+2022-07,Petrol & diesel,162.18
+2022-08,Petrol & diesel,151.09
+2022-09,Petrol & diesel,145.02
+2022-10,Petrol & diesel,144.27
+2022-11,Petrol & diesel,145.5
+2022-12,Petrol & diesel,138.39
+2023-01,Petrol & diesel,133.18
+2023-02,Petrol & diesel,131.56
+2023-03,Petrol & diesel,130.05
+2023-04,Petrol & diesel,128.34
+2023-05,Petrol & diesel,125.21
+2023-06,Petrol & diesel,121.8
+2023-07,Petrol & diesel,121.8
+2023-08,Petrol & diesel,126.35
+2023-09,Petrol & diesel,131.0
+2023-10,Petrol & diesel,133.27
+2023-11,Petrol & diesel,130.05
+2023-12,Petrol & diesel,123.41
+2024-01,Petrol & diesel,120.95
+2024-02,Petrol & diesel,123.03
+2024-03,Petrol & diesel,125.31
+2024-04,Petrol & diesel,127.96
+2024-05,Petrol & diesel,128.06
+2024-06,Petrol & diesel,125.02
+2024-07,Petrol & diesel,123.98
+2024-08,Petrol & diesel,122.09
+2024-09,Petrol & diesel,117.35
+2024-10,Petrol & diesel,114.98
+2024-11,Petrol & diesel,115.83
+2024-12,Petrol & diesel,117.25
+2025-01,Petrol & diesel,118.2
+2025-02,Petrol & diesel,119.91
+2025-03,Petrol & diesel,118.58
+2025-04,Petrol & diesel,116.11
+2025-05,Petrol & diesel,114.22
+2025-06,Petrol & diesel,113.74
+2025-07,Petrol & diesel,115.64
+2025-08,Petrol & diesel,116.11
+2025-09,Petrol & diesel,115.92
+2025-10,Petrol & diesel,116.59
+2025-11,Petrol & diesel,116.97
+2025-12,Petrol & diesel,118.29
+2026-01,Petrol & diesel,115.64
+2026-02,Petrol & diesel,114.41
+2026-03,Petrol & diesel,124.36
+2026-04,Petrol & diesel,142.84
+2026-05,Petrol & diesel,142.37
+2026-06,Petrol & diesel,137.91
+2026-07,Petrol & diesel,133.55
+2026-08,Petrol & diesel,142.75
+2026-09,Petrol & diesel,150.43

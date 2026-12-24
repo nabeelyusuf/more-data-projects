@@ -1,0 +1,137 @@
+{
+ "t2019": 67.3,
+ "t2024": 59.7,
+ "drop_pts": 7.6,
+ "votes2019": 32014110,
+ "votes2024": 28809340,
+ "electorate2019": 47562702,
+ "electorate2024": 48224212,
+ "lowest_since": [
+  "2001"
+ ],
+ "age_gap": {
+  "1997": {
+   "young": 51,
+   "old": 79,
+   "all": 71,
+   "gap": 28,
+   "ratio": 0.646,
+   "base": "registered"
+  },
+  "2001": {
+   "young": 39,
+   "old": 70,
+   "all": 59,
+   "gap": 31,
+   "ratio": 0.557,
+   "base": "registered"
+  },
+  "2005": {
+   "young": 37,
+   "old": 75,
+   "all": 61,
+   "gap": 38,
+   "ratio": 0.493,
+   "base": "registered"
+  },
+  "2010": {
+   "young": 44,
+   "old": 76,
+   "all": 65,
+   "gap": 32,
+   "ratio": 0.579,
+   "base": "registered"
+  },
+  "2015": {
+   "young": 43,
+   "old": 78,
+   "all": 66,
+   "gap": 35,
+   "ratio": 0.551,
+   "base": "registered"
+  },
+  "2017": {
+   "young": 54,
+   "old": 71,
+   "all": 63,
+   "gap": 17,
+   "ratio": 0.761,
+   "base": "adults"
+  },
+  "2019": {
+   "young": 47,
+   "old": 74,
+   "all": 61,
+   "gap": 27,
+   "ratio": 0.635,
+   "base": "adults"
+  },
+  "2024": {
+   "young": 37,
+   "old": 73,
+   "all": 54,
+   "gap": 36,
+   "ratio": 0.507,
+   "base": "adults"
+  }
+ },
+ "reg2017": {
+  "young": 64,
+  "old": 73,
+  "all": 69
+ },
+ "young24": 37,
+ "old24": 73,
+ "all24": 54,
+ "ew": {
+  "seats": 575,
+  "young": 5171330,
+  "adults": 49002647,
+  "young_share": 10.6,
+  "turnout": 59.9,
+  "electors_per_100": 87.3,
+  "median_turnout": 60.46,
+  "median_young_share": 8.73,
+  "r_young_turnout": -0.38,
+  "r_young_register": -0.7
+ },
+ "priority": {
+  "seats": 208,
+  "young": 2555563,
+  "share": 49.4
+ },
+ "first_wave": {
+  "n": 50,
+  "young": 1054122,
+  "share": 20.4,
+  "turnout": 52.3,
+  "electors_per_100": 74.8,
+  "top3": [
+   "Leeds Central and Headingley",
+   "Manchester Rusholme",
+   "Liverpool Riverside"
+  ]
+ },
+ "lowest_turnout": [
+  [
+   "Manchester Rusholme",
+   39.99
+  ],
+  [
+   "Leeds South",
+   41.71
+  ],
+  [
+   "Kingston upon Hull East",
+   42.2
+  ],
+  [
+   "Blaenau Gwent and Rhymney",
+   42.65
+  ],
+  [
+   "Tipton and Wednesbury",
+   42.98
+  ]
+ ]
+}

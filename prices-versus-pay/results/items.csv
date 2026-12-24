@@ -1,0 +1,46 @@
+item,basket,cdid,coicop,ons_label,index_jan21,index_end,change,peak_yoy,peak_month,vs_pay_pts,faster_than_pay,rank
+Olive oil,Food cupboard,L79E,01.1.5.3,Olive oil,108.1,236.4,1.1869,0.5391,2023-11,86.3,Yes,1
+Gas,Home,D7DU,04.5.2,GAS,77.6,161.6,1.0825,1.2935,2023-01,75.8,Yes,2
+Car insurance,Getting about,L7JE,12.5.4.1,Motor vehicle insurance,107.9,194.2,0.7998,0.5339,2023-07,47.6,Yes,3
+Bottled water,Fresh & chilled,L7AC,01.2.2.1,Mineral or spring waters,107.7,186.2,0.7289,0.2327,2022-12,40.5,Yes,4
+Water bills,Home,D7DR,04.4.1,WATER SUPPLY,105.1,180.5,0.7174,0.2634,2025-04,39.3,Yes,5
+Margarine & spreads,Food cupboard,L79D,01.1.5.2,Margarine and other vegetable fats,100.4,167.7,0.6703,0.4209,2022-10,34.6,Yes,6
+Sugar,Food cupboard,L79U,01.1.8.1,Sugar,103.6,171.2,0.6525,0.5931,2023-09,32.8,Yes,7
+Sauces & spices,Food cupboard,L7A3,01.1.9.1/2,"Sauces, condiments, salt, spices and culinary herbs",97.2,159.6,0.642,0.3516,2023-05,31.8,Yes,8
+Eggs,Fresh & chilled,L79A,01.1.4.7,Eggs,85.6,138.7,0.6203,0.3712,2023-04,29.6,Yes,9
+Beef,Fresh & chilled,L78Q,01.1.2.1,Beef and veal,94.2,152.3,0.6168,0.2771,2025-11,29.3,Yes,10
+Electricity,Home,D7DT,04.5.1,ELECTRICITY,121.2,195.1,0.6097,0.6671,2023-01,28.6,Yes,11
+Diesel,Getting about,L7FO,07.2.2.1,Diesel,105.4,167.5,0.5892,0.4618,2022-07,26.5,Yes,12
+Frozen vegetables,Fresh & chilled,L79N,01.1.7.2,Frozen vegetables other than potatoes and other tubers,80.5,123.4,0.5329,0.3139,2023-05,20.9,Yes,13
+Yoghurt,Fresh & chilled,L796,01.1.4.4,Yoghurt,97.9,149.4,0.526,0.2403,2023-04,20.2,Yes,14
+Pasta,Food cupboard,L78N,01.1.1.6,Pasta products and couscous,91.0,138.3,0.5198,0.3673,2022-11,19.6,Yes,15
+Whole milk,Fresh & chilled,L793,01.1.4.1,Whole milk,111.1,167.7,0.5095,0.3847,2022-12,18.5,Yes,16
+Broadband,Home,L7GK,08.3.0.3,Internet access provision services,129.6,195.1,0.5054,0.1365,2026-01,18.1,Yes,17
+Chocolate,Food cupboard,L79X,01.1.8.3,Chocolate,104.1,153.8,0.4774,0.1806,2025-09,15.3,Yes,18
+Semi-skimmed & skimmed milk,Fresh & chilled,L794,01.1.4.2,Low fat milk,102.5,151.3,0.4761,0.4784,2022-10,15.2,Yes,19
+Ready meals,Fresh & chilled,L7A4,01.1.9.4,Ready-made meals,109.8,160.6,0.4627,0.2224,2023-02,13.9,Yes,20
+Pork,Fresh & chilled,L78R,01.1.2.2,Pork,100.3,146.0,0.4556,0.2714,2023-04,13.2,Yes,21
+Petrol,Getting about,L7FP,07.2.2.2,Petrol,105.1,152.8,0.4539,0.4293,2022-07,13.0,Yes,22
+Coffee,Food cupboard,L7A6,01.2.1.1,Coffee,100.3,144.2,0.4377,0.1809,2025-07,11.4,Yes,23
+Fresh fish,Fresh & chilled,L78Y,01.1.3.1,Fresh or chilled fish,107.7,154.1,0.4308,0.214,2023-05,10.7,Yes,24
+Crisps,Food cupboard,L79R,01.1.7.5,Crisps,113.6,161.4,0.4208,0.2014,2023-09,9.7,Yes,25
+Tea,Food cupboard,L7A8,01.2.1.2,Tea,102.4,144.5,0.4111,0.1914,2023-04,8.7,Yes,26
+Takeaways & fast food,Eating out,L7IC,11.1.1.2,Fast food and take away food services,119.3,167.4,0.4032,0.1273,2023-03,7.9,Yes,27
+Butter,Fresh & chilled,L79C,01.1.5.1,Butter,116.5,163.1,0.4,0.297,2022-10,7.6,Yes,28
+Potatoes,Fresh & chilled,L79Q,01.1.7.4,Potatoes,92.6,129.4,0.3974,0.2482,2023-04,7.3,Yes,29
+Cheese,Fresh & chilled,L797,01.1.4.5,Cheese and curd,94.8,132.3,0.3956,0.3519,2023-01,7.1,Yes,30
+Fresh vegetables,Fresh & chilled,L79M,01.1.7.1,Fresh or chilled vegetables other than potatoes and other tubers,100.6,140.2,0.3936,0.2223,2023-04,7.0,Yes,31
+Restaurants & cafes,Eating out,L7I8,11.1.1.1,"Restaurants, cafes and dancing establishments",112.3,154.9,0.3793,0.1107,2023-02,5.5,Yes,32
+Cleaning products,Home,L7F8,05.6.1.1,Cleaning and maintenance products,85.1,114.4,0.3443,0.2148,2023-06,2.0,Yes,33
+Soft drinks,Fresh & chilled,L7AE,01.2.2.2,Soft drinks,114.7,154.1,0.3435,0.1804,2022-12,1.9,Yes,34
+Breakfast cereal,Food cupboard,L78O,01.1.1.7/8,Breakfast cereals and other cereal products,100.3,134.5,0.341,0.1228,2023-05,1.7,Yes,35
+Chicken & poultry,Fresh & chilled,L78U,01.1.2.4,Poultry,88.6,117.3,0.3239,0.1974,2022-11,-0.0,No,36
+Train fares,Getting about,L7FV,07.3.1.1,Passenger transport by train,114.0,149.4,0.3105,0.098,2022-07,-1.4,No,37
+Bread,Fresh & chilled,L78J,01.1.1.3,Bread,106.8,139.8,0.309,0.2083,2023-02,-1.5,No,38
+Rent,Home,D7CE,04.1,ACTUAL RENTS FOR HOUSING,106.3,139.0,0.3076,0.0776,2025-01,-1.6,No,39
+Pet food & products,Family,L7HG,09.3.4.2,Products for pets,101.6,132.8,0.3071,0.1871,2023-04,-1.7,No,40
+Bus & coach fares,Getting about,L7FZ,07.3.2.1,Passenger transport by bus and coach,152.6,192.4,0.2608,0.2111,2021-01,-6.3,No,41
+Fresh fruit,Fresh & chilled,L79G,01.1.6.1,Fresh or chilled fruit,110.2,138.4,0.2559,0.1158,2023-03,-6.8,No,42
+Childcare,Family,L7J2,12.4.0.1,Child care services,116.6,145.6,0.2487,0.0472,2022-09,-7.5,No,43
+Toiletries,Home,L7IQ,12.1.3.2,Articles for personal hygiene and wellness,99.9,120.9,0.2102,0.1189,2023-02,-11.4,No,44
+Rice,Food cupboard,L78H,01.1.1.1,Rice,97.2,115.1,0.1842,0.1616,2023-06,-14.0,No,45

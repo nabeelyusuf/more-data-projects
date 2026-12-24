@@ -1,0 +1,576 @@
+code,constituency,region,country,lat,lon,population,adults_18plus,young_18_24,age_25_49,age_50_64,age_65plus,electorate,valid_votes,turnout_pct,young_share_pct,electors_per_100_adults,group,priority,priority_rank
+E14001063,Aldershot,South East,England,51.2903,-0.7865,124531,98515,9459,46185,22645,20226,78553,48544,61.8,9.6,79.7,"Many young adults, higher turnout",0,
+E14001064,Aldridge-Brownhills,West Midlands,England,52.607,-1.9317,93971,74720,6171,27281,19676,21592,70268,40912,58.22,8.26,94.0,"Fewer young adults, low turnout",0,
+E14001065,Altrincham and Sale West,North West,England,53.3977,-2.3905,102116,77587,6139,31773,19866,19809,74025,51452,69.51,7.91,95.4,"Fewer young adults, higher turnout",0,
+E14001066,Amber Valley,East Midlands,England,53.0428,-1.3977,93258,75627,5821,28608,20408,20790,71546,42531,59.45,7.7,94.6,"Fewer young adults, low turnout",0,
+E14001067,Arundel and South Downs,South East,England,50.958,-0.6158,99148,81548,5575,23470,22759,29744,77969,54740,70.21,6.84,95.6,"Fewer young adults, higher turnout",0,
+E14001068,Ashfield,East Midlands,England,53.1039,-1.2541,97640,77335,6586,30544,20322,19883,68929,39882,57.86,8.52,89.1,"Fewer young adults, low turnout",0,
+E14001069,Ashford,South East,England,51.1434,1.0183,112689,86897,7407,38498,21742,19250,76233,46975,61.62,8.52,87.7,"Fewer young adults, higher turnout",0,
+E14001070,Ashton-under-Lyne,North West,England,53.4859,-2.1122,104543,80492,7882,36006,19613,16991,71002,35461,49.94,9.79,88.2,"Many young adults, low turnout",1,164
+E14001071,Aylesbury,South East,England,51.8399,-0.62,116323,89152,7386,41640,21979,18147,79169,49940,63.08,8.28,88.8,"Fewer young adults, higher turnout",0,
+E14001072,Banbury,South East,England,51.9908,-1.4346,107187,84386,6650,35579,21025,21132,73250,48178,65.77,7.88,86.8,"Fewer young adults, higher turnout",0,
+E14001073,Barking,London,England,51.5393,0.106,142513,101415,13340,56197,21334,10544,79822,36477,45.7,13.15,78.7,"Many young adults, low turnout",1,57
+E14001074,Barnsley North,Yorkshire and The Humber,England,53.5761,-1.4506,107727,85438,7173,35318,22097,20850,78274,36894,47.13,8.4,91.6,"Fewer young adults, low turnout",0,
+E14001075,Barnsley South,Yorkshire and The Humber,England,53.5174,-1.3837,107953,85144,7340,35496,21975,20333,75853,35082,46.25,8.62,89.1,"Fewer young adults, low turnout",0,
+E14001076,Barrow and Furness,North West,England,54.3567,-3.2312,98553,80344,6601,28917,21617,23209,74980,42221,56.31,8.22,93.3,"Fewer young adults, low turnout",0,
+E14001077,Basildon and Billericay,East of England,England,51.6057,0.4401,111391,84204,7798,37839,20119,18448,76873,42124,54.8,9.26,91.3,"Many young adults, low turnout",1,168
+E14001078,Basingstoke,South East,England,51.2481,-1.1558,115085,90594,7583,42957,21786,18268,78487,48989,62.42,8.37,86.6,"Fewer young adults, higher turnout",0,
+E14001079,Bassetlaw,East Midlands,England,53.3606,-0.9944,110743,88570,6746,34212,23566,24046,78161,44878,57.42,7.62,88.2,"Fewer young adults, low turnout",0,
+E14001080,Bath,South West,England,51.395,-2.3683,106548,89272,22949,29946,18244,18133,69662,48130,69.09,25.71,78.0,"Many young adults, higher turnout",0,
+E14001081,Battersea,London,England,51.4664,-0.157,115748,96922,10178,60546,15967,10231,72827,47082,64.65,10.5,75.1,"Many young adults, higher turnout",0,
+E14001082,Beaconsfield,South East,England,51.5594,-0.5848,99305,78364,5666,29769,20914,22015,72751,47726,65.6,7.23,92.8,"Fewer young adults, higher turnout",0,
+E14001083,Beckenham and Penge,London,England,51.4008,-0.0331,109162,86412,6151,41318,21297,17646,77198,52222,67.65,7.12,89.3,"Fewer young adults, higher turnout",0,
+E14001084,Bedford,East of England,England,52.1348,-0.4551,114023,88616,8724,40861,20693,18338,72478,40659,56.1,9.84,81.8,"Many young adults, low turnout",1,139
+E14001085,Bermondsey and Old Southwark,London,England,51.4977,-0.0712,110615,94131,15630,53882,16391,8228,69482,37603,54.12,16.6,73.8,"Many young adults, low turnout",1,43
+E14001086,Bethnal Green and Stepney,London,England,51.5223,-0.0564,134660,108953,21205,63854,15375,8519,81439,46647,57.28,19.46,74.7,"Many young adults, low turnout",1,18
+E14001087,Beverley and Holderness,Yorkshire and The Humber,England,53.7477,-0.1294,91881,76163,5351,23566,21524,25722,71994,44897,62.36,7.03,94.5,"Fewer young adults, higher turnout",0,
+E14001088,Bexhill and Battle,South East,England,50.9381,0.5251,92284,76643,5055,21644,20219,29725,72198,47750,66.14,6.6,94.2,"Fewer young adults, higher turnout",0,
+E14001089,Bexleyheath and Crayford,London,England,51.4624,0.165,103552,79624,7579,35462,19247,17336,70297,43461,61.82,9.52,88.3,"Many young adults, higher turnout",0,
+E14001090,Bicester and Woodstock,South East,England,51.8823,-1.2457,106660,84351,6419,36521,21206,20205,74353,50219,67.54,7.61,88.1,"Fewer young adults, higher turnout",0,
+E14001091,Birkenhead,North West,England,53.3745,-3.0419,109787,86234,8415,35512,22025,20282,78091,43134,55.24,9.76,90.6,"Many young adults, low turnout",1,148
+E14001092,Birmingham Edgbaston,West Midlands,England,52.4534,-1.9575,110141,85337,13821,37577,17586,16353,71787,37428,52.14,16.2,84.1,"Many young adults, low turnout",1,52
+E14001093,Birmingham Erdington,West Midlands,England,52.5319,-1.8456,126168,94704,11553,43333,22275,17543,77463,34137,44.07,12.2,81.8,"Many young adults, low turnout",1,80
+E14001094,Birmingham Hall Green and Moseley,West Midlands,England,52.4405,-1.8764,120469,88865,13021,42691,18454,14699,76936,41606,54.08,14.65,86.6,"Many young adults, low turnout",1,63
+E14001095,Birmingham Hodge Hill and Solihull North,West Midlands,England,52.4888,-1.7971,125440,89672,13193,41326,19603,15550,77737,34136,43.91,14.71,86.7,"Many young adults, low turnout",1,59
+E14001096,Birmingham Ladywood,West Midlands,England,52.4815,-1.8899,166910,126836,32068,66904,18397,9467,83693,36579,43.71,25.28,66.0,"Many young adults, low turnout",1,4
+E14001097,Birmingham Northfield,West Midlands,England,52.4168,-1.9737,109370,82526,8880,35681,19565,18400,74048,37652,50.85,10.76,89.7,"Many young adults, low turnout",1,135
+E14001098,Birmingham Perry Barr,West Midlands,England,52.5246,-1.9127,125283,92028,14542,44097,19541,13848,76350,37476,49.08,15.8,83.0,"Many young adults, low turnout",1,47
+E14001099,Birmingham Selly Oak,West Midlands,England,52.4249,-1.932,109804,87366,20790,33888,16946,15742,75678,38423,50.77,23.8,86.6,"Many young adults, low turnout",1,19
+E14001100,Birmingham Yardley,West Midlands,England,52.4665,-1.8073,117836,85521,12330,40262,18461,14468,73203,36144,49.38,14.42,85.6,"Many young adults, low turnout",1,69
+E14001101,Bishop Auckland,North East,England,54.6608,-1.9504,94708,77341,6815,25444,21406,23676,70745,40427,57.14,8.81,91.5,"Many young adults, low turnout",1,202
+E14001102,Blackburn,North West,England,53.7473,-2.5005,118957,86267,11433,40485,19054,15295,73263,38887,53.08,13.25,84.9,"Many young adults, low turnout",1,84
+E14001103,Blackley and Middleton South,North West,England,53.5247,-2.2117,115363,83992,10013,39144,19399,15436,72303,31340,43.35,11.92,86.1,"Many young adults, low turnout",1,110
+E14001104,Blackpool North and Fleetwood,North West,England,53.8896,-3.0131,97700,80394,6215,25901,21896,26382,73339,41810,57.01,7.73,91.2,"Fewer young adults, low turnout",0,
+E14001105,Blackpool South,North West,England,53.8071,-3.0217,112596,89058,8401,35810,23578,21269,77460,35180,45.42,9.43,87.0,"Many young adults, low turnout",1,149
+E14001106,Blaydon and Consett,North East,England,54.9133,-1.7812,93967,76027,6183,28947,19907,20990,70487,42216,59.89,8.13,92.7,"Fewer young adults, low turnout",0,
+E14001107,Blyth and Ashington,North East,England,55.1531,-1.5688,105952,84532,7437,32377,22138,22580,76595,40401,52.75,8.8,90.6,"Many young adults, low turnout",1,182
+E14001108,Bognor Regis and Littlehampton,South East,England,50.8021,-0.5874,109075,89938,6880,30292,22334,30432,76854,47827,62.23,7.65,85.5,"Fewer young adults, higher turnout",0,
+E14001109,Bolsover,East Midlands,England,53.1968,-1.2872,105119,84877,6616,33390,22793,22078,77207,42434,54.96,7.79,91.0,"Fewer young adults, low turnout",0,
+E14001110,Bolton North East,North West,England,53.5971,-2.4148,119077,90738,9533,38512,21554,21139,80011,43359,54.19,10.51,88.2,"Many young adults, low turnout",1,120
+E14001111,Bolton South and Walkden,North West,England,53.546,-2.3908,130467,94789,11503,45462,20949,16875,79622,36930,46.38,12.14,84.0,"Many young adults, low turnout",1,83
+E14001112,Bolton West,North West,England,53.5692,-2.5318,102636,80076,7012,32313,20385,20366,74933,44598,59.52,8.76,93.6,"Many young adults, low turnout",1,194
+E14001113,Bootle,North West,England,53.4676,-2.997,104269,82060,7439,34739,21389,18493,73037,38880,53.23,9.07,89.0,"Many young adults, low turnout",1,181
+E14001114,Boston and Skegness,East Midlands,England,53.0664,0.079,117686,94916,7244,32353,25750,29569,75811,40455,53.36,7.63,79.9,"Fewer young adults, low turnout",0,
+E14001115,Bournemouth East,South West,England,50.7424,-1.8368,108539,87454,9297,37977,20505,19675,72354,44910,62.07,10.63,82.7,"Many young adults, higher turnout",0,
+E14001116,Bournemouth West,South West,England,50.7454,-1.9033,112281,93325,18225,37165,18286,19649,70259,39418,56.1,19.53,75.3,"Many young adults, low turnout",1,27
+E14001117,Bracknell,South East,England,51.3715,-0.7778,105396,81706,7320,38188,20032,16166,71660,43837,61.17,8.96,87.7,"Many young adults, higher turnout",0,
+E14001118,Bradford East,Yorkshire and The Humber,England,53.7965,-1.7369,123969,88263,12526,43317,19025,13395,75164,37216,49.51,14.19,85.2,"Many young adults, low turnout",1,66
+E14001119,Bradford South,Yorkshire and The Humber,England,53.7598,-1.7612,112212,82672,9203,37496,19724,16249,70999,33042,46.54,11.13,85.9,"Many young adults, low turnout",1,126
+E14001120,Bradford West,Yorkshire and The Humber,England,53.8008,-1.8118,127065,91691,14308,46514,17481,13388,77897,37081,47.6,15.6,85.0,"Many young adults, low turnout",1,49
+E14001121,Braintree,East of England,England,51.9499,0.5429,108544,86660,7181,33217,22974,23288,77673,49028,63.12,8.29,89.6,"Fewer young adults, higher turnout",0,
+E14001122,Brent East,London,England,51.557,-0.2449,137143,106062,13956,51199,24448,16459,77547,37802,48.75,13.16,73.1,"Many young adults, low turnout",1,50
+E14001123,Brent West,London,England,51.56,-0.2985,144844,115964,17979,57860,22158,17967,80027,41376,51.7,15.5,69.0,"Many young adults, low turnout",1,30
+E14001124,Brentford and Isleworth,London,England,51.4758,-0.3437,132350,102570,10162,53181,22741,16486,79423,45254,56.98,9.91,77.4,"Many young adults, low turnout",1,108
+E14001125,Brentwood and Ongar,East of England,England,51.6778,0.2662,100663,79501,6141,32166,20162,21032,75352,48332,64.14,7.72,94.8,"Fewer young adults, higher turnout",0,
+E14001126,Bridgwater,South West,England,51.1288,-3.1069,103600,82668,6693,31632,21122,23221,71571,40129,56.07,8.1,86.6,"Fewer young adults, low turnout",0,
+E14001127,Bridlington and The Wolds,Yorkshire and The Humber,England,54.0023,-0.5494,95271,79601,5075,23535,21651,29340,74438,42937,57.68,6.38,93.5,"Fewer young adults, low turnout",0,
+E14001128,Brigg and Immingham,Yorkshire and The Humber,England,53.5775,-0.4599,93089,75859,5378,25169,21155,24157,73099,42508,58.15,7.09,96.4,"Fewer young adults, low turnout",0,
+E14001129,Brighton Kemptown and Peacehaven,South East,England,50.8242,-0.0907,98152,81651,13459,30706,19642,17844,68784,40686,59.15,16.48,84.2,"Many young adults, low turnout",1,54
+E14001130,Brighton Pavilion,South East,England,50.8524,-0.137,105217,89323,20183,37515,19439,12186,74786,52363,70.02,22.6,83.7,"Many young adults, higher turnout",0,
+E14001131,Bristol Central,South West,England,51.4638,-2.5989,101154,89956,31276,40182,10924,7574,62735,43365,69.12,34.77,69.7,"Many young adults, higher turnout",0,
+E14001132,Bristol East,South West,England,51.4364,-2.5489,114286,91330,11489,48478,17285,14078,75917,46109,60.74,12.58,83.1,"Many young adults, higher turnout",0,
+E14001133,Bristol North East,South West,England,51.4751,-2.5301,102663,81660,10840,38814,16300,15706,70076,41989,59.92,13.27,85.8,"Many young adults, low turnout",1,97
+E14001134,Bristol North West,South West,England,51.5011,-2.649,112745,88805,13888,38624,17901,18392,74869,48464,64.73,15.64,84.3,"Many young adults, higher turnout",0,
+E14001135,Bristol South,South West,England,51.4239,-2.5996,107944,85132,9585,44638,16111,14798,75533,43403,57.46,11.26,88.7,"Many young adults, low turnout",1,119
+E14001136,Broadland and Fakenham,East of England,England,52.7356,1.2377,97108,79645,5487,26037,21616,26505,76863,49513,64.42,6.89,96.5,"Fewer young adults, higher turnout",0,
+E14001137,Bromley and Biggin Hill,London,England,51.3608,0.0226,99266,77448,6122,33502,19688,18136,70713,46788,66.17,7.9,91.3,"Fewer young adults, higher turnout",0,
+E14001138,Bromsgrove,West Midlands,England,52.3617,-2.0038,101685,80792,6091,29624,21415,23662,76468,50405,65.92,7.54,94.6,"Fewer young adults, higher turnout",0,
+E14001139,Broxbourne,East of England,England,51.7409,-0.0347,111302,86225,7911,37108,21482,19724,75210,42952,57.11,9.17,87.2,"Many young adults, low turnout",1,163
+E14001140,Broxtowe,East Midlands,England,52.935,-1.2601,97960,79553,8872,31072,18658,20951,70440,47838,67.91,11.15,88.5,"Many young adults, higher turnout",0,
+E14001141,Buckingham and Bletchley,South East,England,51.9688,-0.8685,110790,84280,7467,36348,20927,19538,74832,47641,63.66,8.86,88.8,"Many young adults, higher turnout",0,
+E14001142,Burnley,North West,England,53.7797,-2.2331,114851,87731,9200,37405,20635,20491,74954,39719,52.99,10.49,85.4,"Many young adults, low turnout",1,127
+E14001143,Burton and Uttoxeter,West Midlands,England,52.9101,-1.9364,118018,91962,8135,39168,23043,21616,77994,45627,58.5,8.85,84.8,"Many young adults, low turnout",1,153
+E14001144,Bury North,North West,England,53.6178,-2.3142,105497,82500,7787,33147,21008,20558,77686,45520,58.59,9.44,94.2,"Many young adults, low turnout",1,170
+E14001145,Bury South,North West,England,53.5451,-2.2881,110558,83096,8584,37397,19173,17942,75326,42214,56.04,10.33,90.6,"Many young adults, low turnout",1,143
+E14001146,Bury St Edmunds and Stowmarket,East of England,England,52.2774,0.8528,108700,87857,6930,33798,21877,25252,78479,50893,64.85,7.89,89.3,"Fewer young adults, higher turnout",0,
+E14001147,Calder Valley,Yorkshire and The Humber,England,53.7205,-2.049,99580,80498,6314,29240,22989,21955,77364,49608,64.12,7.84,96.1,"Fewer young adults, higher turnout",0,
+E14001148,Camborne and Redruth,South West,England,50.2201,-5.2636,102128,81928,7420,29507,21303,23698,74342,47785,64.28,9.06,90.7,"Many young adults, higher turnout",0,
+E14001149,Cambridge,East of England,England,52.1999,0.1238,127325,106392,25504,49802,16951,14135,70321,42100,59.87,23.97,66.1,"Many young adults, low turnout",1,11
+E14001150,Cannock Chase,West Midlands,England,52.7017,-1.9828,104088,83384,6926,33682,21950,20826,76974,42953,55.8,8.31,92.3,"Fewer young adults, low turnout",0,
+E14001151,Canterbury,South East,England,51.273,1.0893,110138,89260,16760,30956,19249,22295,71155,47231,66.38,18.78,79.7,"Many young adults, higher turnout",0,
+E14001152,Carlisle,North West,England,54.9783,-2.8048,107219,86472,7349,33121,22469,23533,77863,45979,59.05,8.5,90.0,"Fewer young adults, low turnout",0,
+E14001153,Carshalton and Wallington,London,England,51.3563,-0.1589,107379,81485,7251,38166,20599,15469,74362,46670,62.76,8.9,91.3,"Many young adults, higher turnout",0,
+E14001154,Castle Point,East of England,England,51.5589,0.5747,92595,74672,5954,26063,18854,23801,71026,40633,57.21,7.97,95.1,"Fewer young adults, low turnout",0,
+E14001155,Central Devon,South West,England,50.7115,-3.7949,97093,79347,5371,25369,22282,26325,75385,53432,70.88,6.77,95.0,"Fewer young adults, higher turnout",0,
+E14001156,Central Suffolk and North Ipswich,East of England,England,52.1709,1.2241,96582,77504,6263,26918,20904,23419,73046,46423,63.55,8.08,94.2,"Fewer young adults, higher turnout",0,
+E14001157,Chatham and Aylesford,South East,England,51.341,0.5084,109309,83173,7790,37703,20180,17500,75109,40845,54.38,9.37,90.3,"Many young adults, low turnout",1,169
+E14001158,Cheadle,North West,England,53.3672,-2.1885,98780,77378,5674,30182,19346,22176,74383,50731,68.2,7.33,96.1,"Fewer young adults, higher turnout",0,
+E14001159,Chelmsford,East of England,England,51.7309,0.4829,111606,87639,8182,40520,20247,18690,76970,50716,65.89,9.34,87.8,"Many young adults, higher turnout",0,
+E14001160,Chelsea and Fulham,London,England,51.4803,-0.2008,122271,102599,13037,51663,21665,16234,78468,47116,60.04,12.71,76.5,"Many young adults, low turnout",1,61
+E14001161,Cheltenham,South West,England,51.8871,-2.0707,102658,82386,8908,34184,19453,19841,76144,49542,65.06,10.81,92.4,"Many young adults, higher turnout",0,
+E14001162,Chesham and Amersham,South East,England,51.6604,-0.6246,101628,78818,5961,29607,21216,22034,74889,54455,72.71,7.56,95.0,"Fewer young adults, higher turnout",0,
+E14001163,Chester North and Neston,North West,England,53.2468,-2.9545,98180,81553,9839,31987,18505,21222,70215,44694,63.65,12.06,86.1,"Many young adults, higher turnout",0,
+E14001164,Chester South and Eddisbury,North West,England,53.1214,-2.6828,98252,79310,5929,26441,22401,24539,74284,52486,70.66,7.48,93.7,"Fewer young adults, higher turnout",0,
+E14001165,Chesterfield,East Midlands,England,53.2479,-1.4005,95716,77708,6001,29931,20239,21537,71645,41555,58.0,7.72,92.2,"Fewer young adults, low turnout",0,
+E14001166,Chichester,South East,England,50.8426,-0.8064,109427,90199,8560,30511,21544,29584,78374,51947,66.28,9.49,86.9,"Many young adults, higher turnout",0,
+E14001167,Chingford and Woodford Green,London,England,51.6193,0.0043,109870,85305,7812,37816,21228,18449,74010,48512,65.55,9.16,86.8,"Many young adults, higher turnout",0,
+E14001168,Chippenham,South West,England,51.4908,-1.9356,101150,81060,7434,31524,21608,20494,74107,49512,66.81,9.17,91.4,"Many young adults, higher turnout",0,
+E14001169,Chipping Barnet,London,England,51.6377,-0.2062,116131,89628,8005,38448,22283,20892,78038,50859,65.17,8.93,87.1,"Many young adults, higher turnout",0,
+E14001170,Chorley,North West,England,53.6684,-2.6148,104093,82840,6653,33279,21767,21141,74801,33964,45.41,8.03,90.3,"Fewer young adults, low turnout",0,
+E14001171,Christchurch,South West,England,50.7943,-1.868,88284,74454,4760,20040,18457,31197,71060,47335,66.61,6.39,95.4,"Fewer young adults, higher turnout",0,
+E14001172,Cities of London and Westminster,London,England,51.5117,-0.1239,131247,115669,17501,57656,23138,17374,73369,39215,53.45,15.13,63.4,"Many young adults, low turnout",1,31
+E14001173,City of Durham,North East,England,54.7552,-1.6129,103412,86973,20326,27775,18474,20398,70583,40627,57.56,23.37,81.2,"Many young adults, low turnout",1,21
+E14001174,Clacton,East of England,England,51.8551,1.15,103017,85445,5807,25103,21794,32741,78245,45958,58.74,6.8,91.6,"Fewer young adults, low turnout",0,
+E14001175,Clapham and Brixton Hill,London,England,51.4586,-0.1295,103651,88413,10328,53402,16086,8597,74159,42741,57.63,11.68,83.9,"Many young adults, low turnout",1,105
+E14001176,Colchester,East of England,England,51.8868,0.9001,119956,92494,11003,44723,19935,16833,78662,44903,57.08,11.9,85.0,"Many young adults, low turnout",1,91
+E14001177,Colne Valley,Yorkshire and The Humber,England,53.5966,-1.8718,95311,76008,6035,28843,20737,20393,72638,46221,63.63,7.94,95.6,"Fewer young adults, higher turnout",0,
+E14001178,Congleton,North West,England,53.1659,-2.2928,96644,77721,5280,28521,20481,23439,74243,50125,67.51,6.79,95.5,"Fewer young adults, higher turnout",0,
+E14001179,Corby and East Northamptonshire,East Midlands,England,52.4736,-0.5424,120984,93009,7542,40061,23995,21411,78770,49589,62.95,8.11,84.7,"Fewer young adults, higher turnout",0,
+E14001180,Coventry East,West Midlands,England,52.4364,-1.4681,125325,92814,11163,44788,20432,16431,75773,37014,48.85,12.03,81.6,"Many young adults, low turnout",1,86
+E14001181,Coventry North West,West Midlands,England,52.4327,-1.5558,111692,86605,9880,39023,19310,18392,75036,42030,56.01,11.41,86.6,"Many young adults, low turnout",1,114
+E14001182,Coventry South,West Midlands,England,52.3928,-1.5373,132009,106046,25955,45755,17859,16477,76232,42731,56.05,24.48,71.9,"Many young adults, low turnout",1,9
+E14001183,Cramlington and Killingworth,North East,England,55.0655,-1.5624,101016,81674,6468,32486,20401,22319,76228,45394,59.55,7.92,93.3,"Fewer young adults, low turnout",0,
+E14001184,Crawley,South East,England,51.1236,-0.1953,124008,94527,8979,47385,21426,16737,75569,45642,60.4,9.5,79.9,"Many young adults, low turnout",1,130
+E14001185,Crewe and Nantwich,North West,England,53.0813,-2.419,117420,93069,7514,40688,23081,21786,78423,47197,60.18,8.07,84.3,"Fewer young adults, low turnout",0,
+E14001186,Croydon East,London,England,51.3616,-0.0443,111995,86481,8808,38390,21851,17432,76595,43779,57.16,10.18,88.6,"Many young adults, low turnout",1,137
+E14001187,Croydon South,London,England,51.3237,-0.1085,105891,82122,6483,37572,19025,19042,74889,49378,65.93,7.89,91.2,"Fewer young adults, higher turnout",0,
+E14001188,Croydon West,London,England,51.382,-0.0975,131983,100449,10873,55297,22099,12180,77891,38122,48.94,10.82,77.5,"Many young adults, low turnout",1,96
+E14001189,Dagenham and Rainham,London,England,51.5279,0.1839,127838,94050,10732,46586,20971,15761,76475,38867,50.82,11.41,81.3,"Many young adults, low turnout",1,99
+E14001190,Darlington,North East,England,54.5622,-1.622,101267,80648,6714,32640,20377,20917,70672,42378,59.96,8.33,87.6,"Fewer young adults, low turnout",0,
+E14001191,Dartford,South East,England,51.4337,0.2453,117149,87121,7262,45499,19346,15014,75426,44488,58.98,8.34,86.6,"Fewer young adults, low turnout",0,
+E14001192,Daventry,East Midlands,England,52.2888,-0.9735,109214,87240,6577,32978,23882,23803,80879,53082,65.63,7.54,92.7,"Fewer young adults, higher turnout",0,
+E14001193,Derby North,East Midlands,England,52.9216,-1.5192,109165,85870,11064,37579,18881,18346,71879,40919,56.93,12.88,83.7,"Many young adults, low turnout",1,88
+E14001194,Derby South,East Midlands,England,52.8941,-1.4624,125397,94141,11615,45525,20550,16451,72944,37399,51.27,12.34,77.5,"Many young adults, low turnout",1,79
+E14001195,Derbyshire Dales,East Midlands,England,53.1001,-1.6883,91388,75715,4955,23492,22461,24807,73324,51272,69.93,6.54,96.8,"Fewer young adults, higher turnout",0,
+E14001196,Dewsbury and Batley,Yorkshire and The Humber,England,53.676,-1.6411,106850,79409,10295,36937,17838,14339,71685,38070,53.11,12.96,90.3,"Many young adults, low turnout",1,106
+E14001197,Didcot and Wantage,South East,England,51.6267,-1.3057,115695,89592,6720,40779,21641,20452,80689,54733,67.83,7.5,90.1,"Fewer young adults, higher turnout",0,
+E14001198,Doncaster Central,Yorkshire and The Humber,England,53.4754,-1.1247,118550,93017,7861,41584,22188,21384,74678,37944,50.81,8.45,80.3,"Fewer young adults, low turnout",0,
+E14001199,Doncaster East and the Isle of Axholme,Yorkshire and The Humber,England,53.5533,-0.8972,96228,76762,5955,28499,20554,21754,70154,39132,55.78,7.76,91.4,"Fewer young adults, low turnout",0,
+E14001200,Doncaster North,Yorkshire and The Humber,England,53.5739,-1.166,99193,77889,6868,30506,20336,20179,69759,31002,44.44,8.82,89.6,"Many young adults, low turnout",1,200
+E14001201,Dorking and Horley,South East,England,51.2053,-0.2947,97333,77415,5534,29265,20610,22006,71645,49965,69.74,7.15,92.5,"Fewer young adults, higher turnout",0,
+E14001202,Dover and Deal,South East,England,51.181,1.2875,105667,84411,6369,30775,21721,25546,76406,47775,62.53,7.55,90.5,"Fewer young adults, higher turnout",0,
+E14001203,Droitwich and Evesham,West Midlands,England,52.1841,-2.0998,106710,86586,6305,31188,23050,26043,76624,49609,64.74,7.28,88.5,"Fewer young adults, higher turnout",0,
+E14001204,Dudley,West Midlands,England,52.52,-2.1067,104687,80226,7863,34631,19625,18107,70151,35796,51.03,9.8,87.4,"Many young adults, low turnout",1,166
+E14001205,Dulwich and West Norwood,London,England,51.4449,-0.0902,105259,84168,8903,44002,19758,11505,74259,45378,61.11,10.58,88.2,"Many young adults, higher turnout",0,
+E14001206,Dunstable and Leighton Buzzard,East of England,England,51.9191,-0.5953,118490,91073,7254,43661,20700,19458,76742,46045,60.0,7.97,84.3,"Fewer young adults, low turnout",0,
+E14001207,Ealing Central and Acton,London,England,51.5162,-0.2725,139040,112341,14030,59225,22912,16174,78436,47769,60.9,12.49,69.8,"Many young adults, higher turnout",0,
+E14001208,Ealing North,London,England,51.5355,-0.3606,134468,103913,12443,49589,24212,17669,74820,43232,57.78,11.97,72.0,"Many young adults, low turnout",1,68
+E14001209,Ealing Southall,London,England,51.5116,-0.3708,132243,103521,13642,50408,22850,16621,78669,46816,59.51,13.18,76.0,"Many young adults, low turnout",1,53
+E14001210,Earley and Woodley,South East,England,51.4226,-0.9386,111218,85002,10602,38765,19368,16267,73548,45914,62.43,12.47,86.5,"Many young adults, higher turnout",0,
+E14001211,Easington,North East,England,54.7759,-1.3558,96193,76949,7493,28902,20438,20116,69395,34324,49.46,9.74,90.2,"Many young adults, low turnout",1,179
+E14001212,East Grinstead and Uckfield,South East,England,51.0396,-0.031,101008,80176,5816,29208,21696,23456,75385,50393,66.85,7.25,94.0,"Fewer young adults, higher turnout",0,
+E14001213,East Ham,London,England,51.5391,0.0557,136432,101513,16829,53645,19686,11353,79219,37892,47.83,16.58,78.0,"Many young adults, low turnout",1,36
+E14001214,East Hampshire,South East,England,51.0718,-1.0393,92992,75295,5249,25102,20922,24022,70659,50006,70.77,6.97,93.8,"Fewer young adults, higher turnout",0,
+E14001215,East Surrey,South East,England,51.231,-0.0577,102392,79781,6340,31314,21192,20935,73307,49196,67.11,7.95,91.9,"Fewer young adults, higher turnout",0,
+E14001216,East Thanet,South East,England,51.3592,1.4018,106234,83895,6834,32314,21217,23530,74927,42713,57.01,8.15,89.3,"Fewer young adults, low turnout",0,
+E14001217,East Wiltshire,South West,England,51.3445,-1.7466,104499,81547,7588,32884,20118,20957,74139,47193,63.65,9.31,90.9,"Many young adults, higher turnout",0,
+E14001218,East Worthing and Shoreham,South East,England,50.8427,-0.3439,100078,80216,6126,29946,21462,22682,74738,49078,65.67,7.64,93.2,"Fewer young adults, higher turnout",0,
+E14001219,Eastbourne,South East,England,50.7739,0.2585,104259,84543,7352,30613,20653,25925,72590,45605,62.83,8.7,85.9,"Fewer young adults, higher turnout",0,
+E14001220,Eastleigh,South East,England,50.9522,-1.3364,96778,76435,6116,31648,18756,19915,69965,46420,66.35,8.0,91.5,"Fewer young adults, higher turnout",0,
+E14001221,Edmonton and Winchmore Hill,London,England,51.6292,-0.0699,125096,94281,10817,41211,23765,18488,75792,41045,54.15,11.47,80.4,"Many young adults, low turnout",1,98
+E14001222,Ellesmere Port and Bromborough,North West,England,53.2919,-2.9406,99518,78741,6695,33247,19799,19000,70799,41964,59.27,8.5,89.9,"Fewer young adults, low turnout",0,
+E14001223,Eltham and Chislehurst,London,England,51.4361,0.0568,113218,87560,8627,40364,20527,18042,73979,45566,61.59,9.85,84.5,"Many young adults, higher turnout",0,
+E14001224,Ely and East Cambridgeshire,East of England,England,52.3579,0.2831,111705,88553,6438,36151,22723,23241,79112,52369,66.2,7.27,89.3,"Fewer young adults, higher turnout",0,
+E14001225,Enfield North,London,England,51.6645,-0.0692,127513,94023,11070,43121,23372,16460,78770,43492,55.21,11.77,83.8,"Many young adults, low turnout",1,87
+E14001226,Epping Forest,East of England,England,51.6773,0.0668,104747,82363,7192,34596,20657,19918,72229,41753,57.81,8.73,87.7,"Fewer young adults, low turnout",0,
+E14001227,Epsom and Ewell,South East,England,51.3225,-0.2891,110835,85900,7336,35446,21926,21192,76513,54525,71.26,8.54,89.1,"Fewer young adults, higher turnout",0,
+E14001228,Erewash,East Midlands,England,52.9368,-1.3038,96711,78030,6705,31685,20121,19519,71501,43006,60.15,8.59,91.6,"Fewer young adults, low turnout",0,
+E14001229,Erith and Thamesmead,London,England,51.4871,0.1244,139591,105630,12458,53845,24863,14464,78740,40379,51.28,11.79,74.5,"Many young adults, low turnout",1,67
+E14001230,Esher and Walton,South East,England,51.3783,-0.3724,105649,80135,5665,34100,21639,18731,74042,53880,72.77,7.07,92.4,"Fewer young adults, higher turnout",0,
+E14001231,Exeter,South West,England,50.7243,-3.5255,105975,90568,25363,32573,16066,16566,67840,40195,59.25,28.0,74.9,"Many young adults, low turnout",1,12
+E14001232,Exmouth and Exeter East,South West,England,50.7234,-3.424,109223,87450,7275,33546,20743,25886,79983,51316,64.16,8.32,91.5,"Fewer young adults, higher turnout",0,
+E14001233,Fareham and Waterlooville,South East,England,50.8838,-1.1121,101183,82461,6274,29650,20996,25541,76947,50123,65.14,7.61,93.3,"Fewer young adults, higher turnout",0,
+E14001234,Farnham and Bordon,South East,England,51.1526,-0.7954,105075,82488,6909,31310,21928,22341,75920,53015,69.83,8.38,92.0,"Fewer young adults, higher turnout",0,
+E14001235,Faversham and Mid Kent,South East,England,51.2847,0.7649,104995,81518,6201,32034,21297,21986,74301,46594,62.71,7.61,91.1,"Fewer young adults, higher turnout",0,
+E14001236,Feltham and Heston,London,England,51.4498,-0.414,140412,107232,13029,53991,23845,16367,76982,38887,50.51,12.15,71.8,"Many young adults, low turnout",1,62
+E14001237,Filton and Bradley Stoke,South West,England,51.5132,-2.5386,117188,92340,14001,42873,19482,15984,77582,50367,64.92,15.16,84.0,"Many young adults, higher turnout",0,
+E14001238,Finchley and Golders Green,London,England,51.586,-0.1944,130032,99817,9329,47299,22682,20507,77500,49289,63.6,9.35,77.6,"Many young adults, higher turnout",0,
+E14001239,Folkestone and Hythe,South East,England,51.0126,0.8915,93782,76239,5698,26697,19731,24113,70056,43246,61.73,7.47,91.9,"Fewer young adults, higher turnout",0,
+E14001240,Forest of Dean,South West,England,51.9068,-2.4322,94516,77112,6169,25319,21264,24360,72857,48091,66.01,8.0,94.5,"Fewer young adults, higher turnout",0,
+E14001241,Frome and East Somerset,South West,England,51.2486,-2.458,94068,74456,6325,26432,20289,21410,71593,46716,65.25,8.49,96.2,"Fewer young adults, higher turnout",0,
+E14001242,Fylde,North West,England,53.7971,-2.9191,101421,84566,5431,26309,23318,29508,77100,47960,62.2,6.42,91.2,"Fewer young adults, higher turnout",0,
+E14001243,Gainsborough,East Midlands,England,53.4004,-0.5077,99208,80628,5657,27196,22256,25519,75836,46685,61.56,7.02,94.1,"Fewer young adults, higher turnout",0,
+E14001244,Gateshead Central and Whickham,North East,England,54.9363,-1.6431,102168,81450,8468,34792,19176,19014,69827,40217,57.6,10.4,85.7,"Many young adults, low turnout",1,146
+E14001245,Gedling,East Midlands,England,52.9935,-1.0959,103187,82659,6282,33293,21388,21696,77006,48722,63.27,7.6,93.2,"Fewer young adults, higher turnout",0,
+E14001246,Gillingham and Rainham,South East,England,51.3625,0.5845,106621,82190,8110,35748,19238,19094,73523,41140,55.96,9.87,89.5,"Many young adults, low turnout",1,157
+E14001247,Glastonbury and Somerton,South West,England,51.0491,-2.6083,94018,76703,5825,24093,20952,25833,73268,47642,65.02,7.59,95.5,"Fewer young adults, higher turnout",0,
+E14001248,Gloucester,South West,England,51.8454,-2.233,122420,95766,10908,42753,22313,19792,79475,45692,57.49,11.39,83.0,"Many young adults, low turnout",1,94
+E14001249,Godalming and Ash,South East,England,51.1782,-0.5951,102165,79711,5863,30533,21004,22311,75816,54696,72.14,7.36,95.1,"Fewer young adults, higher turnout",0,
+E14001250,Goole and Pocklington,Yorkshire and The Humber,England,53.8428,-0.8261,108507,87902,6395,31989,23983,25535,79925,49742,62.24,7.28,90.9,"Fewer young adults, higher turnout",0,
+E14001251,Gorton and Denton,North West,England,53.4461,-2.1195,119094,88189,10956,42238,19692,15303,76524,36560,47.78,12.42,86.8,"Many young adults, low turnout",1,92
+E14001252,Gosport,South East,England,50.8096,-1.172,97447,78822,7182,27913,20196,23531,73261,44277,60.44,9.11,92.9,"Many young adults, low turnout",1,189
+E14001253,Grantham and Bourne,East Midlands,England,52.9033,-0.5171,101886,81544,5736,29660,22147,24001,73285,46125,62.94,7.03,89.9,"Fewer young adults, higher turnout",0,
+E14001254,Gravesham,South East,England,51.3965,0.3987,110671,84017,7877,37139,20281,18720,73094,43232,59.15,9.38,87.0,"Many young adults, low turnout",1,165
+E14001255,Great Grimsby and Cleethorpes,Yorkshire and The Humber,England,53.5624,-0.0859,108309,84487,7618,33706,22015,21148,76157,36619,48.08,9.02,90.1,"Many young adults, low turnout",1,176
+E14001256,Great Yarmouth,East of England,England,52.6844,1.6495,100529,81026,6572,28186,21326,24942,73317,40748,55.58,8.11,90.5,"Fewer young adults, low turnout",0,
+E14001257,Greenwich and Woolwich,London,England,51.484,0.0344,123686,99075,11027,60084,17826,10138,73073,42719,58.46,11.13,73.8,"Many young adults, low turnout",1,89
+E14001258,Guildford,South East,England,51.2728,-0.4634,106711,86658,15820,34519,19120,17199,70662,48294,68.35,18.26,81.5,"Many young adults, higher turnout",0,
+E14001259,Hackney North and Stoke Newington,London,England,51.5635,-0.0698,117415,88501,10956,49372,17421,10752,77812,40959,52.64,12.38,87.9,"Many young adults, low turnout",1,93
+E14001260,Hackney South and Shoreditch,London,England,51.5365,-0.07,117917,98696,12142,59662,17490,9402,78277,41701,53.27,12.3,79.3,"Many young adults, low turnout",1,73
+E14001261,Halesowen,West Midlands,England,52.4571,-2.0577,97115,75564,6903,30903,18430,19328,68549,38578,56.28,9.14,90.7,"Many young adults, low turnout",1,198
+E14001262,Halifax,Yorkshire and The Humber,England,53.7384,-1.8762,111349,85301,8447,36395,21124,19335,77516,40214,51.88,9.9,90.9,"Many young adults, low turnout",1,147
+E14001263,Hamble Valley,South East,England,50.8629,-1.2676,108189,85387,6601,34302,22537,21947,79478,54004,67.95,7.73,93.1,"Fewer young adults, higher turnout",0,
+E14001264,Hammersmith and Chiswick,London,England,51.4931,-0.245,118478,98001,11722,49879,21616,14784,75860,46021,60.67,11.96,77.4,"Many young adults, higher turnout",0,
+E14001265,Hampstead and Highgate,London,England,51.5604,-0.1675,117711,96410,10607,48506,20973,16324,80029,48550,60.67,11.0,83.0,"Many young adults, higher turnout",0,
+E14001266,"Harborough, Oadby and Wigston",East Midlands,England,52.5379,-1.0118,108600,86110,8538,33325,20972,23275,77075,50386,65.37,9.92,89.5,"Many young adults, higher turnout",0,
+E14001267,Harlow,East of England,England,51.7926,0.2026,116250,88424,8006,41253,20806,18359,74683,43357,58.05,9.05,84.5,"Many young adults, low turnout",1,160
+E14001268,Harpenden and Berkhamsted,East of England,England,51.7931,-0.4774,96779,73672,5041,27853,20793,19985,72242,54336,75.21,6.84,98.1,"Fewer young adults, higher turnout",0,
+E14001269,Harrogate and Knaresborough,Yorkshire and The Humber,England,54.0179,-1.4794,105723,84938,6285,31647,22855,24151,77955,52064,66.79,7.4,91.8,"Fewer young adults, higher turnout",0,
+E14001270,Harrow East,London,England,51.611,-0.3151,121718,95682,10043,43909,20539,21191,76513,47777,62.44,10.5,80.0,"Many young adults, higher turnout",0,
+E14001271,Harrow West,London,England,51.5793,-0.3513,127794,98412,10690,51126,20707,15889,79902,45241,56.62,10.86,81.2,"Many young adults, low turnout",1,100
+E14001272,Hartlepool,North East,England,54.6761,-1.2702,98180,77090,7572,29857,20013,19648,71437,35511,49.71,9.82,92.7,"Many young adults, low turnout",1,177
+E14001273,Harwich and North Essex,East of England,England,51.9007,0.9967,102303,83084,7675,28429,21513,25467,76296,48043,62.97,9.24,91.8,"Many young adults, higher turnout",0,
+E14001274,Hastings and Rye,South East,England,50.9202,0.6827,105194,85043,6569,31351,23048,24075,75939,45990,60.56,7.72,89.3,"Fewer young adults, higher turnout",0,
+E14001275,Havant,South East,England,50.8652,-0.9902,97335,77983,6302,27578,20328,23775,72323,42186,58.33,8.08,92.7,"Fewer young adults, low turnout",0,
+E14001276,Hayes and Harlington,London,England,51.4882,-0.4434,141145,107258,14969,56238,22380,13671,74405,38315,51.5,13.96,69.4,"Many young adults, low turnout",1,45
+E14001277,Hazel Grove,North West,England,53.3993,-2.077,96717,77093,5627,29498,19153,22815,72846,45998,63.14,7.3,94.5,"Fewer young adults, higher turnout",0,
+E14001278,Hemel Hempstead,East of England,England,51.7351,-0.4936,108100,83111,7102,39490,19346,17173,71035,44108,62.09,8.55,85.5,"Fewer young adults, higher turnout",0,
+E14001279,Hendon,London,England,51.6019,-0.2393,139299,106695,12316,55790,22133,16456,74865,41256,55.11,11.54,70.2,"Many young adults, low turnout",1,70
+E14001280,Henley and Thame,South East,England,51.6217,-1.0619,98899,79210,5654,28121,21649,23786,73749,53157,72.08,7.14,93.1,"Fewer young adults, higher turnout",0,
+E14001281,Hereford and South Herefordshire,West Midlands,England,51.9742,-2.8344,98282,79592,6102,28893,20920,23677,72203,45572,63.12,7.67,90.7,"Fewer young adults, higher turnout",0,
+E14001282,Herne Bay and Sandwich,South East,England,51.3368,1.2209,102520,84112,6414,27267,21830,28601,77869,48827,62.7,7.63,92.6,"Fewer young adults, higher turnout",0,
+E14001283,Hertford and Stortford,East of England,England,51.8357,0.0901,111685,86954,6547,38654,22255,19498,78915,54009,68.44,7.53,90.8,"Fewer young adults, higher turnout",0,
+E14001284,Hertsmere,East of England,England,51.6849,-0.2696,107865,84012,7242,34983,21021,20766,73465,48007,65.35,8.62,87.4,"Fewer young adults, higher turnout",0,
+E14001285,Hexham,North East,England,55.0754,-2.0902,96315,79469,5474,24722,22064,27209,76431,51828,67.81,6.89,96.2,"Fewer young adults, higher turnout",0,
+E14001286,Heywood and Middleton North,North West,England,53.611,-2.2169,106043,80239,7684,34767,19243,18545,73328,37130,50.64,9.58,91.4,"Many young adults, low turnout",1,173
+E14001287,High Peak,East Midlands,England,53.3856,-1.844,91959,74822,5278,26724,21524,21296,74385,49206,66.15,7.05,99.4,"Fewer young adults, higher turnout",0,
+E14001288,Hinckley and Bosworth,East Midlands,England,52.6148,-1.4144,101237,81674,6067,31398,21562,22647,76438,47799,62.53,7.43,93.6,"Fewer young adults, higher turnout",0,
+E14001289,Hitchin,East of England,England,51.9471,-0.281,105041,81198,6002,36165,20454,18577,75877,52510,69.2,7.39,93.4,"Fewer young adults, higher turnout",0,
+E14001290,Holborn and St Pancras,London,England,51.5352,-0.1336,111853,95699,24294,42444,17061,11900,71300,38602,54.14,25.39,74.5,"Many young adults, low turnout",1,14
+E14001291,Honiton and Sidmouth,South West,England,50.7908,-3.1165,93690,78049,4755,22162,20593,30539,75537,50655,67.06,6.09,96.8,"Fewer young adults, higher turnout",0,
+E14001292,Hornchurch and Upminster,London,England,51.559,0.2631,111519,86270,7893,36735,20465,21177,75438,46911,62.18,9.15,87.4,"Many young adults, higher turnout",0,
+E14001293,Hornsey and Friern Barnet,London,England,51.5888,-0.1294,101598,81298,6961,41023,19639,13675,69885,48642,69.6,8.56,86.0,"Fewer young adults, higher turnout",0,
+E14001294,Horsham,South East,England,51.036,-0.3602,108700,85332,6174,34600,22462,22096,79150,55499,70.12,7.24,92.8,"Fewer young adults, higher turnout",0,
+E14001295,Houghton and Sunderland South,North East,England,54.852,-1.4398,106116,84772,7157,33644,21591,22380,78448,40032,51.03,8.44,92.5,"Fewer young adults, low turnout",0,
+E14001296,Hove and Portslade,South East,England,50.8501,-0.1983,104152,85488,8202,39322,21590,16374,74063,51909,70.09,9.59,86.6,"Many young adults, higher turnout",0,
+E14001297,Huddersfield,Yorkshire and The Humber,England,53.6527,-1.7694,118939,91906,11852,40586,20803,18665,77795,40165,51.63,12.9,84.6,"Many young adults, low turnout",1,77
+E14001298,Huntingdon,East of England,England,52.3493,-0.2348,114378,91183,6852,37785,22962,23584,79074,52040,65.81,7.51,86.7,"Fewer young adults, higher turnout",0,
+E14001299,Hyndburn,North West,England,53.7528,-2.3843,98266,76116,7851,31780,18813,17672,67147,36374,54.17,10.31,88.2,"Many young adults, low turnout",1,167
+E14001300,Ilford North,London,England,51.591,0.0836,124236,94894,11258,46837,20327,16472,78657,46888,59.61,11.86,82.9,"Many young adults, low turnout",1,85
+E14001301,Ilford South,London,England,51.5716,0.1047,138320,101468,14562,54092,19516,13298,80993,41170,50.83,14.35,79.8,"Many young adults, low turnout",1,46
+E14001302,Ipswich,East of England,England,52.0558,1.1667,115126,88789,8662,40691,20440,18996,75396,44071,58.45,9.76,84.9,"Many young adults, low turnout",1,141
+E14001303,Isle of Wight East,South East,England,50.6838,-1.1689,69387,58599,3685,16531,15946,22437,55855,34078,61.01,6.29,95.3,"Fewer young adults, higher turnout",0,
+E14001304,Isle of Wight West,South East,England,50.6716,-1.3921,72273,59710,4140,19562,15702,20306,55406,34290,61.89,6.93,92.8,"Fewer young adults, higher turnout",0,
+E14001305,Islington North,London,England,51.5609,-0.1174,111022,92129,11614,52194,17461,10860,72852,49006,67.27,12.61,79.1,"Many young adults, higher turnout",0,
+E14001306,Islington South and Finsbury,London,England,51.538,-0.1005,121361,103002,16919,56568,17941,11574,74122,42754,57.68,16.43,72.0,"Many young adults, low turnout",1,34
+E14001307,Jarrow and Gateshead East,North East,England,54.9572,-1.5139,96434,76404,6807,30798,19309,19490,70272,36728,52.27,8.91,92.0,"Many young adults, low turnout",1,203
+E14001308,Keighley and Ilkley,Yorkshire and The Humber,England,53.8966,-1.9195,101455,79453,7016,30730,20100,21607,74367,46186,62.11,8.83,93.6,"Many young adults, higher turnout",0,
+E14001309,Kenilworth and Southam,West Midlands,England,52.1579,-1.4966,100362,80467,7065,28612,21198,23592,74923,53320,71.17,8.78,93.1,"Many young adults, higher turnout",0,
+E14001310,Kensington and Bayswater,London,England,51.5041,-0.1923,132388,112085,13845,54001,26064,18175,77306,41908,54.21,12.35,69.0,"Many young adults, low turnout",1,51
+E14001311,Kettering,East Midlands,England,52.4304,-0.7602,115012,89303,7495,38088,22585,21135,79360,50231,63.3,8.39,88.9,"Fewer young adults, higher turnout",0,
+E14001312,Kingston and Surbiton,London,England,51.3875,-0.2872,118904,93982,11644,44834,20769,16735,77353,50664,65.5,12.39,82.3,"Many young adults, higher turnout",0,
+E14001313,Kingston upon Hull East,Yorkshire and The Humber,England,53.7732,-0.2979,104318,79622,7654,34416,19358,18194,70650,29816,42.2,9.61,88.7,"Many young adults, low turnout",1,174
+E14001314,Kingston upon Hull North and Cottingham,Yorkshire and The Humber,England,53.7764,-0.3996,121649,95414,12722,42898,20882,18912,75280,38228,50.78,13.33,78.9,"Many young adults, low turnout",1,65
+E14001315,Kingston upon Hull West and Haltemprice,Yorkshire and The Humber,England,53.742,-0.4024,109659,87181,7419,37221,21141,21400,73252,38178,52.12,8.51,84.0,"Fewer young adults, low turnout",0,
+E14001316,Kingswinford and South Staffordshire,West Midlands,England,52.5403,-2.2292,90820,74662,5420,24844,19637,24761,71645,45180,63.06,7.26,96.0,"Fewer young adults, higher turnout",0,
+E14001317,Knowsley,North West,England,53.46,-2.8551,99058,76827,7339,33518,19083,16887,71964,36047,50.09,9.55,93.7,"Many young adults, low turnout",1,185
+E14001318,Lancaster and Wyre,North West,England,53.9519,-2.7787,100770,83410,16352,27429,18970,20659,74760,43008,57.53,19.6,89.6,"Many young adults, low turnout",1,39
+E14001319,Leeds Central and Headingley,Yorkshire and The Humber,England,53.8267,-1.5962,115823,102319,46687,38105,9588,7939,70554,31595,44.78,45.63,69.0,"Many young adults, low turnout",1,1
+E14001320,Leeds East,Yorkshire and The Humber,England,53.7926,-1.4021,118364,89435,10442,40021,20435,18537,76207,39388,51.69,11.68,85.2,"Many young adults, low turnout",1,103
+E14001321,Leeds North East,Yorkshire and The Humber,England,53.8449,-1.5311,98263,76360,7100,35006,17396,16858,70178,45167,64.36,9.3,91.9,"Many young adults, higher turnout",0,
+E14001322,Leeds North West,Yorkshire and The Humber,England,53.8728,-1.6808,95167,75560,6528,29485,18236,21311,71592,49777,69.53,8.64,94.7,"Fewer young adults, higher turnout",0,
+E14001323,Leeds South,Yorkshire and The Humber,England,53.7742,-1.5327,132173,99392,14376,52182,19564,13270,75953,31678,41.71,14.46,76.4,"Many young adults, low turnout",1,48
+E14001324,Leeds South West and Morley,Yorkshire and The Humber,England,53.7508,-1.6205,98405,77909,7140,33747,19942,17080,71854,40209,55.96,9.16,92.2,"Many young adults, low turnout",1,190
+E14001325,Leeds West and Pudsey,Yorkshire and The Humber,England,53.8107,-1.653,102721,80054,7975,37990,18184,15905,70069,38494,54.94,9.96,87.5,"Many young adults, low turnout",1,161
+E14001326,Leicester East,East Midlands,England,52.6459,-1.0899,127904,97447,13805,44484,20932,18226,76560,46714,61.02,14.17,78.6,"Many young adults, higher turnout",0,
+E14001327,Leicester South,East Midlands,England,52.6177,-1.1147,124777,97893,24094,43253,17337,13209,70867,41837,59.04,24.61,72.4,"Many young adults, low turnout",1,15
+E14001328,Leicester West,East Midlands,England,52.6498,-1.1704,135667,102245,16544,50136,20377,15188,74102,35397,47.77,16.18,72.5,"Many young adults, low turnout",1,38
+E14001329,Leigh and Atherton,North West,England,53.4925,-2.5335,115520,90953,7835,39408,22652,21058,79978,41170,51.48,8.61,87.9,"Fewer young adults, low turnout",0,
+E14001330,Lewes,South East,England,50.8317,0.1692,97384,79928,5843,25147,20941,27997,76166,53173,69.81,7.31,95.3,"Fewer young adults, higher turnout",0,
+E14001331,Lewisham East,London,England,51.4372,-0.0002,117847,91524,9247,46089,22122,14066,73380,40637,55.38,10.1,80.2,"Many young adults, low turnout",1,124
+E14001332,Lewisham North,London,England,51.4715,-0.0357,117247,95896,11789,55369,19313,9425,74205,44167,59.52,12.29,77.4,"Many young adults, low turnout",1,78
+E14001333,Lewisham West and East Dulwich,London,England,51.4427,-0.0561,99311,78120,6471,43269,17470,10910,69386,46414,66.89,8.28,88.8,"Fewer young adults, higher turnout",0,
+E14001334,Leyton and Wanstead,London,England,51.5743,0.0173,116726,91274,8518,50358,19059,13339,71491,43732,61.17,9.33,78.3,"Many young adults, higher turnout",0,
+E14001335,Lichfield,West Midlands,England,52.755,-1.8203,101003,81630,5910,29411,21721,24588,76118,49104,64.51,7.24,93.2,"Fewer young adults, higher turnout",0,
+E14001336,Lincoln,East Midlands,England,53.2202,-0.5716,119443,97646,19107,39955,19687,18897,72315,42160,58.3,19.57,74.1,"Many young adults, low turnout",1,23
+E14001337,Liverpool Garston,North West,England,53.3663,-2.8713,94876,74804,7244,29261,18292,20007,69282,41993,60.61,9.68,92.6,"Many young adults, higher turnout",0,
+E14001338,Liverpool Riverside,North West,England,53.4102,-2.9738,131612,111309,33931,48626,16045,12707,71380,32381,45.36,30.48,64.1,"Many young adults, low turnout",1,3
+E14001339,Liverpool Walton,North West,England,53.4614,-2.9318,102441,79441,8965,33617,19667,17192,69317,36886,53.21,11.29,87.3,"Many young adults, low turnout",1,131
+E14001340,Liverpool Wavertree,North West,England,53.3845,-2.9219,107913,88698,20617,36206,16349,15526,70581,39815,56.41,23.24,79.6,"Many young adults, low turnout",1,20
+E14001341,Liverpool West Derby,North West,England,53.4266,-2.9001,101144,79495,8509,33577,19379,18030,69934,38006,54.35,10.7,88.0,"Many young adults, low turnout",1,144
+E14001342,Loughborough,East Midlands,England,52.7742,-1.2019,103234,84946,18620,30363,17773,18190,68961,42259,61.28,21.92,81.2,"Many young adults, higher turnout",0,
+E14001343,Louth and Horncastle,East Midlands,England,53.3204,0.0043,98577,82557,5310,22798,23215,31234,76880,46479,60.46,6.43,93.1,"Fewer young adults, higher turnout",0,
+E14001344,Lowestoft,East of England,England,52.5253,1.6626,95463,77684,5963,25994,19924,25803,74332,41824,56.27,7.68,95.7,"Fewer young adults, low turnout",0,
+E14001345,Luton North,East of England,England,51.9076,-0.4316,119593,88093,10393,40884,19872,16944,74866,38745,51.75,11.8,85.0,"Many young adults, low turnout",1,104
+E14001346,Luton South and South Bedfordshire,East of England,England,51.8547,-0.4065,134115,100658,13088,53625,19777,14168,77312,38382,49.65,13.0,76.8,"Many young adults, low turnout",1,60
+E14001347,Macclesfield,North West,England,53.2696,-2.1425,98756,80322,5184,29394,21555,24189,76416,52792,69.09,6.45,95.1,"Fewer young adults, higher turnout",0,
+E14001348,Maidenhead,South East,England,51.5009,-0.7416,110380,85995,6412,37621,21605,20357,75687,50329,66.5,7.46,88.0,"Fewer young adults, higher turnout",0,
+E14001349,Maidstone and Malling,South East,England,51.279,0.4638,115913,90078,7700,41827,21290,19261,76449,46389,60.68,8.55,84.9,"Fewer young adults, higher turnout",0,
+E14001350,Makerfield,North West,England,53.5213,-2.6291,105450,84263,7446,32928,21902,21987,76641,40263,52.53,8.84,91.0,"Many young adults, low turnout",1,180
+E14001351,Maldon,East of England,England,51.6839,0.689,103246,83819,6432,28812,22585,25990,78282,49841,63.67,7.67,93.4,"Fewer young adults, higher turnout",0,
+E14001352,Manchester Central,North West,England,53.4949,-2.1761,138945,113539,25691,59836,16926,11086,85204,39725,46.62,22.63,75.0,"Many young adults, low turnout",1,10
+E14001353,Manchester Rusholme,North West,England,53.4574,-2.2317,120950,97487,35639,42403,12684,6761,72608,29033,39.99,36.56,74.5,"Many young adults, low turnout",1,2
+E14001354,Manchester Withington,North West,England,53.4257,-2.2508,92760,76649,15992,36226,13641,10790,70555,41731,59.15,20.86,92.0,"Many young adults, low turnout",1,41
+E14001355,Mansfield,East Midlands,England,53.1694,-1.1683,106964,84627,6681,34355,21984,21607,74535,41087,55.12,7.89,88.1,"Fewer young adults, low turnout",0,
+E14001356,Melksham and Devizes,South West,England,51.3525,-2.0417,95301,77304,5362,25844,21298,24800,73482,51203,69.68,6.94,95.1,"Fewer young adults, higher turnout",0,
+E14001357,Melton and Syston,East Midlands,England,52.7827,-0.8938,97716,78386,6356,28374,21149,22507,74316,45986,61.88,8.11,94.8,"Fewer young adults, higher turnout",0,
+E14001358,Meriden and Solihull East,West Midlands,England,52.4213,-1.7031,100784,78240,6847,29495,20154,21744,73659,44035,59.78,8.75,94.1,"Many young adults, low turnout",1,201
+E14001359,Mid Bedfordshire,East of England,England,52.0125,-0.4992,107279,83028,6873,35497,21086,19572,75457,49621,65.76,8.28,90.9,"Fewer young adults, higher turnout",0,
+E14001360,Mid Buckinghamshire,South East,England,51.7898,-0.9495,103361,80393,5915,30843,21428,22207,75622,53951,71.34,7.36,94.1,"Fewer young adults, higher turnout",0,
+E14001361,Mid Cheshire,North West,England,53.2143,-2.5157,98761,78222,6436,32231,21262,18293,70384,41509,58.98,8.23,90.0,"Fewer young adults, low turnout",0,
+E14001362,Mid Derbyshire,East Midlands,England,52.9717,-1.4488,88822,72251,5621,24925,19801,21904,69917,47543,68.0,7.78,96.8,"Fewer young adults, higher turnout",0,
+E14001363,Mid Dorset and North Poole,South West,England,50.7663,-2.0576,97747,79121,5885,25841,20744,26651,75294,49514,65.76,7.44,95.2,"Fewer young adults, higher turnout",0,
+E14001364,Mid Leicestershire,East Midlands,England,52.6767,-1.2307,104533,82840,6782,32608,20971,22479,75924,48050,63.29,8.19,91.7,"Fewer young adults, higher turnout",0,
+E14001365,Mid Norfolk,East of England,England,52.6389,0.9002,99573,81365,5807,27203,21748,26607,75238,45897,61.0,7.14,92.5,"Fewer young adults, higher turnout",0,
+E14001366,Mid Sussex,South East,England,50.9582,-0.1525,103756,80653,5691,33542,20496,20924,75969,53328,70.2,7.06,94.2,"Fewer young adults, higher turnout",0,
+E14001367,Middlesbrough and Thornaby East,North East,England,54.5592,-1.2417,121218,92624,11881,44505,18802,17436,75123,34407,45.8,12.83,81.1,"Many young adults, low turnout",1,76
+E14001368,Middlesbrough South and East Cleveland,North East,England,54.5389,-0.9951,96154,76768,6416,28089,19634,22629,70331,38035,54.08,8.36,91.6,"Fewer young adults, low turnout",0,
+E14001369,Milton Keynes Central,South East,England,52.0191,-0.7363,136669,103003,9822,54237,23577,15367,81078,47729,58.87,9.54,78.7,"Many young adults, low turnout",1,116
+E14001370,Milton Keynes North,South East,England,52.1056,-0.7347,104281,79972,6288,36236,18585,18863,70709,45977,65.02,7.86,88.4,"Fewer young adults, higher turnout",0,
+E14001371,Mitcham and Morden,London,England,51.4017,-0.1609,126180,98551,9977,50149,22654,15771,77282,45255,58.56,10.12,78.4,"Many young adults, low turnout",1,112
+E14001372,Morecambe and Lunesdale,North West,England,54.1482,-2.6178,99811,81067,7263,24989,21762,27053,76424,48059,62.88,8.96,94.3,"Many young adults, higher turnout",0,
+E14001373,New Forest East,South East,England,50.8444,-1.5016,91095,74295,5306,24047,20348,24594,70618,45230,64.05,7.14,95.1,"Fewer young adults, higher turnout",0,
+E14001374,New Forest West,South East,England,50.872,-1.7407,85021,71853,4454,19228,18739,29432,68644,46337,67.5,6.2,95.5,"Fewer young adults, higher turnout",0,
+E14001375,Newark,East Midlands,England,53.1438,-0.8595,109963,88795,6882,31416,23755,26742,79783,53459,67.01,7.75,89.9,"Fewer young adults, higher turnout",0,
+E14001376,Newbury,South East,England,51.4568,-1.3982,100351,78925,6100,32347,20746,19732,71982,48930,67.98,7.73,91.2,"Fewer young adults, higher turnout",0,
+E14001377,Newcastle upon Tyne Central and West,North East,England,54.9858,-1.6752,140482,111125,23588,47479,20835,19223,76822,41355,53.83,21.23,69.1,"Many young adults, low turnout",1,16
+E14001378,Newcastle upon Tyne East and Wallsend,North East,England,54.9888,-1.544,120018,98392,18164,41338,20117,18773,76245,42321,55.51,18.46,77.5,"Many young adults, low turnout",1,29
+E14001379,Newcastle upon Tyne North,North East,England,55.0101,-1.6193,112244,91887,18736,35499,18216,19436,74768,48617,65.02,20.39,81.4,"Many young adults, higher turnout",0,
+E14001380,Newcastle-under-Lyme,West Midlands,England,53.0292,-2.2933,96580,78686,11517,28885,18521,19763,67815,39618,58.42,14.64,86.2,"Many young adults, low turnout",1,82
+E14001381,Newton Abbot,South West,England,50.5584,-3.5694,94947,78525,5261,25929,20923,26412,73885,47992,64.95,6.7,94.1,"Fewer young adults, higher turnout",0,
+E14001382,Newton Aycliffe and Spennymoor,North East,England,54.6721,-1.5048,98579,78817,7424,29458,20847,21088,72215,39846,55.18,9.42,91.6,"Many young adults, low turnout",1,183
+E14001383,Normanton and Hemsworth,Yorkshire and The Humber,England,53.6431,-1.3633,106733,84295,7002,33852,21989,21452,75645,36349,48.05,8.31,89.7,"Fewer young adults, low turnout",0,
+E14001384,North Bedfordshire,East of England,England,52.1814,-0.4483,108198,84817,6604,34706,22198,21309,78850,51561,65.39,7.79,93.0,"Fewer young adults, higher turnout",0,
+E14001385,North Cornwall,South West,England,50.5789,-4.6564,100832,81995,5813,26368,22360,27454,76741,51245,66.78,7.09,93.6,"Fewer young adults, higher turnout",0,
+E14001386,North Cotswolds,South West,England,51.8253,-1.9889,97068,77754,5405,27510,20804,24035,73203,50229,68.62,6.95,94.1,"Fewer young adults, higher turnout",0,
+E14001387,North Devon,South West,England,51.0762,-3.9269,101222,82446,6094,27248,22303,26801,79079,51417,65.02,7.39,95.9,"Fewer young adults, higher turnout",0,
+E14001388,North Dorset,South West,England,50.8961,-2.1221,95740,78048,5556,24377,21147,26968,72690,49683,68.35,7.12,93.1,"Fewer young adults, higher turnout",0,
+E14001389,North Durham,North East,England,54.8399,-1.6445,97555,79111,7059,28391,21417,22244,73226,41565,56.76,8.92,92.6,"Many young adults, low turnout",1,192
+E14001390,North East Cambridgeshire,East of England,England,52.5354,0.0089,104896,84176,6393,31375,21900,24508,71511,39176,54.78,7.59,85.0,"Fewer young adults, low turnout",0,
+E14001391,North East Derbyshire,East Midlands,England,53.1891,-1.4422,95629,77771,5627,27657,20726,23761,73234,45866,62.63,7.24,94.2,"Fewer young adults, higher turnout",0,
+E14001392,North East Hampshire,South East,England,51.2796,-0.9548,104791,82629,6137,32197,22446,21849,76923,55560,72.23,7.43,93.1,"Fewer young adults, higher turnout",0,
+E14001393,North East Hertfordshire,East of England,England,51.9322,-0.0664,105503,83307,6215,32845,21754,22493,77697,52520,67.6,7.46,93.3,"Fewer young adults, higher turnout",0,
+E14001394,North East Somerset and Hanham,South West,England,51.3755,-2.5418,97419,78205,7618,28926,19342,22319,73889,51125,69.19,9.74,94.5,"Many young adults, higher turnout",0,
+E14001395,North Herefordshire,West Midlands,England,52.1581,-2.75,92765,77016,4915,23202,21060,27839,72797,50362,69.18,6.38,94.5,"Fewer young adults, higher turnout",0,
+E14001396,North Norfolk,East of England,England,52.8289,1.3152,86929,74195,4298,18976,19721,31200,71438,47043,65.85,5.79,96.3,"Fewer young adults, higher turnout",0,
+E14001397,North Northumberland,North East,England,55.4706,-1.9317,93814,78974,4894,22890,22150,29040,74190,48843,65.84,6.2,93.9,"Fewer young adults, higher turnout",0,
+E14001398,North Shropshire,West Midlands,England,52.8649,-2.8937,103257,83869,6470,27440,23461,26498,77573,49594,63.93,7.71,92.5,"Fewer young adults, higher turnout",0,
+E14001399,North Somerset,South West,England,51.4211,-2.7383,95778,77001,5433,26603,19976,24989,74426,53766,72.24,7.06,96.7,"Fewer young adults, higher turnout",0,
+E14001400,North Warwickshire and Bedworth,West Midlands,England,52.5614,-1.6373,96900,77227,6454,29581,20306,20886,69752,40940,58.69,8.36,90.3,"Fewer young adults, low turnout",0,
+E14001401,North West Cambridgeshire,East of England,England,52.5436,-0.2957,120838,91267,7825,42512,21948,18982,75915,44424,58.52,8.57,83.2,"Fewer young adults, low turnout",0,
+E14001402,North West Essex,East of England,England,51.9283,0.3236,110257,85676,6777,33793,22629,22477,79698,54386,68.24,7.91,93.0,"Fewer young adults, higher turnout",0,
+E14001403,North West Hampshire,South East,England,51.2791,-1.3697,112627,87936,6785,38932,22251,19968,78629,50823,64.64,7.72,89.4,"Fewer young adults, higher turnout",0,
+E14001404,North West Leicestershire,East Midlands,England,52.7459,-1.4047,106245,85098,7426,34116,22204,21352,77750,48572,62.47,8.73,91.4,"Fewer young adults, higher turnout",0,
+E14001405,North West Norfolk,East of England,England,52.8341,0.5882,103364,84450,5966,28417,21988,28079,74415,44566,59.89,7.06,88.1,"Fewer young adults, low turnout",0,
+E14001406,Northampton North,East Midlands,England,52.2562,-0.8882,133743,103841,12150,50592,22543,18556,75575,41813,55.33,11.7,72.8,"Many young adults, low turnout",1,72
+E14001407,Northampton South,East Midlands,England,52.2168,-0.8817,114719,87553,9186,40144,20537,17686,70393,43904,62.37,10.49,80.4,"Many young adults, higher turnout",0,
+E14001408,Norwich North,East of England,England,52.6625,1.2963,101920,82341,7243,35106,19445,20547,73717,45765,62.08,8.8,89.5,"Many young adults, higher turnout",0,
+E14001409,Norwich South,East of England,England,52.6248,1.2671,108798,90683,18984,37511,16597,17591,76296,45095,59.11,20.93,84.1,"Many young adults, low turnout",1,24
+E14001410,Nottingham East,East Midlands,England,52.967,-1.1349,125727,101711,28564,44434,16941,11772,69395,36401,52.45,28.08,68.2,"Many young adults, low turnout",1,7
+E14001411,Nottingham North and Kimberley,East Midlands,England,52.9941,-1.2143,109887,82681,9288,35776,20342,17275,73768,35007,47.46,11.23,89.2,"Many young adults, low turnout",1,122
+E14001412,Nottingham South,East Midlands,England,52.9369,-1.1843,112068,91398,31437,31193,14781,13987,64255,32879,51.17,34.4,70.3,"Many young adults, low turnout",1,5
+E14001413,Nuneaton,West Midlands,England,52.5265,-1.5342,105402,81897,7006,35927,20231,18733,71843,41213,57.37,8.55,87.7,"Fewer young adults, low turnout",0,
+E14001414,Old Bexley and Sidcup,London,England,51.4423,0.1281,103301,81180,7772,34048,19683,19677,73198,47633,65.07,9.57,90.2,"Many young adults, higher turnout",0,
+E14001415,Oldham East and Saddleworth,North West,England,53.5703,-2.018,112010,83631,8911,35494,20327,18899,73460,40065,54.54,10.66,87.8,"Many young adults, low turnout",1,133
+E14001416,"Oldham West, Chadderton and Royton",North West,England,53.5502,-2.1391,117632,86540,11020,39769,19212,16539,76031,38573,50.73,12.73,87.9,"Many young adults, low turnout",1,90
+E14001417,Orpington,London,England,51.3671,0.1004,99505,76846,6377,31629,19610,19230,71284,46073,64.63,8.3,92.8,"Fewer young adults, higher turnout",0,
+E14001418,Ossett and Denby Dale,Yorkshire and The Humber,England,53.6296,-1.5533,94656,76571,6193,27669,20570,22139,72312,43873,60.67,8.09,94.4,"Fewer young adults, higher turnout",0,
+E14001419,Oxford East,South East,England,51.7417,-1.2218,120232,96417,18217,45344,18507,14349,71845,39341,54.76,18.89,74.5,"Many young adults, low turnout",1,28
+E14001420,Oxford West and Abingdon,South East,England,51.7224,-1.2969,109402,89628,19024,33849,17725,19030,69851,45998,65.85,21.23,77.9,"Many young adults, higher turnout",0,
+E14001421,Peckham,London,England,51.4772,-0.0693,111865,91484,13309,49437,18716,10022,72127,38797,53.79,14.55,78.8,"Many young adults, low turnout",1,58
+E14001422,Pendle and Clitheroe,North West,England,53.8726,-2.2489,114372,88695,8224,35106,22469,22896,78796,46754,59.34,9.27,88.8,"Many young adults, low turnout",1,151
+E14001423,Penistone and Stocksbridge,Yorkshire and The Humber,England,53.5123,-1.6533,90420,74171,5758,25281,19974,23158,70435,43965,62.42,7.76,95.0,"Fewer young adults, higher turnout",0,
+E14001424,Penrith and Solway,North West,England,54.7084,-2.6372,99608,82393,5567,26130,23473,27223,77935,49281,63.23,6.76,94.6,"Fewer young adults, higher turnout",0,
+E14001425,Peterborough,East of England,England,52.6172,-0.1573,132644,98383,10245,46896,21727,19515,73378,41872,57.06,10.41,74.6,"Many young adults, low turnout",1,107
+E14001426,Plymouth Moor View,South West,England,50.4146,-4.1388,101837,79920,8084,31598,19300,20938,74724,42856,57.35,10.12,93.5,"Many young adults, low turnout",1,158
+E14001427,Plymouth Sutton and Devonport,South West,England,50.3798,-4.1444,113420,94199,18368,40782,18910,16139,75313,42095,55.89,19.5,80.0,"Many young adults, low turnout",1,26
+E14001428,"Pontefract, Castleford and Knottingley",Yorkshire and The Humber,England,53.6936,-1.29,105210,82751,6846,35857,20965,19083,74618,35957,48.19,8.27,90.2,"Fewer young adults, low turnout",0,
+E14001429,Poole,South West,England,50.7186,-1.9482,99397,80515,6301,30850,20108,23256,72509,44495,61.36,7.83,90.1,"Fewer young adults, higher turnout",0,
+E14001430,Poplar and Limehouse,London,England,51.5059,-0.0166,149371,121006,19959,77352,16041,7654,84116,43051,51.18,16.49,69.5,"Many young adults, low turnout",1,22
+E14001431,Portsmouth North,South East,England,50.8429,-1.0629,103518,80889,8300,35793,19444,17352,70446,41593,59.04,10.26,87.1,"Many young adults, low turnout",1,150
+E14001432,Portsmouth South,South East,England,50.7948,-1.0732,110803,90376,18435,40287,17046,14608,73711,38928,52.81,20.4,81.6,"Many young adults, low turnout",1,25
+E14001433,Preston,North West,England,53.7738,-2.7095,124602,96913,16129,44727,20329,15728,77400,39993,51.67,16.64,79.9,"Many young adults, low turnout",1,40
+E14001434,Putney,London,England,51.4524,-0.2234,113653,92542,9589,52597,17730,12626,72686,49295,67.82,10.36,78.5,"Many young adults, higher turnout",0,
+E14001435,Queen's Park and Maida Vale,London,England,51.5312,-0.2084,124662,100878,12979,49897,23941,14061,75558,38343,50.75,12.87,74.9,"Many young adults, low turnout",1,64
+E14001436,Rawmarsh and Conisbrough,Yorkshire and The Humber,England,53.4618,-1.2261,96470,76212,6645,30396,19837,19334,69133,33904,49.04,8.72,90.7,"Fewer young adults, low turnout",0,
+E14001437,Rayleigh and Wickford,East of England,England,51.6037,0.6057,99804,79831,6538,29767,20775,22751,76576,47978,62.65,8.19,95.9,"Fewer young adults, higher turnout",0,
+E14001438,Reading Central,South East,England,51.4601,-0.9791,122660,97701,14400,50926,18456,13919,73600,45291,61.54,14.74,75.3,"Many young adults, higher turnout",0,
+E14001439,Reading West and Mid Berkshire,South East,England,51.4471,-1.1687,97093,75432,6402,29949,19916,19165,68781,46551,67.68,8.49,91.2,"Fewer young adults, higher turnout",0,
+E14001440,Redcar,North East,England,54.5857,-1.07,95623,76421,6504,27224,20450,22243,70241,38209,54.4,8.51,91.9,"Fewer young adults, low turnout",0,
+E14001441,Redditch,West Midlands,England,52.2305,-1.9903,99868,78878,6488,32845,19300,20245,71042,42375,59.65,8.23,90.1,"Fewer young adults, low turnout",0,
+E14001442,Reigate,South East,England,51.2723,-0.2073,113609,88528,6864,37994,22064,21606,77102,53161,68.95,7.75,87.1,"Fewer young adults, higher turnout",0,
+E14001443,Ribble Valley,North West,England,53.8954,-2.5058,108574,86908,7085,32418,23358,24047,80484,52023,64.64,8.15,92.6,"Fewer young adults, higher turnout",0,
+E14001444,Richmond and Northallerton,Yorkshire and The Humber,England,54.3575,-1.8048,94693,78590,6680,24448,21471,25991,73886,48526,65.68,8.5,94.0,"Fewer young adults, higher turnout",0,
+E14001445,Richmond Park,London,England,51.4458,-0.277,112235,86623,6802,38516,22877,18428,74988,52205,69.62,7.85,86.6,"Fewer young adults, higher turnout",0,
+E14001446,Rochdale,North West,England,53.6341,-2.1058,108019,80446,9229,36426,18947,15844,72507,39688,54.74,11.47,90.1,"Many young adults, low turnout",1,125
+E14001447,Rochester and Strood,South East,England,51.4477,0.5632,109506,83910,7771,38535,20249,17355,74257,42598,57.37,9.26,88.5,"Many young adults, low turnout",1,171
+E14001448,Romford,London,England,51.5945,0.1845,114165,87830,8182,41472,19464,18712,72928,44047,60.4,9.32,83.0,"Many young adults, low turnout",1,152
+E14001449,Romsey and Southampton North,South East,England,51.0685,-1.5028,103718,85075,12160,28920,19876,24119,71871,50027,69.61,14.29,84.5,"Many young adults, higher turnout",0,
+E14001450,Rossendale and Darwen,North West,England,53.6843,-2.4186,104420,82452,7179,33054,22312,19907,74440,44618,59.94,8.71,90.3,"Fewer young adults, low turnout",0,
+E14001451,Rother Valley,Yorkshire and The Humber,England,53.3682,-1.2392,94085,74903,6196,27721,19572,21414,69459,41608,59.9,8.27,92.7,"Fewer young adults, low turnout",0,
+E14001452,Rotherham,Yorkshire and The Humber,England,53.4053,-1.3565,114818,88579,8807,38944,21541,19287,75929,36932,48.64,9.94,85.7,"Many young adults, low turnout",1,138
+E14001453,Rugby,West Midlands,England,52.428,-1.3211,116998,90783,7341,40568,21866,21008,74901,49004,65.43,8.09,82.5,"Fewer young adults, higher turnout",0,
+E14001454,"Ruislip, Northwood and Pinner",London,England,51.5984,-0.4345,101288,79827,6403,33248,18791,21385,71683,47091,65.69,8.02,89.8,"Fewer young adults, higher turnout",0,
+E14001455,Runcorn and Helsby,North West,England,53.2791,-2.7682,95187,75989,6732,29165,19736,20356,70801,42235,59.65,8.86,93.2,"Many young adults, low turnout",1,207
+E14001456,Runnymede and Weybridge,South East,England,51.3696,-0.5095,109665,86177,8448,35493,21924,20312,73610,48253,65.55,9.8,85.4,"Many young adults, higher turnout",0,
+E14001457,Rushcliffe,East Midlands,England,52.8738,-1.0986,106531,84674,7585,32637,21279,23173,79160,57744,72.95,8.96,93.5,"Many young adults, higher turnout",0,
+E14001458,Rutland and Stamford,East Midlands,England,52.6993,-0.5523,96350,77845,5672,26329,21106,24738,71763,48577,67.69,7.29,92.2,"Fewer young adults, higher turnout",0,
+E14001459,Salford,North West,England,53.4937,-2.2997,138841,113004,21809,62167,16334,12694,83633,39704,47.47,19.3,74.0,"Many young adults, low turnout",1,17
+E14001460,Salisbury,South West,England,51.0742,-1.917,94654,76629,5272,27291,20066,24000,71802,50173,69.88,6.88,93.7,"Fewer young adults, higher turnout",0,
+E14001461,Scarborough and Whitby,Yorkshire and The Humber,England,54.4432,-0.6789,98856,81384,5995,26368,22018,27003,74544,44221,59.32,7.37,91.6,"Fewer young adults, low turnout",0,
+E14001462,Scunthorpe,Yorkshire and The Humber,England,53.5082,-0.5767,106865,83910,7264,33155,21244,22247,73855,39051,52.88,8.66,88.0,"Fewer young adults, low turnout",0,
+E14001463,Sefton Central,North West,England,53.5467,-3.0734,93352,76427,5532,24731,19977,26187,74284,47449,63.88,7.24,97.2,"Fewer young adults, higher turnout",0,
+E14001464,Selby,Yorkshire and The Humber,England,53.7381,-1.1279,105353,83853,6612,33080,22205,21956,78043,49222,63.07,7.89,93.1,"Fewer young adults, higher turnout",0,
+E14001465,Sevenoaks,South East,England,51.3193,0.1702,101230,78479,5839,29856,20803,21981,73708,49899,67.7,7.44,93.9,"Fewer young adults, higher turnout",0,
+E14001466,Sheffield Brightside and Hillsborough,Yorkshire and The Humber,England,53.414,-1.4684,115336,86514,10649,39971,19634,16260,70389,31612,44.91,12.31,81.4,"Many young adults, low turnout",1,101
+E14001467,Sheffield Central,Yorkshire and The Humber,England,53.3721,-1.4855,99522,86742,30867,38630,9401,7844,60594,31803,52.49,35.58,69.9,"Many young adults, low turnout",1,6
+E14001468,Sheffield Hallam,Yorkshire and The Humber,England,53.3962,-1.6021,94948,76711,11489,26506,17948,20768,72900,51601,70.78,14.98,95.0,"Many young adults, higher turnout",0,
+E14001469,Sheffield Heeley,Yorkshire and The Humber,England,53.3579,-1.4555,111222,86815,9190,38890,20096,18639,73452,38446,52.34,10.59,84.6,"Many young adults, low turnout",1,128
+E14001470,Sheffield South East,Yorkshire and The Humber,England,53.3754,-1.3919,107135,84650,8887,34190,21126,20447,74156,35771,48.24,10.5,87.6,"Many young adults, low turnout",1,134
+E14001471,Sherwood Forest,East Midlands,England,53.1337,-1.0902,107420,85801,6752,34045,22332,22672,78896,48660,61.68,7.87,92.0,"Fewer young adults, higher turnout",0,
+E14001472,Shipley,Yorkshire and The Humber,England,53.8528,-1.8098,98904,79043,5791,29860,20534,22858,74130,48303,65.16,7.33,93.8,"Fewer young adults, higher turnout",0,
+E14001473,Shrewsbury,West Midlands,England,52.6976,-2.8726,104230,83960,6408,31394,21663,24495,76599,51560,67.31,7.63,91.2,"Fewer young adults, higher turnout",0,
+E14001474,Sittingbourne and Sheppey,South East,England,51.401,0.8273,116581,90184,8061,38452,22465,21206,79067,40998,51.85,8.94,87.7,"Many young adults, low turnout",1,159
+E14001475,Skipton and Ripon,Yorkshire and The Humber,England,54.0561,-1.9932,100269,82991,5792,24852,23847,28500,79238,53450,67.46,6.98,95.5,"Fewer young adults, higher turnout",0,
+E14001476,Sleaford and North Hykeham,East Midlands,England,53.108,-0.4687,99687,80596,6276,29052,21710,23558,75651,48565,64.2,7.79,93.9,"Fewer young adults, higher turnout",0,
+E14001477,Slough,South East,England,51.5153,-0.6102,145376,104726,12116,56726,21677,14207,81295,43278,53.24,11.57,77.6,"Many young adults, low turnout",1,74
+E14001478,Smethwick,West Midlands,England,52.4867,-1.995,119808,88823,10874,42364,19987,15598,72863,35115,48.19,12.24,82.0,"Many young adults, low turnout",1,95
+E14001479,Solihull West and Shirley,West Midlands,England,52.402,-1.8157,95881,75070,5974,29655,18899,20542,71816,46877,65.27,7.96,95.7,"Fewer young adults, higher turnout",0,
+E14001480,South Basildon and East Thurrock,East of England,England,51.5237,0.4262,104512,80068,7552,35119,18914,18483,72673,39549,54.42,9.43,90.8,"Many young adults, low turnout",1,178
+E14001481,South Cambridgeshire,East of England,England,52.1381,0.1289,109509,86767,8010,33635,21680,23442,77327,54885,70.98,9.23,89.1,"Many young adults, higher turnout",0,
+E14001482,South Cotswolds,South West,England,51.6045,-2.1185,96434,78001,5890,25955,21631,24525,71971,52287,72.65,7.55,92.3,"Fewer young adults, higher turnout",0,
+E14001483,South Derbyshire,East Midlands,England,52.8219,-1.5035,103362,81446,6297,33682,21419,20048,73714,45737,62.05,7.73,90.5,"Fewer young adults, higher turnout",0,
+E14001484,South Devon,South West,England,50.3499,-3.7152,92299,76707,4950,22283,21048,28426,72261,49004,67.82,6.45,94.2,"Fewer young adults, higher turnout",0,
+E14001485,South Dorset,South West,England,50.6687,-2.2491,100592,83599,6052,26616,22481,28450,75924,49037,64.59,7.24,90.8,"Fewer young adults, higher turnout",0,
+E14001486,South East Cornwall,South West,England,50.4406,-4.4453,93053,77502,5242,22779,21936,27545,72654,49286,67.84,6.76,93.7,"Fewer young adults, higher turnout",0,
+E14001487,South Holland and The Deepings,East Midlands,England,52.7866,-0.0306,114249,92035,6671,33157,24388,27819,78473,45930,58.53,7.25,85.3,"Fewer young adults, low turnout",0,
+E14001488,South Leicestershire,East Midlands,England,52.4974,-1.1781,107867,86292,6727,33784,22660,23121,78511,51359,65.42,7.8,91.0,"Fewer young adults, higher turnout",0,
+E14001489,South Norfolk,East of England,England,52.5633,1.3015,98383,77568,5447,30464,19621,22036,74006,49579,66.99,7.02,95.4,"Fewer young adults, higher turnout",0,
+E14001490,South Northamptonshire,East Midlands,England,52.1286,-1.0558,103180,81874,6295,30884,22544,22151,78233,53697,68.64,7.69,95.6,"Fewer young adults, higher turnout",0,
+E14001491,South Ribble,North West,England,53.6866,-2.7539,98128,79250,6151,29707,20949,22443,73420,46720,63.63,7.76,92.6,"Fewer young adults, higher turnout",0,
+E14001492,South Shields,North East,England,54.9664,-1.408,90422,72778,6304,27194,18783,20497,68366,36824,53.86,8.66,93.9,"Fewer young adults, low turnout",0,
+E14001493,South Shropshire,West Midlands,England,52.5046,-2.663,96401,81131,5044,22213,23292,30582,76677,51653,67.36,6.22,94.5,"Fewer young adults, higher turnout",0,
+E14001494,South Suffolk,East of England,England,52.0645,0.9161,97033,79327,5675,26091,21238,26323,74619,48801,65.4,7.15,94.1,"Fewer young adults, higher turnout",0,
+E14001495,South West Devon,South West,England,50.4243,-3.9984,99686,80679,6337,27602,21217,25523,77600,52242,67.32,7.85,96.2,"Fewer young adults, higher turnout",0,
+E14001496,South West Hertfordshire,East of England,England,51.6703,-0.4496,101223,78858,6776,32632,20511,18939,71737,48254,67.27,8.59,91.0,"Fewer young adults, higher turnout",0,
+E14001497,South West Norfolk,East of England,England,52.5511,0.5557,106800,86349,6630,30801,22648,26270,74724,44335,59.33,7.68,86.5,"Fewer young adults, low turnout",0,
+E14001498,South West Wiltshire,South West,England,51.205,-2.117,99098,79752,6186,29867,20937,22762,73071,46168,63.18,7.76,91.6,"Fewer young adults, higher turnout",0,
+E14001499,Southampton Itchen,South East,England,50.907,-1.3549,114013,91445,15409,41211,18174,16651,68379,38053,55.65,16.85,74.8,"Many young adults, low turnout",1,44
+E14001500,Southampton Test,South East,England,50.9252,-1.4279,114034,90815,15854,42987,17302,14672,65520,35805,54.65,17.46,72.1,"Many young adults, low turnout",1,42
+E14001501,Southend East and Rochford,East of England,England,51.581,0.6903,102160,80213,7257,34488,19586,18882,70217,39656,56.48,9.05,87.5,"Many young adults, low turnout",1,186
+E14001502,Southend West and Leigh,East of England,England,51.5556,0.6836,105018,82526,6310,34160,20828,21228,75154,46968,62.5,7.65,91.1,"Fewer young adults, higher turnout",0,
+E14001503,Southgate and Wood Green,London,England,51.6497,-0.1305,127670,101782,10028,48781,24000,18973,77542,45671,58.9,9.85,76.2,"Many young adults, low turnout",1,109
+E14001504,Southport,North West,England,53.6718,-2.91,99881,82488,6246,28062,21907,26273,73641,45059,61.19,7.57,89.3,"Fewer young adults, higher turnout",0,
+E14001505,Spelthorne,South East,England,51.4155,-0.4625,107074,83917,7068,37208,20457,19184,73782,46166,62.57,8.42,87.9,"Fewer young adults, higher turnout",0,
+E14001506,Spen Valley,Yorkshire and The Humber,England,53.7097,-1.7011,97202,76609,6753,29997,19539,20320,72642,41058,56.52,8.81,94.8,"Many young adults, low turnout",1,206
+E14001507,St Albans,East of England,England,51.7409,-0.3266,102137,78301,6052,35332,20096,16821,72739,51614,70.96,7.73,92.9,"Fewer young adults, higher turnout",0,
+E14001508,St Austell and Newquay,South West,England,50.3552,-4.7813,101984,82732,6609,29905,22076,24142,76076,46732,61.43,7.99,92.0,"Fewer young adults, higher turnout",0,
+E14001509,St Helens North,North West,England,53.4828,-2.7359,102642,82095,6952,32880,20799,21464,75483,40474,53.62,8.47,91.9,"Fewer young adults, low turnout",0,
+E14001510,St Helens South and Whiston,North West,England,53.4284,-2.7267,98254,78560,7109,31651,20385,19415,71569,38035,53.14,9.05,91.1,"Many young adults, low turnout",1,191
+E14001511,St Ives,South West,England,50.0814,-5.6172,89575,74548,5402,22688,20546,25912,69978,48106,68.74,7.25,93.9,"Fewer young adults, higher turnout",0,
+E14001512,St Neots and Mid Cambridgeshire,East of England,England,52.2542,-0.0193,112677,86706,6837,38962,21416,19491,78115,52882,67.7,7.89,90.1,"Fewer young adults, higher turnout",0,
+E14001513,Stafford,West Midlands,England,52.8382,-2.2685,98172,79394,5770,30929,20774,21921,70608,46009,65.16,7.27,88.9,"Fewer young adults, higher turnout",0,
+E14001514,Staffordshire Moorlands,West Midlands,England,53.0832,-1.9933,85882,70740,5068,22587,19836,23249,69892,43302,61.96,7.16,98.8,"Fewer young adults, higher turnout",0,
+E14001515,Stalybridge and Hyde,North West,England,53.4793,-2.0314,99949,78059,6952,33357,19957,17793,72265,37239,51.53,8.91,92.6,"Many young adults, low turnout",1,197
+E14001516,Stevenage,East of England,England,51.8939,-0.1953,102464,79531,7039,36056,19280,17156,70976,42715,60.18,8.85,89.2,"Many young adults, low turnout",1,193
+E14001517,Stockport,North West,England,53.4181,-2.1707,108432,84548,7080,41229,19995,16244,76632,43683,57.0,8.37,90.6,"Fewer young adults, low turnout",0,
+E14001518,Stockton North,North East,England,54.6059,-1.2845,104884,81513,7355,35325,19752,19081,70242,37401,53.25,9.02,86.2,"Many young adults, low turnout",1,184
+E14001519,Stockton West,North East,England,54.5472,-1.4126,95532,75738,5778,28525,20172,21263,71868,48638,67.68,7.63,94.9,"Fewer young adults, higher turnout",0,
+E14001520,Stoke-on-Trent Central,West Midlands,England,53.0151,-2.1654,119339,92017,12217,42163,20139,17498,73812,35289,47.81,13.28,80.2,"Many young adults, low turnout",1,71
+E14001521,Stoke-on-Trent North,West Midlands,England,53.0741,-2.2216,104243,80841,8119,33223,19755,19744,69854,36150,51.75,10.04,86.4,"Many young adults, low turnout",1,156
+E14001522,Stoke-on-Trent South,West Midlands,England,52.9424,-2.0904,96710,75964,6560,28693,18830,21881,70002,40942,58.49,8.64,92.2,"Fewer young adults, low turnout",0,
+E14001523,"Stone, Great Wyrley and Penkridge",West Midlands,England,52.7067,-2.1292,96350,78966,5952,28124,21313,23577,71561,42770,59.77,7.54,90.6,"Fewer young adults, low turnout",0,
+E14001524,Stourbridge,West Midlands,England,52.4615,-2.1204,94792,75494,7002,29794,18803,19895,68311,39878,58.38,9.27,90.5,"Many young adults, low turnout",1,195
+E14001525,Stratford and Bow,London,England,51.5403,-0.0153,138009,111347,17235,67938,16600,9574,80735,43435,53.8,15.48,72.5,"Many young adults, low turnout",1,32
+E14001526,Stratford-on-Avon,West Midlands,England,52.1619,-1.7711,102437,83973,5557,28344,22675,27397,75714,52959,69.95,6.62,90.2,"Fewer young adults, higher turnout",0,
+E14001527,Streatham and Croydon North,London,England,51.421,-0.1135,120754,96372,9276,51012,21413,14671,76313,44553,58.38,9.63,79.2,"Many young adults, low turnout",1,123
+E14001528,Stretford and Urmston,North West,England,53.4451,-2.3509,105820,81668,8160,37011,19623,16874,75153,46002,61.21,9.99,92.0,"Many young adults, higher turnout",0,
+E14001529,Stroud,South West,England,51.7179,-2.347,99374,80412,5760,28511,22394,23747,77905,55221,70.88,7.16,96.9,"Fewer young adults, higher turnout",0,
+E14001530,Suffolk Coastal,East of England,England,52.0672,1.4171,95308,79773,5385,23501,21054,29833,74522,49451,66.36,6.75,93.4,"Fewer young adults, higher turnout",0,
+E14001531,Sunderland Central,North East,England,54.9021,-1.3945,104783,84945,8950,35260,20187,20548,76145,39957,52.47,10.54,89.6,"Many young adults, low turnout",1,132
+E14001532,Surrey Heath,South East,England,51.3141,-0.6628,102466,81232,7095,32793,20779,20565,71934,47788,66.43,8.73,88.6,"Fewer young adults, higher turnout",0,
+E14001533,Sussex Weald,South East,England,51.0008,0.204,95101,76598,5161,25530,20859,25048,72885,49175,67.47,6.74,95.2,"Fewer young adults, higher turnout",0,
+E14001534,Sutton and Cheam,London,England,51.3622,-0.2096,107146,82186,6423,38804,19538,17421,72303,47606,65.84,7.82,88.0,"Fewer young adults, higher turnout",0,
+E14001535,Sutton Coldfield,West Midlands,England,52.5673,-1.8101,96774,76607,6279,27832,19421,23075,74080,48333,65.24,8.2,96.7,"Fewer young adults, higher turnout",0,
+E14001536,Swindon North,South West,England,51.6142,-1.7512,111224,85382,7373,38519,21461,18029,73224,44165,60.31,8.64,85.8,"Fewer young adults, low turnout",0,
+E14001537,Swindon South,South West,England,51.5543,-1.7857,117724,92183,8167,43424,22694,17898,72575,44794,61.72,8.86,78.7,"Many young adults, higher turnout",0,
+E14001538,Tamworth,West Midlands,England,52.6584,-1.7368,103687,82675,7257,33165,20894,21359,75055,43788,58.34,8.78,90.8,"Many young adults, low turnout",1,187
+E14001539,Tatton,North West,England,53.2842,-2.4137,101179,81058,5422,29065,21902,24669,75978,51909,68.32,6.69,93.7,"Fewer young adults, higher turnout",0,
+E14001540,Taunton and Wellington,South West,England,50.9823,-3.1231,112724,89490,7199,34769,21970,25552,78680,50294,63.92,8.04,87.9,"Fewer young adults, higher turnout",0,
+E14001541,Telford,West Midlands,England,52.6678,-2.4561,110885,84390,7967,37893,20893,17637,73808,40730,55.18,9.44,87.5,"Many young adults, low turnout",1,162
+E14001542,Tewkesbury,South West,England,51.955,-2.0721,100835,80059,5955,31297,20092,22715,73458,48539,66.08,7.44,91.8,"Fewer young adults, higher turnout",0,
+E14001543,The Wrekin,West Midlands,England,52.7554,-2.4956,113634,90656,9738,33973,23367,23578,78942,50020,63.36,10.74,87.1,"Many young adults, higher turnout",0,
+E14001544,Thirsk and Malton,Yorkshire and The Humber,England,54.1961,-0.9584,99866,83019,5723,25493,22987,28816,78468,49797,63.46,6.89,94.5,"Fewer young adults, higher turnout",0,
+E14001545,Thornbury and Yate,South West,England,51.55,-2.4093,102839,82090,6824,30859,20866,23541,78192,53367,68.25,8.31,95.3,"Fewer young adults, higher turnout",0,
+E14001546,Thurrock,East of England,England,51.4968,0.292,124793,91815,9414,47409,21156,13836,73392,37558,51.17,10.25,79.9,"Many young adults, low turnout",1,121
+E14001547,Tipton and Wednesbury,West Midlands,England,52.5414,-2.0446,117414,88040,9849,38768,21531,17892,74098,31850,42.98,11.19,84.2,"Many young adults, low turnout",1,115
+E14001548,Tiverton and Minehead,South West,England,51.0398,-3.4411,93065,76849,5256,22981,20995,27617,72087,47491,65.88,6.84,93.8,"Fewer young adults, higher turnout",0,
+E14001549,Tonbridge,South East,England,51.2623,0.349,99120,77699,5883,29567,20697,21552,72799,50328,69.13,7.57,93.7,"Fewer young adults, higher turnout",0,
+E14001550,Tooting,London,England,51.4386,-0.1643,108254,89461,9379,53535,15853,10694,76168,52943,69.51,10.48,85.1,"Many young adults, higher turnout",0,
+E14001551,Torbay,South West,England,50.4651,-3.5388,104727,86111,6218,29322,22906,27665,76185,46115,60.53,7.22,88.5,"Fewer young adults, higher turnout",0,
+E14001552,Torridge and Tavistock,South West,England,50.7834,-4.2098,97655,81107,5250,23391,23077,29389,74727,50820,68.01,6.47,92.1,"Fewer young adults, higher turnout",0,
+E14001553,Tottenham,London,England,51.5921,-0.0727,138441,108177,13354,59419,22679,12725,75906,40148,52.89,12.34,70.2,"Many young adults, low turnout",1,56
+E14001554,Truro and Falmouth,South West,England,50.2667,-5.0958,98083,80845,10179,28115,19100,23451,72982,50264,68.87,12.59,90.3,"Many young adults, higher turnout",0,
+E14001555,Tunbridge Wells,South East,England,51.1415,0.3818,109491,84628,5683,35058,22408,21479,78738,54250,68.9,6.72,93.0,"Fewer young adults, higher turnout",0,
+E14001556,Twickenham,London,England,51.4288,-0.3509,108664,84310,7182,35763,23184,18181,74980,53635,71.53,8.52,88.9,"Fewer young adults, higher turnout",0,
+E14001557,Tynemouth,North East,England,55.0296,-1.4569,97209,78472,6064,29603,20261,22544,73194,48418,66.15,7.73,93.3,"Fewer young adults, higher turnout",0,
+E14001558,Uxbridge and South Ruislip,London,England,51.5514,-0.4343,125632,96772,12484,47424,20655,16209,74745,45914,61.43,12.9,77.2,"Many young adults, higher turnout",0,
+E14001559,Vauxhall and Camberwell Green,London,England,51.4828,-0.1096,105885,90066,13457,48461,17689,10459,69652,37536,53.89,14.94,77.3,"Many young adults, low turnout",1,55
+E14001560,Wakefield and Rothwell,Yorkshire and The Humber,England,53.699,-1.4869,111069,87107,7579,38835,21401,19292,75067,40656,54.16,8.7,86.2,"Fewer young adults, low turnout",0,
+E14001561,Wallasey,North West,England,53.4115,-3.1099,98251,78297,6474,30201,20338,21284,74082,42746,57.7,8.27,94.6,"Fewer young adults, low turnout",0,
+E14001562,Walsall and Bloxwich,West Midlands,England,52.5989,-1.9889,125080,91922,11540,43336,20270,16776,74951,37191,49.62,12.55,81.5,"Many young adults, low turnout",1,81
+E14001563,Walthamstow,London,England,51.5849,-0.0209,124802,96406,9691,56924,19391,10400,74474,45668,61.32,10.05,77.3,"Many young adults, higher turnout",0,
+E14001564,Warrington North,North West,England,53.4322,-2.5624,96390,76666,6376,30509,20168,19613,70601,40041,56.71,8.32,92.1,"Fewer young adults, low turnout",0,
+E14001565,Warrington South,North West,England,53.3585,-2.5676,106028,83720,6522,35340,21949,19909,78394,49672,63.36,7.79,93.6,"Fewer young adults, higher turnout",0,
+E14001566,Warwick and Leamington,West Midlands,England,52.2833,-1.5263,110108,88468,11539,39232,19205,18492,76294,49198,64.48,13.04,86.2,"Many young adults, higher turnout",0,
+E14001567,Washington and Gateshead South,North East,England,54.905,-1.5673,96433,77074,6878,29920,19274,21002,70972,37021,52.16,8.92,92.1,"Many young adults, low turnout",1,199
+E14001568,Watford,East of England,England,51.6724,-0.4011,115450,88272,7919,45863,19394,15096,73100,44455,60.81,8.97,82.8,"Many young adults, higher turnout",0,
+E14001569,Waveney Valley,East of England,England,52.3537,1.1672,91358,76450,4845,22539,21191,27875,73056,49072,67.17,6.34,95.6,"Fewer young adults, higher turnout",0,
+E14001570,Weald of Kent,South East,England,51.1096,0.6854,100068,79709,5500,26707,21952,25550,75987,50712,66.74,6.9,95.3,"Fewer young adults, higher turnout",0,
+E14001571,Wellingborough and Rushden,East Midlands,England,52.308,-0.6411,116830,91454,7971,39546,22856,21081,77542,43985,56.72,8.72,84.8,"Fewer young adults, low turnout",0,
+E14001572,Wells and Mendip Hills,South West,England,51.2621,-2.7591,92935,75680,5489,23707,20918,25566,73538,50368,68.49,7.25,97.2,"Fewer young adults, higher turnout",0,
+E14001573,Welwyn Hatfield,East of England,England,51.7775,-0.2075,116887,92091,12291,41062,20407,18331,75259,48455,64.38,13.35,81.7,"Many young adults, higher turnout",0,
+E14001574,West Bromwich,West Midlands,England,52.5197,-1.9939,114660,87259,10004,39375,20226,17654,74025,36481,49.28,11.46,84.8,"Many young adults, low turnout",1,111
+E14001575,West Dorset,South West,England,50.8016,-2.5989,96334,80439,4985,21801,21602,32051,75998,52605,69.22,6.2,94.5,"Fewer young adults, higher turnout",0,
+E14001576,West Ham and Beckton,London,England,51.5193,0.0678,147937,116109,16600,67589,21253,10667,78964,36348,46.03,14.3,68.0,"Many young adults, low turnout",1,37
+E14001577,West Lancashire,North West,England,53.5661,-2.8765,104126,84493,12002,28225,21725,22541,74081,44200,59.66,14.2,87.7,"Many young adults, low turnout",1,75
+E14001578,West Suffolk,East of England,England,52.2572,0.5596,123616,97499,9154,41155,23189,24001,77145,46161,59.84,9.39,79.1,"Many young adults, low turnout",1,129
+E14001579,West Worcestershire,West Midlands,England,52.1481,-2.2871,102513,84462,5779,25569,23352,29762,79246,54687,69.01,6.84,93.8,"Fewer young adults, higher turnout",0,
+E14001580,Westmorland and Lonsdale,North West,England,54.4406,-2.7131,91583,77555,5306,23997,21711,26541,72029,49533,68.77,6.84,92.9,"Fewer young adults, higher turnout",0,
+E14001581,Weston-super-Mare,South West,England,51.3477,-2.9363,100609,80744,6751,32385,20042,21566,71396,42390,59.37,8.36,88.4,"Fewer young adults, low turnout",0,
+E14001582,Wetherby and Easingwold,Yorkshire and The Humber,England,53.9802,-1.2888,94326,76249,5113,24665,21226,25245,74314,52259,70.32,6.71,97.5,"Fewer young adults, higher turnout",0,
+E14001583,Whitehaven and Workington,North West,England,54.478,-3.4172,94806,76757,6022,27623,21059,22053,73198,41840,57.16,7.85,95.4,"Fewer young adults, low turnout",0,
+E14001584,Widnes and Halewood,North West,England,53.37,-2.7747,94423,74762,6765,30047,19476,18474,70161,38116,54.33,9.05,93.8,"Many young adults, low turnout",1,204
+E14001585,Wigan,North West,England,53.5688,-2.6391,109162,86453,7739,35810,22159,20745,77538,40899,52.75,8.95,89.7,"Many young adults, low turnout",1,172
+E14001586,Wimbledon,London,England,51.41,-0.2158,111409,87823,6881,43844,19986,17112,76334,54985,72.03,7.84,86.9,"Fewer young adults, higher turnout",0,
+E14001587,Winchester,South East,England,51.0637,-1.2448,109065,86934,10994,30696,21528,23716,78289,57076,72.9,12.65,90.1,"Many young adults, higher turnout",0,
+E14001588,Windsor,South East,England,51.4417,-0.5937,114686,89547,12362,35268,22567,19350,73334,45246,61.7,13.81,81.9,"Many young adults, higher turnout",0,
+E14001589,Wirral West,North West,England,53.3441,-3.0921,89076,72864,4994,22836,19115,25919,72838,49951,68.58,6.85,100.0,"Fewer young adults, higher turnout",0,
+E14001590,Witham,East of England,England,51.8416,0.7193,108748,86097,6483,33768,21884,23962,78991,50603,64.06,7.53,91.7,"Fewer young adults, higher turnout",0,
+E14001591,Witney,South East,England,51.7104,-1.5051,105143,82987,6797,34083,21062,21045,75448,50584,67.04,8.19,90.9,"Fewer young adults, higher turnout",0,
+E14001592,Woking,South East,England,51.3084,-0.5798,105679,82197,6588,37859,19689,18061,72969,48145,65.98,8.01,88.8,"Fewer young adults, higher turnout",0,
+E14001593,Wokingham,South East,England,51.3986,-0.8896,103897,79289,5824,33511,20730,19224,75082,53999,71.92,7.35,94.7,"Fewer young adults, higher turnout",0,
+E14001594,Wolverhampton North East,West Midlands,England,52.6113,-2.078,110383,82973,8605,36385,19650,18333,70715,33289,47.07,10.37,85.2,"Many young adults, low turnout",1,142
+E14001595,Wolverhampton South East,West Midlands,England,52.5709,-2.0664,128335,94855,10570,44880,21368,18037,77473,33382,43.09,11.14,81.7,"Many young adults, low turnout",1,102
+E14001596,Wolverhampton West,West Midlands,England,52.5885,-2.16,119160,92255,9711,40138,21448,20958,77851,43657,56.08,10.53,84.4,"Many young adults, low turnout",1,117
+E14001597,Worcester,West Midlands,England,52.1948,-2.21,106671,85875,10271,35802,20390,19412,74931,46036,61.44,11.96,87.3,"Many young adults, higher turnout",0,
+E14001598,Worsley and Eccles,North West,England,53.4703,-2.4287,111068,86718,8134,39359,20302,18923,78643,42543,54.1,9.38,90.7,"Many young adults, low turnout",1,154
+E14001599,Worthing West,South East,England,50.8435,-0.437,102846,85000,5819,30125,21049,28007,77039,50997,66.2,6.85,90.6,"Fewer young adults, higher turnout",0,
+E14001600,Wycombe,South East,England,51.605,-0.8566,112299,85639,8451,41490,19829,15869,73415,44637,60.8,9.87,85.7,"Many young adults, higher turnout",0,
+E14001601,Wyre Forest,West Midlands,England,52.3853,-2.2349,103913,84648,6456,29596,22169,26427,77329,45158,58.4,7.63,91.4,"Fewer young adults, low turnout",0,
+E14001602,Wythenshawe and Sale East,North West,England,53.4057,-2.2913,114215,85316,8128,40364,19584,17240,77767,39132,50.32,9.53,91.2,"Many young adults, low turnout",1,155
+E14001603,Yeovil,South West,England,50.8994,-2.8353,106814,86110,6558,31296,21841,26415,79918,48952,61.25,7.62,92.8,"Fewer young adults, higher turnout",0,
+E14001604,York Central,Yorkshire and The Humber,England,53.9541,-1.0823,114431,96594,26045,37718,17344,15487,79557,43323,54.46,26.96,82.4,"Many young adults, low turnout",1,8
+E14001605,York Outer,Yorkshire and The Humber,England,54.0136,-1.0697,94870,77949,7056,26460,19702,24731,76228,51106,67.04,9.05,97.8,"Many young adults, higher turnout",0,
+W07000081,Aberafan Maesteg,Wales,Wales,51.5924,-3.7049,92880,73971,6636,28661,18936,19738,72580,35755,49.26,8.97,98.1,"Many young adults, low turnout",1,208
+W07000082,Alyn and Deeside,Wales,Wales,53.1805,-3.0137,102997,82176,6575,32644,21872,21085,75790,43392,57.25,8.0,92.2,"Fewer young adults, low turnout",0,
+W07000083,Bangor Aberconwy,Wales,Wales,53.148,-3.7096,94363,77908,9608,25509,19980,22811,70527,41660,59.07,12.33,90.5,"Many young adults, low turnout",1,118
+W07000084,Blaenau Gwent and Rhymney,Wales,Wales,51.7481,-3.2666,95614,76408,6579,29937,20306,19586,70153,29922,42.65,8.61,91.8,"Fewer young adults, low turnout",0,
+W07000085,"Brecon, Radnor and Cwm Tawe",Wales,Wales,52.1081,-3.4486,92503,76584,5131,24310,20784,26359,73114,46548,63.66,6.7,95.5,"Fewer young adults, higher turnout",0,
+W07000086,Bridgend,Wales,Wales,51.522,-3.572,96925,78659,6059,30862,20278,21460,73168,41374,56.55,7.7,93.0,"Fewer young adults, low turnout",0,
+W07000087,Caerfyrddin,Wales,Wales,51.9373,-4.1712,95366,77964,5924,25170,21025,25845,74005,45604,61.62,7.6,94.9,"Fewer young adults, higher turnout",0,
+W07000088,Caerphilly,Wales,Wales,51.6168,-3.2169,96965,77113,6753,30791,19585,19984,72648,38234,52.63,8.76,94.2,"Many young adults, low turnout",1,205
+W07000089,Cardiff East,Wales,Wales,51.511,-3.1251,114887,90923,16873,40723,17026,16301,72876,39123,53.68,18.56,80.2,"Many young adults, low turnout",1,35
+W07000090,Cardiff North,Wales,Wales,51.5337,-3.1749,97998,78804,10425,31576,17775,19028,71460,47473,66.43,13.23,90.7,"Many young adults, higher turnout",0,
+W07000091,Cardiff South and Penarth,Wales,Wales,51.4381,-3.1908,112662,93776,24487,39628,15190,14471,73060,39176,53.62,26.11,77.9,"Many young adults, low turnout",1,13
+W07000092,Cardiff West,Wales,Wales,51.5079,-3.2829,107475,83945,8721,37709,19463,18052,75697,44757,59.13,10.39,90.2,"Many young adults, low turnout",1,140
+W07000093,Ceredigion Preseli,Wales,Wales,52.1999,-4.0775,95329,80080,10738,22658,20604,26080,75690,46302,61.17,13.41,94.5,"Many young adults, higher turnout",0,
+W07000094,Clwyd East,Wales,Wales,53.1511,-3.2469,96953,79053,5819,25329,22358,25547,76637,47822,62.4,7.36,96.9,"Fewer young adults, higher turnout",0,
+W07000095,Clwyd North,Wales,Wales,53.245,-3.4759,101344,81356,6398,27972,21233,25753,75027,41627,55.48,7.86,92.2,"Fewer young adults, low turnout",0,
+W07000096,Dwyfor Meirionnydd,Wales,Wales,52.8728,-3.7588,96120,78850,6239,25935,21548,25128,73040,40395,55.31,7.91,92.6,"Fewer young adults, low turnout",0,
+W07000097,Gower,Wales,Wales,51.6048,-4.0933,99066,80455,6929,28155,20437,24934,76123,47229,62.04,8.61,94.6,"Fewer young adults, higher turnout",0,
+W07000098,Llanelli,Wales,Wales,51.7472,-4.1953,95434,76399,6240,27933,20180,22046,71538,40744,56.95,8.17,93.6,"Fewer young adults, low turnout",0,
+W07000099,Merthyr Tydfil and Aberdare,Wales,Wales,51.7389,-3.447,100531,79591,6980,32079,20228,20304,74460,35215,47.29,8.77,93.6,"Many young adults, low turnout",1,196
+W07000100,Mid and South Pembrokeshire,Wales,Wales,51.7765,-4.7569,103031,83555,6419,27704,22397,27035,79033,46629,59.0,7.68,94.6,"Fewer young adults, low turnout",0,
+W07000101,Monmouthshire,Wales,Wales,51.7783,-2.9028,94930,77847,5032,25750,21842,25223,74823,50844,67.95,6.46,96.1,"Fewer young adults, higher turnout",0,
+W07000102,Montgomeryshire and Glyndŵr,Wales,Wales,52.6336,-3.4455,99718,80791,6285,27142,22354,25010,74039,43259,58.43,7.78,91.6,"Fewer young adults, low turnout",0,
+W07000103,Neath and Swansea East,Wales,Wales,51.6972,-3.7731,102011,82202,9887,31843,19671,20801,76291,40137,52.61,12.03,92.8,"Many young adults, low turnout",1,113
+W07000104,Newport East,Wales,Wales,51.5823,-2.8977,116957,90121,8501,41981,21008,18631,76683,38531,50.25,9.43,85.1,"Many young adults, low turnout",1,145
+W07000105,Newport West and Islwyn,Wales,Wales,51.6405,-3.1065,103101,81606,6817,33223,20805,20761,75785,41951,55.36,8.35,92.9,"Fewer young adults, low turnout",0,
+W07000106,Pontypridd,Wales,Wales,51.6667,-3.3848,104827,83659,8814,34806,20197,19842,75951,39378,51.85,10.54,90.8,"Many young adults, low turnout",1,136
+W07000107,Rhondda and Ogmore,Wales,Wales,51.6338,-3.5035,101203,80730,7642,32077,20651,20360,74493,35806,48.07,9.47,92.3,"Many young adults, low turnout",1,175
+W07000108,Swansea West,Wales,Wales,51.6386,-3.957,112825,91592,17143,36977,18488,18984,74236,35657,48.03,18.72,81.1,"Many young adults, low turnout",1,33
+W07000109,Torfaen,Wales,Wales,51.6984,-3.051,94119,74710,6407,29474,18901,19928,71738,35705,49.77,8.58,96.0,"Fewer young adults, low turnout",0,
+W07000110,Vale of Glamorgan,Wales,Wales,51.4481,-3.4217,97675,77317,6233,29815,19814,21455,74465,45826,61.54,8.06,96.3,"Fewer young adults, higher turnout",0,
+W07000111,Wrexham,Wales,Wales,53.0313,-2.9364,101675,81247,7196,32510,20528,21013,70269,40373,57.45,8.86,86.5,"Many young adults, low turnout",1,188
+W07000112,Ynys Môn,Wales,Wales,53.2793,-4.323,69097,56170,3984,17783,15454,18949,53141,32628,61.4,7.09,94.6,"Fewer young adults, higher turnout",0,

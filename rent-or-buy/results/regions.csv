@@ -1,0 +1,11 @@
+region,councils,buy_flat,buy_terr,buy_semi,med_gap_flat,med_gap_terr,med_deposit_ftb,med_rent_terr,buy_flat_2021,buy_terr_2021
+North East,12,12,6,0,114,-5,14152,718,12,12
+North West,35,30,4,0,71,-98,18984,841,34,32
+Yorkshire and The Humber,15,13,3,0,51,-140,17214,713,15,12
+East Midlands,35,26,4,0,68,-141,21778,856,33,26
+Wales,22,15,0,0,69,-154,18436,738,20,14
+West Midlands,30,19,1,0,67,-192,21154,925,29,18
+South West,26,12,0,0,-2,-306,24561,1049,20,7
+East of England,45,27,0,0,51,-367,28629,1233,37,11
+South East,64,35,0,0,11,-419,31018,1378,52,10
+London,32,6,0,0,-258,-1220,46628,2245,11,1

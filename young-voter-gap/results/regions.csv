@@ -1,0 +1,11 @@
+region,seats,priority_seats,young_18_24,young_in_priority,turnout_pct,young_share_pct
+London,75,43,847135,572209,58.7,11.8
+North West,73,39,673033,453057,56.7,11.0
+West Midlands,57,29,527235,342176,57.3,10.9
+Yorkshire and The Humber,54,22,500270,289311,55.7,11.1
+East of England,61,16,468190,170734,62.0,9.0
+South East,91,15,728533,167382,64.6,9.6
+East Midlands,47,9,435123,163863,60.8,10.8
+North East,27,15,242909,156217,56.6,11.0
+Wales,32,13,263474,139241,56.2,10.3
+South West,58,7,485428,101373,64.9,10.2

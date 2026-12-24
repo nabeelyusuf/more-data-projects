@@ -1,0 +1,87 @@
+{
+ "start": "2021-01",
+ "end": "2026-09",
+ "hci_end": "2026-06",
+ "cpi_latest_month": "2026-10",
+ "pay_latest_month": "2026-09",
+ "pay_change": 0.3241,
+ "cpih_change": 0.3175,
+ "cpi_change": 0.322,
+ "pay_jan21": 534.34,
+ "pay_end": 707.51,
+ "real_change": 0.0112,
+ "real_trough": -0.0311,
+ "trough_month": "2022-10",
+ "back_month": "2024-04",
+ "months_below": 32,
+ "lost_total": 1377,
+ "max_diff_vs_ons_real": 1.005,
+ "items_n": 45,
+ "items_faster": 35,
+ "food_items_n": 29,
+ "food_items_faster": 25,
+ "food_index_change": 0.3956,
+ "energy_change": 0.8259,
+ "rent_change": 0.3076,
+ "takeaway_change": 0.4032,
+ "subclasses_n": 192,
+ "subclasses_faster_share": 0.4375,
+ "food_subclasses_n": 49,
+ "food_subclasses_faster": 38,
+ "top": [
+  {
+   "item": "Olive oil",
+   "change": 1.1869
+  },
+  {
+   "item": "Gas",
+   "change": 1.0825
+  },
+  {
+   "item": "Car insurance",
+   "change": 0.7998
+  },
+  {
+   "item": "Bottled water",
+   "change": 0.7289
+  },
+  {
+   "item": "Water bills",
+   "change": 0.7174
+  }
+ ],
+ "pay_change_hci": 0.3156,
+ "dec1": 0.3672,
+ "dec10": 0.3713,
+ "dec1_fe_share": 0.227,
+ "dec10_fe_share": 0.128,
+ "hardest": {
+  "group": "Mortgage holders",
+  "change": 0.4002
+ },
+ "softest": {
+  "group": "Private renters",
+  "change": 0.3257
+ },
+ "all_hh": 0.3594,
+ "retail_pay_change": 0.3575,
+ "retail_real": 0.0304,
+ "retail_pay_jan21": 349.05,
+ "retail_pay_end": 473.85,
+ "retail_needed": 459.87,
+ "dec1_peak_yoy": 0.1449,
+ "dec10_peak_yoy": 0.114,
+ "mip_change_all": 1.5429,
+ "mip_change_mortgage": 1.5429,
+ "private_rent_change_renters": 0.2895,
+ "renters_rent_share_2022": 0.291,
+ "all_rent_share_2022": 0.053,
+ "mortgage_mip_share_2022": 0.057,
+ "takeaway_top": {
+  "item": "Hot savoury pastry",
+  "avg_price_jan21": 1.27,
+  "avg_price_sep26": 2.24,
+  "change": 0.7638,
+  "pay_matched_price": 1.68
+ }
+}

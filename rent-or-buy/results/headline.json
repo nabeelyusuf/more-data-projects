@@ -1,0 +1,404 @@
+{
+ "latest": "2026-09",
+ "before": "2021-12",
+ "low26": "2026-02",
+ "councils": 316,
+ "deposit": 0.1,
+ "term": 25,
+ "rate_series": "IUMB482",
+ "rate_before": 1.95,
+ "rate_latest": 5.37,
+ "rate_low26": 4.34,
+ "rate_peak": 6.57,
+ "rate_peak_month": "2023-08",
+ "pay_factor": 0.4388068674308214,
+ "counts": {
+  "flat": {
+   "latest": 195,
+   "before": 263,
+   "low26": 247,
+   "min": 5,
+   "min_month": "2022-10",
+   "max": 284,
+   "max_month": "2020-04"
+  },
+  "terr": {
+   "latest": 18,
+   "before": 143,
+   "low26": 55,
+   "min": 0,
+   "min_month": "2022-10",
+   "max": 200,
+   "max_month": "2020-04"
+  },
+  "semi": {
+   "latest": 0,
+   "before": 47,
+   "low26": 5,
+   "min": 0,
+   "min_month": "2022-07",
+   "max": 105,
+   "max_month": "2020-04"
+  }
+ },
+ "moves": {
+  "flat": {
+   "rent_change": 0.3291139240506329,
+   "price_change": 0.008376935146091391,
+   "mort_change": 0.4508596592470404,
+   "med_rent_before": 632.0,
+   "med_rent_latest": 840.0,
+   "med_mort_before": 563.2450351178945,
+   "med_mort_latest": 817.1894997237357,
+   "med_price_latest": 149747.0
+  },
+  "terr": {
+   "rent_change": 0.3149454778704297,
+   "price_change": 0.10737170531805895,
+   "mort_change": 0.5932940144102032,
+   "med_rent_before": 779.5,
+   "med_rent_latest": 1025.0,
+   "med_mort_before": 814.4700029037572,
+   "med_mort_latest": 1297.6901805432171,
+   "med_price_latest": 237797.0
+  },
+  "semi": {
+   "rent_change": 0.3111638954869358,
+   "price_change": 0.10378244829388894,
+   "mort_change": 0.5881297667548533,
+   "med_rent_before": 842.0,
+   "med_rent_latest": 1104.0,
+   "med_mort_before": 1019.3372375682119,
+   "med_mort_latest": 1618.8398093437409,
+   "med_price_latest": 296646.5
+  }
+ },
+ "whatif": {
+  "flat": {
+   "3.00": 308,
+   "3.25": 303,
+   "3.50": 296,
+   "3.75": 289,
+   "4.00": 284,
+   "4.25": 268,
+   "4.50": 253,
+   "4.75": 236,
+   "5.00": 218,
+   "5.25": 201,
+   "5.50": 182,
+   "5.75": 164,
+   "6.00": 145,
+   "6.25": 118,
+   "6.50": 108,
+   "median_be": 5.858828726395987
+  },
+  "terr": {
+   "3.00": 176,
+   "3.25": 158,
+   "3.50": 130,
+   "3.75": 111,
+   "4.00": 85,
+   "4.25": 70,
+   "4.50": 52,
+   "4.75": 39,
+   "5.00": 32,
+   "5.25": 21,
+   "5.50": 14,
+   "5.75": 10,
+   "6.00": 8,
+   "6.25": 4,
+   "6.50": 4,
+   "median_be": 3.2807161407409096
+  },
+  "semi": {
+   "3.00": 60,
+   "3.25": 42,
+   "3.50": 29,
+   "3.75": 16,
+   "4.00": 7,
+   "4.25": 5,
+   "4.50": 3,
+   "4.75": 2,
+   "5.00": 1,
+   "5.25": 0,
+   "5.50": 0,
+   "5.75": 0,
+   "6.00": 0,
+   "6.25": 0,
+   "6.50": 0,
+   "median_be": 2.026549664328923
+  }
+ },
+ "deposit_stats": {
+  "median_deposit_ftb": 24120.4,
+  "min_deposit_ftb": 12098.0,
+  "min_deposit_ftb_name": "Hartlepool",
+  "max_deposit_ftb": 99409.70000000001,
+  "max_deposit_ftb_name": "Kensington and Chelsea",
+  "median_deposit_terr": 23779.7,
+  "median_deposit_flat": 14974.7,
+  "median_months_rent_terr": 22.794845152722445,
+  "median_deposit_ftb_2021": 22254.9
+ },
+ "flat_margin": {
+  "flat_wins": 195,
+  "flat_wins_over_100": 79,
+  "flat_wins_over_150": 35,
+  "median_flat_gap_among_wins": 86.49488849984249
+ },
+ "terr_winners": [
+  {
+   "name": "Newcastle upon Tyne",
+   "region": "North East",
+   "gap_terr": 140.48,
+   "price_terr": 212111.0,
+   "rent_terr": 1298.0,
+   "be_terr": 6.58
+  },
+  {
+   "name": "Boston",
+   "region": "East Midlands",
+   "gap_terr": 113.04,
+   "price_terr": 125333.0,
+   "rent_terr": 797.0,
+   "be_terr": 7.0
+  },
+  {
+   "name": "Middlesbrough",
+   "region": "North East",
+   "gap_terr": 110.26,
+   "price_terr": 109900.0,
+   "rent_terr": 710.0,
+   "be_terr": 7.17
+  },
+  {
+   "name": "Blackpool",
+   "region": "North West",
+   "gap_terr": 87.49,
+   "price_terr": 120669.0,
+   "rent_terr": 746.0,
+   "be_terr": 6.69
+  },
+  {
+   "name": "Nottingham",
+   "region": "East Midlands",
+   "gap_terr": 71.9,
+   "price_terr": 169154.0,
+   "rent_terr": 995.0,
+   "be_terr": 6.15
+  },
+  {
+   "name": "Lincoln",
+   "region": "East Midlands",
+   "gap_terr": 66.96,
+   "price_terr": 160531.0,
+   "rent_terr": 943.0,
+   "be_terr": 6.14
+  },
+  {
+   "name": "Mansfield",
+   "region": "East Midlands",
+   "gap_terr": 53.01,
+   "price_terr": 137066.0,
+   "rent_terr": 801.0,
+   "be_terr": 6.08
+  },
+  {
+   "name": "County Durham",
+   "region": "North East",
+   "gap_terr": 44.71,
+   "price_terr": 117514.0,
+   "rent_terr": 686.0,
+   "be_terr": 6.07
+  },
+  {
+   "name": "Stockton-on-Tees",
+   "region": "North East",
+   "gap_terr": 35.91,
+   "price_terr": 129389.0,
+   "rent_terr": 742.0,
+   "be_terr": 5.88
+  },
+  {
+   "name": "Leeds",
+   "region": "Yorkshire and The Humber",
+   "gap_terr": 28.32,
+   "price_terr": 207377.0,
+   "rent_terr": 1160.0,
+   "be_terr": 5.62
+  },
+  {
+   "name": "Stoke-on-Trent",
+   "region": "West Midlands",
+   "gap_terr": 26.56,
+   "price_terr": 128169.0,
+   "rent_terr": 726.0,
+   "be_terr": 5.75
+  },
+  {
+   "name": "Knowsley",
+   "region": "North West",
+   "gap_terr": 24.12,
+   "price_terr": 156103.0,
+   "rent_terr": 876.0,
+   "be_terr": 5.66
+  },
+  {
+   "name": "Preston",
+   "region": "North West",
+   "gap_terr": 16.85,
+   "price_terr": 143327.0,
+   "rent_terr": 799.0,
+   "be_terr": 5.59
+  },
+  {
+   "name": "Sunderland",
+   "region": "North East",
+   "gap_terr": 12.37,
+   "price_terr": 130770.0,
+   "rent_terr": 726.0,
+   "be_terr": 5.55
+  },
+  {
+   "name": "Manchester",
+   "region": "North West",
+   "gap_terr": 6.89,
+   "price_terr": 257482.0,
+   "rent_terr": 1412.0,
+   "be_terr": 5.42
+  },
+  {
+   "name": "Kingston upon Hull, City of",
+   "region": "Yorkshire and The Humber",
+   "gap_terr": 6.7,
+   "price_terr": 124846.0,
+   "rent_terr": 688.0,
+   "be_terr": 5.47
+  },
+  {
+   "name": "Redcar and Cleveland",
+   "region": "North East",
+   "gap_terr": 6.39,
+   "price_terr": 118672.0,
+   "rent_terr": 654.0,
+   "be_terr": 5.47
+  },
+  {
+   "name": "North East Lincolnshire",
+   "region": "Yorkshire and The Humber",
+   "gap_terr": 3.55,
+   "price_terr": 118277.0,
+   "rent_terr": 649.0,
+   "be_terr": 5.43
+  }
+ ],
+ "countries": [
+  {
+   "code": "K03000001",
+   "name": "Great Britain",
+   "gap_flat": 327.0,
+   "gap_terr": 132.0,
+   "gap_semi": -113.0
+  },
+  {
+   "code": "E92000001",
+   "name": "England",
+   "gap_flat": 272.0,
+   "gap_terr": 100.0,
+   "gap_semi": -133.0
+  },
+  {
+   "code": "W92000004",
+   "name": "Wales",
+   "gap_flat": 11.0,
+   "gap_terr": -103.0,
+   "gap_semi": -287.0
+  },
+  {
+   "code": "S92000003",
+   "name": "Scotland",
+   "gap_flat": 88.0,
+   "gap_terr": -0.0,
+   "gap_semi": -161.0
+  }
+ ],
+ "sensitivity": [
+  {
+   "deposit": 0.05,
+   "term": 25,
+   "rate": 5.7,
+   "flat": 117,
+   "terr": 4,
+   "semi": 0
+  },
+  {
+   "deposit": 0.05,
+   "term": 30,
+   "rate": 5.7,
+   "flat": 185,
+   "terr": 14,
+   "semi": 0
+  },
+  {
+   "deposit": 0.05,
+   "term": 35,
+   "rate": 5.7,
+   "flat": 224,
+   "terr": 36,
+   "semi": 2
+  },
+  {
+   "deposit": 0.1,
+   "term": 25,
+   "rate": 5.37,
+   "flat": 195,
+   "terr": 18,
+   "semi": 0
+  },
+  {
+   "deposit": 0.1,
+   "term": 30,
+   "rate": 5.37,
+   "flat": 249,
+   "terr": 51,
+   "semi": 3
+  },
+  {
+   "deposit": 0.1,
+   "term": 35,
+   "rate": 5.37,
+   "flat": 284,
+   "terr": 84,
+   "semi": 7
+  },
+  {
+   "deposit": 0.25,
+   "term": 25,
+   "rate": 5.13,
+   "flat": 300,
+   "terr": 142,
+   "semi": 33
+  },
+  {
+   "deposit": 0.25,
+   "term": 30,
+   "rate": 5.13,
+   "flat": 312,
+   "terr": 210,
+   "semi": 89
+  },
+  {
+   "deposit": 0.25,
+   "term": 35,
+   "rate": 5.13,
+   "flat": 313,
+   "terr": 248,
+   "semi": 145
+  }
+ ],
+ "interest_only": {
+  "flat": 312,
+  "terr": 221,
+  "semi": 102
+ }
+}

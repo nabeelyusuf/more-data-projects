@@ -1,0 +1,57 @@
+election,age_group,age_order,turnout_pct,base
+1997,18-24,1,51,registered
+1997,25-34,2,64,registered
+1997,35-44,3,73,registered
+1997,45-54,4,79,registered
+1997,55-64,5,80,registered
+1997,65+,6,79,registered
+1997,All adults,7,71,registered
+2001,18-24,1,39,registered
+2001,25-34,2,46,registered
+2001,35-44,3,59,registered
+2001,45-54,4,65,registered
+2001,55-64,5,69,registered
+2001,65+,6,70,registered
+2001,All adults,7,59,registered
+2005,18-24,1,37,registered
+2005,25-34,2,49,registered
+2005,35-44,3,61,registered
+2005,45-54,4,65,registered
+2005,55-64,5,71,registered
+2005,65+,6,75,registered
+2005,All adults,7,61,registered
+2010,18-24,1,44,registered
+2010,25-34,2,55,registered
+2010,35-44,3,66,registered
+2010,45-54,4,69,registered
+2010,55-64,5,73,registered
+2010,65+,6,76,registered
+2010,All adults,7,65,registered
+2015,18-24,1,43,registered
+2015,25-34,2,54,registered
+2015,35-44,3,64,registered
+2015,45-54,4,72,registered
+2015,55-64,5,77,registered
+2015,65+,6,78,registered
+2015,All adults,7,66,registered
+2017,18-24,1,54,adults
+2017,25-34,2,55,adults
+2017,35-44,3,56,adults
+2017,45-54,4,66,adults
+2017,55-64,5,71,adults
+2017,65+,6,71,adults
+2017,All adults,7,63,adults
+2019,18-24,1,47,adults
+2019,25-34,2,55,adults
+2019,35-44,3,54,adults
+2019,45-54,4,63,adults
+2019,55-64,5,66,adults
+2019,65+,6,74,adults
+2019,All adults,7,61,adults
+2024,18-24,1,37,adults
+2024,25-34,2,41,adults
+2024,35-44,3,48,adults
+2024,45-54,4,55,adults
+2024,55-64,5,64,adults
+2024,65+,6,73,adults
+2024,All adults,7,54,adults
