@@ -12,7 +12,9 @@ Seven smaller projects, each answering one question. The larger ones have [their
 | [travel-bookings-synthetic](travel-bookings-synthetic) | [Which marketing brings bookings at the lowest cost?](https://nabeelyusufanalytics.shop/qibla/) | In the sample data, a booking cost £46 through Google Search and £244 through Instagram. | **Synthetic** |
 | [spending-audit-synthetic](spending-audit-synthetic) | [Did a budget audit work?](https://nabeelyusufanalytics.shop/spending/) | Average monthly spending fell from £3,100 to £2,264 after the audit. | **Synthetic** |
 
-Each question links to the full write-up, which explains the method, the sources and the limits.
+Open a folder for its dashboard, key findings, recommendation and method. Each question links to the full write-up on my website.
+
+![Rent or buy dashboard](rent-or-buy/dashboard.png)
 
 ## Notes
 
